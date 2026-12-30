@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock Exam</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#14212e;--mute:#5d6b79;--line:#dbe2e8;--brand:#17324d;--acc:#0b7a75;--good:#17803d;--bad:#b42318;--warn:#a15c00}
+@media(prefers-color-scheme:dark){:root{--bg:#0e151c;--card:#17212b;--ink:#e8eef3;--mute:#98a8b7;--line:#2b3947;--brand:#0f2133;--acc:#22a59e;--good:#4ccb75;--bad:#ff7b6e;--warn:#f0ad4e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--brand);color:#fff;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+header a{color:#fff;text-decoration:none;font-weight:700}
+#timer{font:700 20px ui-monospace,monospace}
+#timer.low{color:#ffb4ab}
+main{max-width:720px;margin:auto;padding:16px 14px 110px}
+h1{font-size:22px;margin:6px 0 12px}h2{font-size:18px;margin:4px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.mute{color:var(--mute);font-size:14px}
+input,textarea,select{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin:4px 0 10px}
+textarea{min-height:220px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:12px 16px;background:var(--acc);color:#fff;cursor:pointer;min-height:46px;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button:disabled{opacity:.5}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>.grow{flex:1}
+.stmt{display:flex;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+.stmt p{margin:0;flex:1}
+.tfb{display:flex;gap:6px;align-self:center}
+.tfb button{width:46px;padding:0;background:transparent;color:var(--ink);border:1px solid var(--line)}
+.tfb button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.bar{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px}
+.bar>div{max-width:692px;margin:auto}
+.nums{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:8px}
+.nums button{padding:0;min-height:38px;background:transparent;color:var(--ink);border:1px solid var(--line)}
+.nums button.part{border-color:var(--warn)}.nums button.full{background:var(--acc);color:#fff}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px}
+.tabs button{background:var(--card);color:var(--ink);border:1px solid var(--line);white-space:nowrap}
+.tabs button.on{background:var(--acc);color:#fff}
+img.st{width:100%;max-height:48vh;object-fit:contain;background:#fff;border-radius:10px;cursor:zoom-in}
+img.st.zoom{max-height:none;cursor:zoom-out}
+.thumbs img{width:76px;height:76px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.good{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.why{border-left:3px solid var(--acc);padding-left:10px;margin:6px 0;font-size:15px}
+.meter{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.meter i{display:block;height:100%;background:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:left}
+tr.me{font-weight:700;color:var(--acc)}
+details summary{cursor:pointer;font-weight:600;padding:4px 0}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;background:#111;color:#fff;padding:10px 14px;border-radius:10px;display:none;max-width:90%;z-index:9}
+</style>
+</head>
+<body>
+<header><a href="#home">Mock Exam</a><span id="timer"></span></header>
+<main id="app"></main>
+<div id="toast"></div>
+<script src="config.js"></script>
+<script>
+const $=s=>document.querySelector(s), app=$('#app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
+let token=store.get('mock_token'), skew=0, tick=null, leaving=null;
+const now=()=>Date.now()+skew;
+function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',4000)}
+function headers(){const h={apikey:CONFIG.key,'Content-Type':'application/json'};if(CONFIG.key.startsWith('ey'))h.Authorization='Bearer '+CONFIG.key;return h}
+async function rpc(name,args){
+  const r=await fetch(CONFIG.url+'/rest/v1/rpc/'+name,{method:'POST',headers:headers(),body:JSON.stringify(args)});
+  const d=await r.json().catch(()=>null);
+  if(!r.ok||d?.error){const m=d?.error||d?.message||'Network problem';if(m.includes('log in')){logout()}throw new Error(m)}
+  if(d?.now)skew=Date.parse(d.now)-Date.now();
+  return d;
+}
+async function mark(body){ // ask the AI marker to work through the queue
+  try{for(let i=0;i<(body.pass?250:3);i++){
+    const r=await fetch(CONFIG.url+'/functions/v1/mark',{method:'POST',headers:headers(),body:JSON.stringify(body)});
+    const d=await r.json();if(d.error)return d.error;if(d.done)return null;
+    if(body.pass){toast('Marked '+(i+1)+'…');await new Promise(z=>setTimeout(z,4500))}
+  }}catch(e){return e.message}
+}
+function logout(){token=null;store.set('mock_token',null);location.hash='join';route()}
+function fmt(ms){let s=Math.max(0,Math.ceil(ms/1000)),h=s/3600|0,m=(s%3600)/60|0;s%=60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function countdown(end,done){clearInterval(tick);const t=$('#timer');const f=()=>{const left=end-now();t.textContent=fmt(left);t.classList.toggle('low',left<60000);if(left<=0){clearInterval(tick);done()}};f();tick=setInterval(f,500)}
+const when=d=>d?new Date(d).toLocaleString([], {weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
+const NAMES={tf:'Paper 1: True / False',essay:'Paper 2: Essay',practical:'Steeplechase'};
+
+async function route(){
+  if(leaving){await leaving();leaving=null}
+  clearInterval(tick);$('#timer').textContent='';window.scrollTo(0,0);
+  const h=location.hash.slice(1)||'home';
+  try{
+    if(h==='admin')return admin();
+    if(!token)return join();
+    if(h==='tf')return await tfView();
+    if(h==='essay')return await essayView();
+    if(h==='practical')return await practicalView();
+    if(h==='results')return await results();
+    if(h==='board')return await board();
+    return await home();
+  }catch(e){app.innerHTML=`<div class="card"><p>${esc(e.message)}</p><a class="btn" href="#home">Back</a></div>`}
+}
+window.onhashchange=route;
+
+function join(){
+  app.innerHTML=`<div class="card"><h1>Join the mock</h1>
+  <label>Full name<input id="n" autocomplete="name"></label>
+  <label>Nickname (shown on the leaderboard)<input id="k" maxlength="20"></label>
+  <label>PIN (4 to 8 digits)<input id="p" type="password" inputmode="numeric" maxlength="8"></label>
+  <p class="mute">Coming back or changing phone? Use the same nickname and PIN.</p>
+  <button id="go" style="width:100%">Continue</button></div>`;
+  $('#go').onclick=async()=>{try{const d=await rpc('mock_join',{p_name:$('#n').value,p_nick:$('#k').value,p_pin:$('#p').value});token=d.token;store.set('mock_token',token);location.hash='home';route()}catch(e){toast(e.message)}};
+}
+
+async function home(){
+  const d=await rpc('mock_home',{p_token:token});
+  if(!d.paper){app.innerHTML='<div class="card">No exam is set yet. Check back soon.</div>';return}
+  const p=d.paper,s=p.settings;
+  const info={tf:`${s.tf_minutes} min · 100 marks`,essay:`${s.essay_minutes} min · 100 marks · type, dictate or photograph`,practical:`20 stations · ${s.station_seconds}s each · 40 marks`};
+  app.innerHTML=`<h1>${esc(p.title)}</h1><p class="mute">Signed in as <b>${esc(d.nickname)}</b> · <a href="#" id="out">log out</a><br>
+  ${p.opens_at?'Opens '+when(p.opens_at):''} ${p.closes_at?'· Closes '+when(p.closes_at):''}</p>`+
+  ['tf','essay','practical'].map(k=>{const a=d.sections[k],start=p.mode==='together'?(s[k+'_start']||p.opens_at):p.opens_at,
+    early=start&&now()<Date.parse(start),shut=p.closes_at&&now()>Date.parse(p.closes_at);
+    return `<div class="card"><h2>${NAMES[k]}</h2><p class="mute">${info[k]}</p>${a?.submitted?'<b class="good">✓ Submitted</b>':
+    early?`<span class="warn">Opens ${when(start)}</span>`:shut?'<span class="bad">Closed</span>':`<button data-s="${k}">${a?'Resume':'Start'}</button>`}</div>`}).join('')+
+  `<div class="row"><a class="btn grow" href="#results">My results</a><a class="btn ghost grow" href="#board">Leaderboard</a></div>`;
+  app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{
+    const k=b.dataset.s;
+    if(b.textContent==='Start'&&!confirm(k==='practical'?'Each station is timed and you cannot go back. The clock keeps running if you leave. Start now?':'The timer starts now and keeps running if you leave. Start?'))return;
+    location.hash=k});
+  $('#out').onclick=e=>{e.preventDefault();logout()};
+}
+
+// ---------- autosave shared by written papers ----------
+function saver(section,answers){
+  const key='mock_draft_'+token+'_'+section;let dirty=false,timer;
+  try{const local=JSON.parse(store.get(key));if(local){Object.assign(answers,local);dirty=true}}catch{}
+  const push=async(submit)=>{if(!dirty&&!submit)return;dirty=false;
+    try{await rpc('mock_save',{p_token:token,p_section:section,p_answers:answers,p_submit:!!submit});store.set(key,null)}
+    catch(e){dirty=true;if(submit)throw e;toast('Offline: your answers are kept on this device')}};
+  timer=setInterval(push,20000);
+  return{change(){dirty=true;store.set(key,JSON.stringify(answers))},push,stop:async()=>{clearInterval(timer);await push()},
+    async submit(ask){if(ask&&!confirm(ask))return;
+      try{await push(true)}catch(e){toast('Could not submit. Check your network and try again.');return setTimeout(()=>this.submit(),5000)}
+      clearInterval(timer);leaving=null;mark({token});toast('Submitted');location.hash='home'}};
+}
+
+async function tfView(){
+  const d=await rpc('mock_start',{p_token:token,p_section:'tf'});if(d.done){location.hash='home';return}
+  const ans=d.answers,S=saver('tf',ans),total=d.questions.length*5;leaving=S.stop;
+  app.innerHTML=d.questions.map(q=>`<div class="card" id="q${q.id}"><h2>${q.id}. ${esc(q.stem)}</h2>${q.items.map(i=>
+    `<div class="stmt"><p><b>${i.label}.</b> ${esc(i.text)}</p><div class="tfb" data-i="${i.id}">${['T','F'].map(v=>`<button class="${ans[i.id]===v?'on':''}">${v}</button>`).join('')}</div></div>`).join('')}</div>`).join('')+
+  `<div class="bar"><div><div class="row"><span class="grow" id="count"></span><button class="ghost" id="jump">Questions</button><button id="sub">Submit</button></div><div class="nums" id="nums" hidden></div></div></div>`;
+  const done=()=>Object.values(ans).filter(Boolean).length;
+  const count=()=>{$('#count').textContent=done()+' / '+total+' answered';
+    $('#nums').innerHTML=d.questions.map(q=>{const n=q.items.filter(i=>ans[i.id]).length;return `<button class="${n===5?'full':n?'part':''}" data-q="${q.id}">${q.id}</button>`}).join('')};
+  count();
+  app.onclick=e=>{const b=e.target.closest('button');if(!b)return;const g=b.closest('.tfb');
+    if(g){const i=g.dataset.i,v=b.textContent;ans[i]=ans[i]===v?'':v;[...g.children].forEach(c=>c.classList.toggle('on',c.textContent===ans[i]));S.change();count()}
+    else if(b.id==='jump')$('#nums').hidden=!$('#nums').hidden;
+    else if(b.dataset.q){$('#nums').hidden=true;$('#q'+b.dataset.q).scrollIntoView();window.scrollBy(0,-60)}
+    else if(b.id==='sub')S.submit(`Submit? ${total-done()} statements are blank. You cannot change answers afterwards.`)};
+  countdown(Date.parse(d.deadline),()=>S.submit());
+}
+
+function shrink(file){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),im=new Image();
+  im.onload=()=>{let max=1400,q=.7,out;do{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);out=c.toDataURL('image/jpeg',q);max*=.85}while(out.length>500000);URL.revokeObjectURL(u);ok(out)};
+  im.onerror=()=>no(new Error('Could not read that photo'));im.src=u})}
+
+async function essayView(){
+  const d=await rpc('mock_start',{p_token:token,p_section:'essay'});if(d.done){location.hash='home';return}
+  const ans=d.answers,S=saver('essay',ans),ups=d.uploads;let n=0,rec=null;
+  leaving=async()=>{rec?.stop();await S.stop()};
+  const Rec=window.SpeechRecognition||window.webkitSpeechRecognition;
+  const draw=()=>{rec?.stop();const q=d.questions[n],qid='e'+q.id;
+    app.innerHTML=`<div class="tabs">${d.questions.map((x,i)=>`<button class="${i===n?'on':''}" data-n="${i}">Q${x.id}${x.parts.some(p=>ans[p.id]?.trim())||ups.some(u=>u.qid==='e'+x.id)?' ✓':''}</button>`).join('')}</div>
+    <h2>${q.id}. ${esc(q.title)}</h2>`+q.parts.map(p=>`<div class="card"><p><b>(${p.label})</b> ${esc(p.text)} <span class="mute">[${p.marks}]</span></p>
+      <textarea data-p="${p.id}" placeholder="Type here">${esc(ans[p.id]||'')}</textarea>${Rec?`<button class="ghost" data-mic="${p.id}">🎤 Speak</button>`:'<span class="mute">To dictate, use the mic on your keyboard.</span>'}</div>`).join('')+
+    `<div class="card"><h2>Photos for question ${q.id}</h2><p class="mute">Handwritten answers or diagrams. Label parts (a, b, c). Good light, one page per photo, 10 in total.</p>
+      <div class="row thumbs">${ups.filter(u=>u.qid===qid).map(u=>`<span><img src="${u.data}" alt="Uploaded page"><br><button class="ghost" data-del="${u.id}">Remove</button></span>`).join('')}</div>
+      <label class="btn ghost">📷 Add photo<input type="file" accept="image/*" hidden id="f"></label></div>
+    <div class="bar"><div class="row"><span class="grow mute">Saves automatically</span>${n<d.questions.length-1?'<button id="next">Next question</button>':''}<button class="${n<d.questions.length-1?'ghost':''}" id="sub">Submit paper</button></div></div>`;
+    $('#f').onchange=async e=>{const f=e.target.files[0];if(!f)return;toast('Uploading…');try{const data=await shrink(f);const r=await rpc('mock_upload',{p_token:token,p_qid:qid,p_data:data});ups.push({id:r.id,qid,data});draw()}catch(x){toast(x.message)}};
+  };
+  app.oninput=e=>{const p=e.target.dataset.p;if(p){ans[p]=e.target.value;S.change()}};
+  app.onclick=async e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.n){n=+b.dataset.n;draw();window.scrollTo(0,0)}
+    else if(b.id==='next'){n++;draw();window.scrollTo(0,0)}
+    else if(b.id==='sub'){rec?.stop();S.submit('Submit the whole essay paper? You cannot change it afterwards.')}
+    else if(b.dataset.del){await rpc('mock_unupload',{p_token:token,p_id:+b.dataset.del});ups.splice(ups.findIndex(u=>u.id==b.dataset.del),1);draw()}
+    else if(b.dataset.mic){if(rec){const same=rec.id===b.dataset.mic;rec.stop();if(same)return}
+      const id=b.dataset.mic,box=app.querySelector(`[data-p="${id}"]`),r=new Rec();r.id=id;r.lang='en-NG';r.continuous=true;rec=r;
+      r.onresult=v=>{for(let i=v.resultIndex;i<v.results.length;i++)if(v.results[i].isFinal){box.value+=(box.value?' ':'')+v.results[i][0].transcript.trim();ans[id]=box.value;S.change()}};
+      r.onend=()=>{b.textContent='🎤 Speak';if(rec===r)rec=null};r.onerror=()=>toast('Voice did not work. Use your keyboard mic instead.');
+      r.start();b.textContent='⏹ Stop'}};
+  draw();countdown(Date.parse(d.deadline),()=>{rec?.stop();S.submit()});
+}
+
+async function practicalView(){
+  let d=await rpc('mock_start',{p_token:token,p_section:'practical'}),cur={},busy=false,alive=true;
+  leaving=async()=>{alive=false};
+  async function next(){if(busy||!alive)return;busy=true;clearInterval(tick);
+    const station=d.station;
+    try{d=await rpc('mock_station',{p_token:token,p_station:station,p_answers:cur});busy=false;if(alive)draw()}
+    catch(e){busy=false;toast('Network problem, retrying…');setTimeout(next,2000)}}
+  function draw(){
+    if(d.done){mark({token});toast('Steeplechase submitted');location.hash='home';return}
+    const q=d.questions;cur={};for(const x of q.qa)cur[x.id]=d.answers[x.id]||'';
+    app.innerHTML=`<p class="mute">Station ${d.station+1} of ${d.total} · tap the picture to enlarge</p><div class="card"><img class="st" src="${q.image}" alt="Specimen for station ${q.id}">
+    ${q.qa.map((x,i)=>`<label><p><b>${'AB'[i]}.</b> ${esc(x.text)}</p><input data-a="${x.id}" value="${esc(cur[x.id])}" autocomplete="off" autocorrect="off" spellcheck="false"></label>`).join('')}</div>
+    <div class="bar"><div class="row"><span class="grow mute">No going back</span><button id="nx">${d.station+1===d.total?'Finish':'Next station'}</button></div></div>`;
+    window.scrollTo(0,0);countdown(Date.parse(d.station_ends),next);
+  }
+  app.oninput=e=>{if(e.target.dataset.a)cur[e.target.dataset.a]=e.target.value};
+  app.onclick=e=>{if(e.target.matches('img.st'))e.target.classList.toggle('zoom');if(e.target.id==='nx')next()};
+  app.onkeydown=e=>{if(e.key==='Enter'&&e.target.dataset.a){const all=[...app.querySelectorAll('[data-a]')],i=all.indexOf(e.target);i<all.length-1?all[i+1].focus():next()}};
+  draw();
+}
+
+async function results(){
+  const d=await rpc('mock_results',{p_token:token});
+  if(!d.released){app.innerHTML='<div class="card"><h2>Results are not out yet</h2><p class="mute">They will appear here when the exam closes.</p><a class="btn" href="#home">Back</a></div>';return}
+  const A=d.attempts,K=d.key,Q=d.questions;let tab='over',wrongOnly=true;
+  const pending=Object.values(A).some(a=>a.mark_state!=='done');
+  const topics={};for(const s in A)for(const q in A[s].marks){const m=A[s].marks[q];if(m.by==='pending')continue;const t=K[s][q].topic;topics[t]??={s:0,m:0};topics[t].s+=m.score;topics[t].m+=m.max}
+  const cls=q=>d.class[q]!=null?`<span class="mute">Class: ${Math.round(d.class[q]*100)}%</span>`:'';
+  const badge=m=>!m?'<span class="mute">not attempted</span>':m.by==='pending'?'<span class="warn">being marked</span>':`<b class="${m.score===m.max?'good':m.score?'warn':'bad'}">${m.score}/${m.max}</b>`;
+  const list=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
+  function body(){
+    if(tab==='over'){const tot=Object.values(A).reduce((s,a)=>s+ +a.score,0);
+      return `<div class="card"><h2>${tot} / 240</h2>${['tf','essay','practical'].map(k=>`<div class="row"><span class="grow">${NAMES[k]}</span><b>${A[k]?.submitted?A[k].score+' / '+A[k].max:'—'}</b></div>`).join('')}
+      ${pending?'<p class="warn">Some answers are still being marked, so your score may rise.</p><button id="retry">Mark my answers now</button>':''}<p class="mute">AI marks are estimates. Ask the admin to check any you disagree with.</p></div>
+      <div class="card"><h2>Where to focus (weakest first)</h2>${Object.entries(topics).sort((a,b)=>a[1].s/a[1].m-b[1].s/b[1].m).map(([t,v])=>{const p=Math.round(100*v.s/v.m);return `<p style="margin:10px 0 4px">${esc(t)} <b style="float:right">${p}%</b></p><div class="meter"><i style="width:${p}%"></i></div>`}).join('')||'<p class="mute">Nothing marked yet.</p>'}</div>`}
+    const a=A[tab]||{answers:{},marks:{}},M=a.marks,show=id=>!wrongOnly||!M[id]||M[id].score<M[id].max;
+    const toggle=`<p><label><input type="checkbox" id="w" style="width:auto" ${wrongOnly?'checked':''}> Show only what I lost marks on</label></p>`;
+    if(tab==='tf')return toggle+Q.tf.map(q=>{const it=q.items.filter(i=>show(i.id));return it.length?`<div class="card"><h2>${q.id}. ${esc(q.stem)}</h2>${it.map(i=>{const k=K.tf[i.id],u=a.answers[i.id];return `<div class="stmt"><p><b>${i.label}.</b> ${esc(i.text)}<br><span class="${u===(k.a?'T':'F')?'good':'bad'}">You: ${u||'blank'}</span> · Answer: <b>${k.a?'True':'False'}</b> · ${cls(i.id)}<span class="why" style="display:block">${esc(k.why)}</span></p></div>`}).join('')}</div>`:''}).join('');
+    if(tab==='practical')return toggle+Q.practical.map(s=>{const it=s.qa.filter(x=>show(x.id));return it.length?`<div class="card"><h2>Station ${s.id}</h2><img class="st" src="${s.image}" alt="">${it.map(x=>{const k=K.practical[x.id],m=M[x.id];return `<p><b>${esc(x.text)}</b> ${badge(m)}<br>You: ${esc(a.answers[x.id]||'blank')}<br>Answer: <b>${esc(k.answer)}</b><span class="why" style="display:block">${esc(k.why)}${m?.note?'<br>'+esc(m.note):''}</span>${cls(x.id)}</p>`}).join('')}</div>`:''}).join('');
+    return Q.essay.map(q=>`<div class="card"><h2>${q.id}. ${esc(q.title)}</h2>${q.parts.map(p=>{const m=M[p.id],k=K.essay[p.id];return `<details><summary>(${p.label}) ${badge(m)}</summary><p>${esc(p.text)}</p><p class="mute">Your answer:</p><p style="white-space:pre-wrap">${esc(a.answers[p.id]||'(nothing typed)')}</p>
+      ${m?.note?`<p class="why">${esc(m.note)}</p>`:''}${m?.got?.length?`<p class="good">You got</p><ul>${list(m.got)}</ul>`:''}${m?.missed?.length?`<p class="bad">Missing</p><ul>${list(m.missed)}</ul>`:''}
+      <details><summary>Full marking guide</summary><ul>${k.points.map(x=>`<li>[${x.m}] ${esc(x.t)}</li>`).join('')}</ul></details></details>`}).join('')}</div>`).join('');
+  }
+  function draw(){app.innerHTML=`<div class="tabs">${[['over','Overview'],['tf','True/False'],['essay','Essay'],['practical','Steeplechase']].map(([k,l])=>`<button data-t="${k}" class="${tab===k?'on':''}">${l}</button>`).join('')}</div>${body()}`}
+  app.onclick=async e=>{const t=e.target.dataset.t;if(t){tab=t;draw()}if(e.target.id==='retry'){e.target.disabled=true;e.target.textContent='Marking…';const err=await mark({token});if(err)toast('The marker is busy. Try again later.');route()}};
+  app.onchange=e=>{if(e.target.id==='w'){wrongOnly=e.target.checked;draw()}};
+  draw();
+}
+
+async function board(){
+  const d=await rpc('mock_leaderboard',{p_token:token});
+  app.innerHTML=d.released?`<div class="card"><h2>Leaderboard</h2><table><tr><th>#</th><th>Nickname</th><th>T/F</th><th>Essay</th><th>Prac</th><th>Total</th></tr>${d.rows.map((r,i)=>`<tr class="${r.me?'me':''}"><td>${i+1}</td><td>${esc(r.nickname)}${r.pending?' *':''}</td><td>${r.tf??'—'}</td><td>${r.essay??'—'}</td><td>${r.practical??'—'}</td><td>${r.total}</td></tr>`).join('')}</table><p class="mute">* still being marked</p></div>`
+  :'<div class="card">The leaderboard opens with the results.</div>';
+}
+
+// ---------- admin ----------
+let pass='';
+const local=d=>d?new Date(Date.parse(d)-new Date(d).getTimezoneOffset()*60000).toISOString().slice(0,16):'';
+const iso=v=>v?new Date(v).toISOString():'';
+async function admin(){
+  if(!pass){app.innerHTML='<div class="card"><h2>Admin</h2><input type="password" id="pw" placeholder="Passcode"><button id="go">Open</button></div>';
+    app.onclick=async e=>{if(e.target.id==='go'){pass=$('#pw').value;try{await rpc('mock_admin',{p_pass:pass,p_action:'list'});admin()}catch(x){pass='';toast(x.message)}}};return}
+  const call=(a,data={})=>rpc('mock_admin',{p_pass:pass,p_action:a,p_data:data});
+  let d=await call('list');
+  function draw(){
+    app.innerHTML=`<div class="card"><h2>Add or update a paper</h2><p class="mute">Choose the PRIVATE .json file from your device.</p><input type="file" id="imp" accept=".json"></div>`+
+    d.papers.map((p,i)=>{const s=p.settings;return `<div class="card" data-paper="${i}"><h2>${esc(p.title)}</h2>
+      <label><input type="checkbox" class="active" style="width:auto" ${p.active?'checked':''}> Active (students see this one)</label>
+      <label>Timing<select class="mode"><option value="personal" ${p.mode!=='together'?'selected':''}>Personal timer: start any time while open</option><option value="together" ${p.mode==='together'?'selected':''}>Together: one clock for everyone</option></select></label>
+      <label>Opens<input type="datetime-local" class="opens" value="${local(p.opens_at)}"></label><label>Closes<input type="datetime-local" class="closes" value="${local(p.closes_at)}"></label>
+      <details><summary>Lengths and start times</summary>${[['tf_minutes','True/False minutes'],['essay_minutes','Essay minutes'],['station_seconds','Seconds per station']].map(([k,l])=>`<label>${l}<input type="number" class="${k}" value="${s[k]}"></label>`).join('')}
+      <p class="mute">Only for "Together" mode. Blank means the opening time.</p>${['tf','essay','practical'].map(k=>`<label>${NAMES[k]} starts<input type="datetime-local" class="${k}_start" value="${local(s[k+'_start'])}"></label>`).join('')}</details>
+      <label>Show results<select class="release">${[['closed','After the closing time'],['submit','When a student finishes all 3 (answers could leak)'],['now','Right now, to everyone']].map(([v,l])=>`<option value="${v}" ${p.release===v?'selected':''}>${l}</option>`).join('')}</select></label>
+      <button data-save="${i}">Save</button></div>`}).join('')+
+    `<div class="card"><h2>Submissions</h2><p class="mute">${d.attempts.filter(a=>a.submitted&&a.mark_state!=='done').length} waiting for AI marking</p><div class="row"><button id="markall">Mark all waiting</button><button class="ghost" id="csv">Download CSV</button></div>
+      <table><tr><th>Name</th><th>Paper</th><th>Score</th><th></th></tr>${d.attempts.map(a=>`<tr><td>${esc(a.name)}<br><span class="mute">${esc(a.nickname)}</span></td><td>${a.section}</td><td>${a.submitted?a.score+'/'+a.max+(a.mark_state!=='done'?' *':''):'writing'}</td><td><button class="ghost" data-view="${a.id}">Open</button></td></tr>`).join('')}</table></div>`;
+    $('#imp').onchange=async e=>{try{toast('Uploading paper…');d=await call('import',JSON.parse(await e.target.files[0].text()));draw();toast('Paper saved. Now set the times and tick Active.')}catch(x){toast(x.message)}};
+  }
+  async function view(id){
+    const r=await call('attempt',{id}),a=r.attempt;
+    app.innerHTML=`<p><button class="ghost" id="back">← Back</button> <button class="ghost" data-reset="${id}">Delete attempt (allow retake)</button></p>${r.uploads.map(u=>`<div class="card"><p>Photo for ${u.qid}</p><img style="width:100%" src="${u.data}" alt=""></div>`).join('')}`+
+    Object.keys(r.key).sort().map(q=>{const m=a.marks[q],k=r.key[q];return `<div class="card"><b>${q}</b> <span class="mute">${k.answer?'Key: '+esc(k.answer):k.a!=null?'Key: '+(k.a?'T':'F'):''}</span><p style="white-space:pre-wrap">${esc(a.answers[q]||'(blank)')}</p>${m?`<p class="mute">${esc(m.by)} ${esc(m.note||'')}</p><div class="row"><input type="number" step="0.5" min="0" max="${m.max}" value="${m.score}" style="width:90px" data-score="${q}"><span>/ ${m.max}</span><button class="ghost" data-ov="${q}" data-id="${id}">Set mark</button></div>`:''}</div>`}).join('');
+  }
+  app.onclick=async e=>{const t=e.target;try{
+    if(t.dataset.save!=null){const i=t.dataset.save,p=d.papers[i],c=app.querySelector(`[data-paper="${i}"]`),v=k=>c.querySelector('.'+k).value;
+      const settings={tf_minutes:+v('tf_minutes'),essay_minutes:+v('essay_minutes'),station_seconds:+v('station_seconds')};
+      for(const k of ['tf','essay','practical'])if(v(k+'_start'))settings[k+'_start']=iso(v(k+'_start'));
+      d=await call('settings',{id:p.id,active:c.querySelector('.active').checked,mode:v('mode'),release:v('release'),opens_at:iso(v('opens')),closes_at:iso(v('closes')),settings});draw();toast('Saved')}
+    else if(t.dataset.view)await view(+t.dataset.view);
+    else if(t.id==='back'){d=await call('list');draw()}
+    else if(t.dataset.ov){await call('override',{id:+t.dataset.id,qid:t.dataset.ov,score:+app.querySelector(`[data-score="${t.dataset.ov}"]`).value});toast('Mark updated')}
+    else if(t.dataset.reset){if(confirm('Delete this attempt and its answers?')){d=await call('reset',{id:+t.dataset.reset});draw()}}
+    else if(t.id==='markall'){t.disabled=true;const err=await mark({pass});d=await call('list');draw();toast(err?'Stopped: '+err.slice(0,120):'All marked')}
+    else if(t.id==='csv'){const rows=[['name','nickname','paper','section','score','max','status'],...d.attempts.map(a=>[a.name,a.nickname,a.paper_id,a.section,a.score,a.max,a.mark_state])];
+      const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([rows.map(r=>r.map(x=>'"'+String(x).replace(/^[=+\-@]/,"'$&").replace(/"/g,'""')+'"').join(',')).join('\n')],{type:'text/csv'}));l.download='mock-scores.csv';l.click()}
+  }catch(x){toast(x.message)}};
+  draw();
+}
+
+// each screen sets its own handlers, so clear the old ones first
+const _route=route;route=function(){app.onclick=app.oninput=app.onchange=app.onkeydown=null;return _route()};
+window.onhashchange=()=>route();
+route();
+</script>
+</body>
+</html>
