@@ -9,7 +9,9 @@
 <meta name="theme-color" content="#17304a">
 <style>
 :root{--bg:#eef0f3;--card:#fff;--ink:#132033;--mute:#566274;--line:#d5dae1;--brand:#17304a;--acc:#17304a;--on:#fff;--mark:#b3202e;--good:#17703a;--bad:#b3202e;--warn:#8f5200;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif",Georgia,serif}
-@media(prefers-color-scheme:dark){:root{--bg:#0d131b;--card:#151e29;--ink:#e7ecf2;--mute:#99a6b8;--line:#2a3747;--brand:#0a1522;--acc:#9fc0e8;--on:#0a1522;--mark:#ff7a84;--good:#57cc85;--bad:#ff7a84;--warn:#eeb052}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d131b;--card:#151e29;--ink:#e7ecf2;--mute:#99a6b8;--line:#2a3747;--brand:#0a1522;--acc:#9fc0e8;--on:#0a1522;--mark:#ff7a84;--good:#57cc85;--bad:#ff7a84;--warn:#eeb052}}
+:root[data-theme=dark]{--bg:#0d131b;--card:#151e29;--ink:#e7ecf2;--mute:#99a6b8;--line:#2a3747;--brand:#0a1522;--acc:#9fc0e8;--on:#0a1522;--mark:#ff7a84;--good:#57cc85;--bad:#ff7a84;--warn:#eeb052}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header{position:sticky;top:0;z-index:5;background:var(--brand);color:#fff;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
@@ -33,7 +35,7 @@ button:disabled{opacity:.5}
 .tfb button.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
 .bar{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px}
 .bar>div{max-width:692px;margin:auto}
-.nums{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:8px}
+.nums{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:8px}.nums[hidden]{display:none}
 .nums button{padding:0;min-height:38px;background:transparent;color:var(--ink);border:1px solid var(--line)}
 .nums button.part{border-color:var(--warn)}.nums button.full{background:var(--acc);color:var(--on)}
 .tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px}
@@ -72,10 +74,21 @@ td{font-variant-numeric:tabular-nums}
 .art{display:block;width:100%;max-width:320px;height:auto;margin:0 auto 6px;fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .art .m{stroke:var(--mark)}
 header a{display:flex;align-items:center;gap:8px}header img{width:26px;height:26px;border-radius:6px}
+.tools{display:flex;align-items:center;gap:4px}
+header button{background:transparent;color:#fff;border:0;min-height:36px;padding:4px 8px;font-size:18px}
+#timer{margin-right:6px}
+#net{position:fixed;top:64px;left:50%;transform:translateX(-50%);z-index:8;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:14px;box-shadow:0 2px 10px #0004;display:flex;gap:8px;align-items:center;white-space:nowrap}
+#net[hidden]{display:none}
+#net i{width:12px;height:12px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--acc);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#lock{position:fixed;inset:0;z-index:7;background:#000a;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font-size:18px}
+#lock[hidden]{display:none}
 </style>
 </head>
 <body>
-<header><a href="#home"><img src="icon.png" alt="">Mock Exam</a><span id="timer"></span></header>
+<header><a href="#home"><img src="icon.png" alt="">Mock Exam</a><span class="tools"><span id="timer"></span><button id="snd" aria-label="Sound on or off"></button><button id="thm" aria-label="Light or dark mode"></button></span></header>
+<div id="net" hidden><i></i><span></span></div>
+<div id="lock" hidden></div>
 <main id="app"></main>
 <div id="toast"></div>
 <dialog id="dlg"><h2 id="dt"></h2><p id="dm"></p><div class="row"><button class="ghost" id="dno">Cancel</button><button id="dyes"></button></div></dialog>
@@ -86,6 +99,23 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
 let token=store.get('mock_token'), skew=0, tick=null, leaving=null;
 const now=()=>Date.now()+skew;
+const isDark=()=>(document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark';
+function theme(t){if(t)document.documentElement.dataset.theme=t;$('#thm').textContent=isDark()?'☀️':'🌙'}
+theme(store.get('mock_theme'));
+$('#thm').onclick=()=>{const t=isDark()?'light':'dark';store.set('mock_theme',t);theme(t)};
+// bell: made in the browser, so there is no sound file to download
+let actx=null,muted=store.get('mock_mute')==='1';
+const speaker=()=>$('#snd').textContent=muted?'🔕':'🔔';speaker();
+function unlock(){try{actx??=new(window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume()}catch{}}
+addEventListener('pointerdown',unlock);addEventListener('keydown',unlock);
+function bell(){if(muted||!actx)return;const t=actx.currentTime;for(const at of[0,.35]){for(const[f,v]of[[880,.35],[1760,.15],[2637,.07]]){const o=actx.createOscillator(),g=actx.createGain();o.frequency.value=f;g.gain.setValueAtTime(v,t+at);g.gain.exponentialRampToValueAtTime(.001,t+at+1);o.connect(g).connect(actx.destination);o.start(t+at);o.stop(t+at+1.05)}}navigator.vibrate?.(200)}
+$('#snd').onclick=()=>{muted=!muted;store.set('mock_mute',muted?'1':null);speaker();unlock();bell()};
+let busyCount=0,busyTimer;
+function net(){const off=navigator.onLine===false,n=$('#net');clearTimeout(busyTimer);
+  const show=m=>{n.querySelector('span').textContent=m;n.hidden=false};
+  if(off)show('No internet. Trying again when it returns');else if(busyCount){busyTimer=setTimeout(()=>show('Loading…'),400)}else n.hidden=true}
+addEventListener('online',net);addEventListener('offline',net);
+const lock=m=>{$('#lock').textContent=m||'';$('#lock').hidden=!m};
 function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',4000)}
 function ask(title,msg,yes){return new Promise(ok=>{const d=$('#dlg');if(d.open)d.close();
   $('#dt').textContent=title;$('#dm').textContent=msg;$('#dyes').textContent=yes;
@@ -95,8 +125,14 @@ const BACK='<a class="btn ghost back" href="#home">← Back</a>';
 const pct=(s,m)=>Math.round(100*s/m);
 function headers(){const h={apikey:CONFIG.key,'Content-Type':'application/json'};if(CONFIG.key.startsWith('ey'))h.Authorization='Bearer '+CONFIG.key;return h}
 async function rpc(name,args){
-  const r=await fetch(CONFIG.url+'/rest/v1/rpc/'+name,{method:'POST',headers:headers(),body:JSON.stringify(args)});
-  const d=await r.json().catch(()=>null);
+  const quiet=name==='mock_save'&&!args.p_submit;
+  const stop=new AbortController(),limit=setTimeout(()=>stop.abort(),name==='mock_station'?15000:60000);
+  if(!quiet){busyCount++;net()}
+  let r,d;
+  try{r=await fetch(CONFIG.url+'/rest/v1/rpc/'+name,{method:'POST',headers:headers(),body:JSON.stringify(args),signal:stop.signal});
+    d=await r.json().catch(e=>{if(r.ok)throw e;return null})}
+  catch(e){throw new Error('Slow or no network. Please try again.')}
+  finally{clearTimeout(limit);if(!quiet){busyCount--;net()}}
   if(!r.ok||d?.error){const m=d?.error||d?.message||'Network problem';if(m.includes('log in')){logout()}throw new Error(m)}
   if(d?.now)skew=Date.parse(d.now)-Date.now();
   return d;
@@ -110,7 +146,9 @@ async function mark(body){ // ask the AI marker to work through the queue
 }
 function logout(){token=null;store.set('mock_token',null);location.hash='join';route()}
 function fmt(ms){let s=Math.max(0,Math.ceil(ms/1000)),h=s/3600|0,m=(s%3600)/60|0;s%=60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
-function countdown(end,done){clearInterval(tick);const t=$('#timer');const f=()=>{const left=end-now();t.textContent=fmt(left);t.classList.toggle('low',left<60000);if(left<=0){clearInterval(tick);done()}};f();tick=setInterval(f,500)}
+function countdown(end,done,low=60000){clearInterval(tick);const t=$('#timer');let over=false;
+  const f=()=>{const left=end-now();t.textContent=fmt(left);t.classList.toggle('low',left<low);if(left<=0&&!over){over=true;clearInterval(tick);bell();done()}};
+  tick=setInterval(f,500);f()}
 const when=d=>d?new Date(d).toLocaleString([], {weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
 const icon=d=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const ICONS={tf:icon('<path d="M3 7l3 3 5-6M3 16l6 6M9 16l-6 6M14 7h7M14 19h7"/>'),
@@ -127,7 +165,7 @@ const NAMES={tf:'Paper 1: True / False',essay:'Paper 2: Essay',practical:'Steepl
 async function route(){
   if($('#dlg').open)$('#dlg').close();
   if(leaving){await leaving();leaving=null}
-  clearInterval(tick);$('#timer').textContent='';window.scrollTo(0,0);
+  clearInterval(tick);$('#timer').textContent='';lock();window.scrollTo(0,0);
   const h=location.hash.slice(1)||'home';
   try{
     if(h==='admin')return admin();
@@ -188,9 +226,9 @@ function saver(section,answers){
     catch(e){dirty=true;if(submit)throw e;toast('Offline: your answers are kept on this device')}};
   timer=setInterval(push,20000);
   return{change(){dirty=true;store.set(key,JSON.stringify(answers))},push,stop:async()=>{clearInterval(timer);await push()},
-    async submit(msg){if(msg){if(!await ask('Submit paper?',msg,'Submit'))return}else if($('#dlg').open)$('#dlg').close();
+    async submit(msg){if(msg){if(!await ask('Submit paper?',msg,'Submit'))return}else{if($('#dlg').open)$('#dlg').close();document.activeElement?.blur();lock('Time is up. Sending your answers. Keep this page open.')}
       try{await push(true)}catch(e){toast('Could not submit. Check your network and try again.');return setTimeout(()=>this.submit(),5000)}
-      clearInterval(timer);leaving=null;mark({token});toast('Submitted');location.hash='home'}};
+      clearInterval(timer);leaving=null;lock();mark({token});toast('Submitted');location.hash='home'}};
 }
 
 async function tfView(){
@@ -245,21 +283,27 @@ async function essayView(){
 }
 
 async function practicalView(){
+  const key='mock_station_'+token,read=()=>{try{return JSON.parse(store.get(key))}catch{return null}};
+  const send=x=>rpc('mock_station',{p_token:token,p_station:x.station,p_answers:x.answers});
+  const old=read();if(old?.sent)await send(old).then(()=>store.set(key,null)).catch(e=>{if(!e.message.includes('Start the section'))throw e});
   let d=await rpc('mock_start',{p_token:token,p_section:'practical'}),cur={},busy=false,alive=true;
   leaving=async()=>{alive=false};
   async function next(){if(busy||!alive)return;busy=true;clearInterval(tick);
-    const station=d.station;
-    try{d=await rpc('mock_station',{p_token:token,p_station:station,p_answers:cur});busy=false;if(alive)draw()}
-    catch(e){busy=false;toast('Network problem, retrying…');setTimeout(next,2000)}}
+    const out={station:d.station,answers:cur,sent:true};store.set(key,JSON.stringify(out));
+    app.querySelectorAll('[data-a],#nx').forEach(x=>x.disabled=true);
+    for(;alive;){
+      try{d=await send(out);break}
+      catch(e){toast('Weak network. Your answers are saved, retrying…');await new Promise(z=>setTimeout(z,2000))}}
+    if(!alive)return;store.set(key,null);busy=false;draw()}
   function draw(){
-    if(d.done){mark({token});toast('Steeplechase submitted');location.hash='home';return}
-    const q=d.questions;cur={};for(const x of q.qa)cur[x.id]=d.answers[x.id]||'';
+    if(d.done){store.set(key,null);mark({token});toast('Steeplechase submitted');location.hash='home';return}
+    const q=d.questions;cur={};const saved=read();for(const x of q.qa)cur[x.id]=(saved?.station===d.station?saved.answers[x.id]:d.answers[x.id])||'';
     app.innerHTML=`<p class="mute">Station ${d.station+1} of ${d.total} · tap the picture to enlarge</p><div class="card"><img class="st" src="${q.image}" alt="Specimen for station ${q.id}">
     ${q.qa.map((x,i)=>`<label><p><b>${'AB'[i]}.</b> ${esc(x.text)}</p><input data-a="${x.id}" value="${esc(cur[x.id])}" autocomplete="off" autocorrect="off" spellcheck="false"></label>`).join('')}</div>
     <div class="bar"><div class="row"><span class="grow mute">No going back</span><button id="nx">${d.station+1===d.total?'Finish':'Next station'}</button></div></div>`;
-    window.scrollTo(0,0);countdown(Date.parse(d.station_ends),next);
+    window.scrollTo(0,0);countdown(Date.parse(d.station_ends),next,10000);
   }
-  app.oninput=e=>{if(e.target.dataset.a)cur[e.target.dataset.a]=e.target.value};
+  app.oninput=e=>{if(e.target.dataset.a){cur[e.target.dataset.a]=e.target.value;store.set(key,JSON.stringify({station:d.station,answers:cur}))}};
   app.onclick=e=>{if(e.target.matches('img.st'))e.target.classList.toggle('zoom');if(e.target.id==='nx')next()};
   app.onkeydown=e=>{if(e.key==='Enter'&&e.target.dataset.a){const all=[...app.querySelectorAll('[data-a]')],i=all.indexOf(e.target);i<all.length-1?all[i+1].focus():next()}};
   draw();
