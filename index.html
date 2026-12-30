@@ -46,12 +46,18 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 4px;b
 tr.me{font-weight:700;color:var(--acc)}
 details summary{cursor:pointer;font-weight:600;padding:4px 0}
 #toast{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;background:#111;color:#fff;padding:10px 14px;border-radius:10px;display:none;max-width:90%;z-index:9}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);padding:20px;width:min(92vw,380px)}
+dialog::backdrop{background:rgba(0,0,0,.55)}dialog h2{margin-top:0}
+dialog .row button{flex:1}
+.back{margin-bottom:10px}
+footer{text-align:center;color:var(--mute);font-size:13px;margin-top:20px}
 </style>
 </head>
 <body>
 <header><a href="#home">Mock Exam</a><span id="timer"></span></header>
 <main id="app"></main>
 <div id="toast"></div>
+<dialog id="dlg"><h2 id="dt"></h2><p id="dm"></p><div class="row"><button class="ghost" id="dno">Cancel</button><button id="dyes"></button></div></dialog>
 <script src="config.js"></script>
 <script>
 const $=s=>document.querySelector(s), app=$('#app');
@@ -60,6 +66,12 @@ const store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:
 let token=store.get('mock_token'), skew=0, tick=null, leaving=null;
 const now=()=>Date.now()+skew;
 function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',4000)}
+function ask(title,msg,yes){return new Promise(ok=>{const d=$('#dlg');if(d.open)d.close();
+  $('#dt').textContent=title;$('#dm').textContent=msg;$('#dyes').textContent=yes;
+  let answer=false;$('#dyes').onclick=()=>{answer=true;d.close();d.onclose=null;ok(true)};$('#dno').onclick=()=>{d.close();d.onclose=null;ok(false)};
+  d.onclose=()=>{d.onclose=null;ok(answer)};d.showModal()})}
+const BACK='<a class="btn ghost back" href="#home">← Back</a>';
+const pct=(s,m)=>Math.round(100*s/m);
 function headers(){const h={apikey:CONFIG.key,'Content-Type':'application/json'};if(CONFIG.key.startsWith('ey'))h.Authorization='Bearer '+CONFIG.key;return h}
 async function rpc(name,args){
   const r=await fetch(CONFIG.url+'/rest/v1/rpc/'+name,{method:'POST',headers:headers(),body:JSON.stringify(args)});
@@ -82,6 +94,7 @@ const when=d=>d?new Date(d).toLocaleString([], {weekday:'short',day:'numeric',mo
 const NAMES={tf:'Paper 1: True / False',essay:'Paper 2: Essay',practical:'Steeplechase'};
 
 async function route(){
+  if($('#dlg').open)$('#dlg').close();
   if(leaving){await leaving();leaving=null}
   clearInterval(tick);$('#timer').textContent='';window.scrollTo(0,0);
   const h=location.hash.slice(1)||'home';
@@ -99,7 +112,7 @@ async function route(){
 window.onhashchange=route;
 
 function join(){
-  app.innerHTML=`<div class="card"><h1>Join the mock</h1>
+  app.innerHTML=(CONFIG.credit?'<footer>'+esc(CONFIG.credit)+'</footer>':'')+`<div class="card"><h1>Join the mock</h1>
   <label>Full name<input id="n" autocomplete="name"></label>
   <label>Nickname (shown on the leaderboard)<input id="k" maxlength="20"></label>
   <label>PIN (4 to 8 digits)<input id="p" type="password" inputmode="numeric" maxlength="8"></label>
@@ -119,10 +132,10 @@ async function home(){
     early=start&&now()<Date.parse(start),shut=p.closes_at&&now()>Date.parse(p.closes_at);
     return `<div class="card"><h2>${NAMES[k]}</h2><p class="mute">${info[k]}</p>${a?.submitted?'<b class="good">✓ Submitted</b>':
     early?`<span class="warn">Opens ${when(start)}</span>`:shut?'<span class="bad">Closed</span>':`<button data-s="${k}">${a?'Resume':'Start'}</button>`}</div>`}).join('')+
-  `<div class="row"><a class="btn grow" href="#results">My results</a><a class="btn ghost grow" href="#board">Leaderboard</a></div>`;
-  app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{
+  `<div class="row"><a class="btn grow" href="#results">My results</a><a class="btn ghost grow" href="#board">Leaderboard</a></div>`+(CONFIG.credit?'<footer>'+esc(CONFIG.credit)+'</footer>':'');
+  app.querySelectorAll('[data-s]').forEach(b=>b.onclick=async()=>{
     const k=b.dataset.s;
-    if(b.textContent==='Start'&&!confirm(k==='practical'?'Each station is timed and you cannot go back. The clock keeps running if you leave. Start now?':'The timer starts now and keeps running if you leave. Start?'))return;
+    if(b.textContent==='Start'&&!await ask('Start '+NAMES[k]+'?',k==='practical'?'Each station is timed and you cannot go back. The clock keeps running if you leave.':'The timer starts now and keeps running if you leave.','Start now'))return;
     location.hash=k});
   $('#out').onclick=e=>{e.preventDefault();logout()};
 }
@@ -136,7 +149,7 @@ function saver(section,answers){
     catch(e){dirty=true;if(submit)throw e;toast('Offline: your answers are kept on this device')}};
   timer=setInterval(push,20000);
   return{change(){dirty=true;store.set(key,JSON.stringify(answers))},push,stop:async()=>{clearInterval(timer);await push()},
-    async submit(ask){if(ask&&!confirm(ask))return;
+    async submit(msg){if(msg){if(!await ask('Submit paper?',msg,'Submit'))return}else if($('#dlg').open)$('#dlg').close();
       try{await push(true)}catch(e){toast('Could not submit. Check your network and try again.');return setTimeout(()=>this.submit(),5000)}
       clearInterval(timer);leaving=null;mark({token});toast('Submitted');location.hash='home'}};
 }
@@ -155,7 +168,7 @@ async function tfView(){
     if(g){const i=g.dataset.i,v=b.textContent;ans[i]=ans[i]===v?'':v;[...g.children].forEach(c=>c.classList.toggle('on',c.textContent===ans[i]));S.change();count()}
     else if(b.id==='jump')$('#nums').hidden=!$('#nums').hidden;
     else if(b.dataset.q){$('#nums').hidden=true;$('#q'+b.dataset.q).scrollIntoView();window.scrollBy(0,-60)}
-    else if(b.id==='sub')S.submit(`Submit? ${total-done()} statements are blank. You cannot change answers afterwards.`)};
+    else if(b.id==='sub')S.submit(`${total-done()} statements are blank. You cannot change answers afterwards.`)};
   countdown(Date.parse(d.deadline),()=>S.submit());
 }
 
@@ -182,7 +195,7 @@ async function essayView(){
   app.onclick=async e=>{const b=e.target.closest('button');if(!b)return;
     if(b.dataset.n){n=+b.dataset.n;draw();window.scrollTo(0,0)}
     else if(b.id==='next'){n++;draw();window.scrollTo(0,0)}
-    else if(b.id==='sub'){rec?.stop();S.submit('Submit the whole essay paper? You cannot change it afterwards.')}
+    else if(b.id==='sub'){rec?.stop();S.submit('This submits all 5 essay questions. You cannot change them afterwards.')}
     else if(b.dataset.del){await rpc('mock_unupload',{p_token:token,p_id:+b.dataset.del});ups.splice(ups.findIndex(u=>u.id==b.dataset.del),1);draw()}
     else if(b.dataset.mic){if(rec){const same=rec.id===b.dataset.mic;rec.stop();if(same)return}
       const id=b.dataset.mic,box=app.querySelector(`[data-p="${id}"]`),r=new Rec();r.id=id;r.lang='en-NG';r.continuous=true;rec=r;
@@ -224,7 +237,7 @@ async function results(){
   const list=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
   function body(){
     if(tab==='over'){const tot=Object.values(A).reduce((s,a)=>s+ +a.score,0);
-      return `<div class="card"><h2>${tot} / 240</h2>${['tf','essay','practical'].map(k=>`<div class="row"><span class="grow">${NAMES[k]}</span><b>${A[k]?.submitted?A[k].score+' / '+A[k].max:'—'}</b></div>`).join('')}
+      return `<div class="card"><h2>${pct(tot,240)}% <span class="mute">(${tot} / 240)</span></h2>${['tf','essay','practical'].map(k=>`<div class="row"><span class="grow">${NAMES[k]}</span><b>${A[k]?.submitted?A[k].score+' / '+A[k].max+' · '+pct(A[k].score,A[k].max)+'%':'—'}</b></div>`).join('')}
       ${pending?'<p class="warn">Some answers are still being marked, so your score may rise.</p><button id="retry">Mark my answers now</button>':''}<p class="mute">AI marks are estimates. Ask the admin to check any you disagree with.</p></div>
       <div class="card"><h2>Where to focus (weakest first)</h2>${Object.entries(topics).sort((a,b)=>a[1].s/a[1].m-b[1].s/b[1].m).map(([t,v])=>{const p=Math.round(100*v.s/v.m);return `<p style="margin:10px 0 4px">${esc(t)} <b style="float:right">${p}%</b></p><div class="meter"><i style="width:${p}%"></i></div>`}).join('')||'<p class="mute">Nothing marked yet.</p>'}</div>`}
     const a=A[tab]||{answers:{},marks:{}},M=a.marks,show=id=>!wrongOnly||!M[id]||M[id].score<M[id].max;
@@ -235,7 +248,7 @@ async function results(){
       ${m?.note?`<p class="why">${esc(m.note)}</p>`:''}${m?.got?.length?`<p class="good">You got</p><ul>${list(m.got)}</ul>`:''}${m?.missed?.length?`<p class="bad">Missing</p><ul>${list(m.missed)}</ul>`:''}
       <details><summary>Full marking guide</summary><ul>${k.points.map(x=>`<li>[${x.m}] ${esc(x.t)}</li>`).join('')}</ul></details></details>`}).join('')}</div>`).join('');
   }
-  function draw(){app.innerHTML=`<div class="tabs">${[['over','Overview'],['tf','True/False'],['essay','Essay'],['practical','Steeplechase']].map(([k,l])=>`<button data-t="${k}" class="${tab===k?'on':''}">${l}</button>`).join('')}</div>${body()}`}
+  function draw(){app.innerHTML=BACK+`<div class="tabs">${[['over','Overview'],['tf','True/False'],['essay','Essay'],['practical','Steeplechase']].map(([k,l])=>`<button data-t="${k}" class="${tab===k?'on':''}">${l}</button>`).join('')}</div>${body()}`}
   app.onclick=async e=>{const t=e.target.dataset.t;if(t){tab=t;draw()}if(e.target.id==='retry'){e.target.disabled=true;e.target.textContent='Marking…';const err=await mark({token});if(err)toast('The marker is busy. Try again later.');route()}};
   app.onchange=e=>{if(e.target.id==='w'){wrongOnly=e.target.checked;draw()}};
   draw();
@@ -243,8 +256,8 @@ async function results(){
 
 async function board(){
   const d=await rpc('mock_leaderboard',{p_token:token});
-  app.innerHTML=d.released?`<div class="card"><h2>Leaderboard</h2><table><tr><th>#</th><th>Nickname</th><th>T/F</th><th>Essay</th><th>Prac</th><th>Total</th></tr>${d.rows.map((r,i)=>`<tr class="${r.me?'me':''}"><td>${i+1}</td><td>${esc(r.nickname)}${r.pending?' *':''}</td><td>${r.tf??'—'}</td><td>${r.essay??'—'}</td><td>${r.practical??'—'}</td><td>${r.total}</td></tr>`).join('')}</table><p class="mute">* still being marked</p></div>`
-  :'<div class="card">The leaderboard opens with the results.</div>';
+  app.innerHTML=BACK+(d.released?`<div class="card"><h2>Leaderboard</h2><table><tr><th>#</th><th>Nickname</th><th>T/F</th><th>Essay</th><th>Prac</th><th>Total</th><th>%</th></tr>${d.rows.map((r,i)=>`<tr class="${r.me?'me':''}"><td>${i+1}</td><td>${esc(r.nickname)}${r.pending?' *':''}</td><td>${r.tf??'—'}</td><td>${r.essay??'—'}</td><td>${r.practical??'—'}</td><td>${r.total}</td><td>${pct(r.total,240)}</td></tr>`).join('')}</table><p class="mute">* still being marked</p></div>`
+  :'<div class="card">The leaderboard opens with the results.</div>');
 }
 
 // ---------- admin ----------
@@ -283,7 +296,7 @@ async function admin(){
     else if(t.dataset.view)await view(+t.dataset.view);
     else if(t.id==='back'){d=await call('list');draw()}
     else if(t.dataset.ov){await call('override',{id:+t.dataset.id,qid:t.dataset.ov,score:+app.querySelector(`[data-score="${t.dataset.ov}"]`).value});toast('Mark updated')}
-    else if(t.dataset.reset){if(confirm('Delete this attempt and its answers?')){d=await call('reset',{id:+t.dataset.reset});draw()}}
+    else if(t.dataset.reset){if(await ask('Delete attempt?','Its answers and marks will be removed, and the student can retake it.','Delete')){d=await call('reset',{id:+t.dataset.reset});draw()}}
     else if(t.id==='markall'){t.disabled=true;const err=await mark({pass});d=await call('list');draw();toast(err?'Stopped: '+err.slice(0,120):'All marked')}
     else if(t.id==='csv'){const rows=[['name','nickname','paper','section','score','max','status'],...d.attempts.map(a=>[a.name,a.nickname,a.paper_id,a.section,a.score,a.max,a.mark_state])];
       const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([rows.map(r=>r.map(x=>'"'+String(x).replace(/^[=+\-@]/,"'$&").replace(/"/g,'""')+'"').join(',')).join('\n')],{type:'text/csv'}));l.download='mock-scores.csv';l.click()}
