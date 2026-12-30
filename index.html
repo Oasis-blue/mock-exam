@@ -4,9 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mock Exam</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#17304a">
 <style>
-:root{--bg:#f4f6f8;--card:#fff;--ink:#14212e;--mute:#5d6b79;--line:#dbe2e8;--brand:#17324d;--acc:#0b7a75;--good:#17803d;--bad:#b42318;--warn:#a15c00}
-@media(prefers-color-scheme:dark){:root{--bg:#0e151c;--card:#17212b;--ink:#e8eef3;--mute:#98a8b7;--line:#2b3947;--brand:#0f2133;--acc:#22a59e;--good:#4ccb75;--bad:#ff7b6e;--warn:#f0ad4e}}
+:root{--bg:#eef0f3;--card:#fff;--ink:#132033;--mute:#566274;--line:#d5dae1;--brand:#17304a;--acc:#17304a;--on:#fff;--mark:#b3202e;--good:#17703a;--bad:#b3202e;--warn:#8f5200;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif",Georgia,serif}
+@media(prefers-color-scheme:dark){:root{--bg:#0d131b;--card:#151e29;--ink:#e7ecf2;--mute:#99a6b8;--line:#2a3747;--brand:#0a1522;--acc:#9fc0e8;--on:#0a1522;--mark:#ff7a84;--good:#57cc85;--bad:#ff7a84;--warn:#eeb052}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header{position:sticky;top:0;z-index:5;background:var(--brand);color:#fff;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
@@ -19,7 +22,7 @@ h1{font-size:22px;margin:6px 0 12px}h2{font-size:18px;margin:4px 0 10px}
 .mute{color:var(--mute);font-size:14px}
 input,textarea,select{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin:4px 0 10px}
 textarea{min-height:220px;resize:vertical}
-button,.btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:12px 16px;background:var(--acc);color:#fff;cursor:pointer;min-height:46px;display:inline-block}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:12px 16px;background:var(--acc);color:var(--on);cursor:pointer;min-height:46px;display:inline-block}
 button.ghost,.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 button:disabled{opacity:.5}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>.grow{flex:1}
@@ -27,15 +30,15 @@ button:disabled{opacity:.5}
 .stmt p{margin:0;flex:1}
 .tfb{display:flex;gap:6px;align-self:center}
 .tfb button{width:46px;padding:0;background:transparent;color:var(--ink);border:1px solid var(--line)}
-.tfb button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.tfb button.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
 .bar{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px}
 .bar>div{max-width:692px;margin:auto}
 .nums{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:8px}
 .nums button{padding:0;min-height:38px;background:transparent;color:var(--ink);border:1px solid var(--line)}
-.nums button.part{border-color:var(--warn)}.nums button.full{background:var(--acc);color:#fff}
+.nums button.part{border-color:var(--warn)}.nums button.full{background:var(--acc);color:var(--on)}
 .tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px}
 .tabs button{background:var(--card);color:var(--ink);border:1px solid var(--line);white-space:nowrap}
-.tabs button.on{background:var(--acc);color:#fff}
+.tabs button.on{background:var(--acc);color:var(--on)}
 img.st{width:100%;max-height:48vh;object-fit:contain;background:#fff;border-radius:10px;cursor:zoom-in}
 img.st.zoom{max-height:none;cursor:zoom-out}
 .thumbs img{width:76px;height:76px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
@@ -51,10 +54,28 @@ dialog::backdrop{background:rgba(0,0,0,.55)}dialog h2{margin-top:0}
 dialog .row button{flex:1}
 .back{margin-bottom:10px}
 footer{text-align:center;color:var(--mute);font-size:13px;margin-top:20px}
+header{border-bottom:3px solid var(--mark);padding:12px 16px}
+header a{font-family:var(--serif);font-size:18px;letter-spacing:.01em}
+h1,h2{font-family:var(--serif);line-height:1.25}h1{font-size:26px}
+.card{border-radius:8px}button,.btn,input,textarea,select{border-radius:6px}
+a.btn{text-decoration:none;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin:0 0 4px;font-weight:600}
+.cover{border-bottom:1px solid var(--ink);padding-bottom:12px;margin-bottom:16px}.cover h1{margin:0 0 6px}
+.sec{border-left:4px solid var(--acc)}.sec.done{border-left-color:var(--good)}
+.sec .row{justify-content:space-between;flex-wrap:nowrap}.sec h2{margin:0}
+.score{font-family:var(--serif);font-size:40px;line-height:1;margin:0 0 12px}
+td{font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.ico{width:44px;height:44px;flex:none;padding:10px;border-radius:50%;border:1.5px solid var(--line);fill:none;stroke:var(--acc);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.head{display:flex;gap:12px;align-items:center;margin-bottom:6px}.head h2{margin:0}
+.sec.done .ico{stroke:var(--good);border-color:var(--good)}
+.art{display:block;width:100%;max-width:320px;height:auto;margin:0 auto 6px;fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.art .m{stroke:var(--mark)}
+header a{display:flex;align-items:center;gap:8px}header img{width:26px;height:26px;border-radius:6px}
 </style>
 </head>
 <body>
-<header><a href="#home">Mock Exam</a><span id="timer"></span></header>
+<header><a href="#home"><img src="icon.png" alt="">Mock Exam</a><span id="timer"></span></header>
 <main id="app"></main>
 <div id="toast"></div>
 <dialog id="dlg"><h2 id="dt"></h2><p id="dm"></p><div class="row"><button class="ghost" id="dno">Cancel</button><button id="dyes"></button></div></dialog>
@@ -91,6 +112,16 @@ function logout(){token=null;store.set('mock_token',null);location.hash='join';r
 function fmt(ms){let s=Math.max(0,Math.ceil(ms/1000)),h=s/3600|0,m=(s%3600)/60|0;s%=60;return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
 function countdown(end,done){clearInterval(tick);const t=$('#timer');const f=()=>{const left=end-now();t.textContent=fmt(left);t.classList.toggle('low',left<60000);if(left<=0){clearInterval(tick);done()}};f();tick=setInterval(f,500)}
 const when=d=>d?new Date(d).toLocaleString([], {weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
+const icon=d=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const ICONS={tf:icon('<path d="M3 7l3 3 5-6M3 16l6 6M9 16l-6 6M14 7h7M14 19h7"/>'),
+essay:icon('<path d="M4 20l1-5L16 4a2.1 2.1 0 013 3L8 18zM14 6l3 3M12 21h9"/>'),
+practical:icon('<path d="M9 3h5v3H9zM10 6h3v7h-3zM11.5 13v2M6 21h12M8 17h7M14 8c4 1 5 7 1 9"/>')};
+/* original line drawing: a neuron */
+const NEURON=`<svg class="art" viewBox="0 0 320 110" role="img" aria-label="Line drawing of a neuron">
+<path d="M52 36c10 4 20 4 26 10s16 3 20 9-2 14 0 20-12 6-18 10-12-2-20 2-6-10-12-14 4-12 0-18 0-11 4-19z"/><circle cx="72" cy="64" r="8"/>
+<path d="M52 36L38 18M45 27l-17-1M52 36l2-24M40 59L14 52M25 55L12 68M48 82L30 100M38 92l-20-2M80 82l6 22M84 96l16 8M80 43l14-27M89 26l18-6"/>
+<path class="m" d="M100 66h150"/><path d="M112 58h30q8 8 0 16h-30q-8-8 0-16zM158 58h30q8 8 0 16h-30q-8-8 0-16zM204 58h30q8 8 0 16h-30q-8-8 0-16z"/>
+<path class="m" d="M250 66c20 0 24-26 48-32M250 66c24 0 30-4 56-2M250 66c20 0 26 24 46 32"/><circle cx="302" cy="33" r="4"/><circle cx="310" cy="64" r="4"/><circle cx="300" cy="99" r="4"/></svg>`;
 const NAMES={tf:'Paper 1: True / False',essay:'Paper 2: Essay',practical:'Steeplechase'};
 
 async function route(){
@@ -104,35 +135,43 @@ async function route(){
     if(h==='tf')return await tfView();
     if(h==='essay')return await essayView();
     if(h==='practical')return await practicalView();
-    if(h==='results')return await results();
-    if(h==='board')return await board();
+    const [page,arg]=h.split('/'),paper=arg?decodeURIComponent(arg):null;
+    if(page==='results')return await results(paper);
+    if(page==='board')return await board(paper);
+    if(page==='past')return await past();
     return await home();
   }catch(e){app.innerHTML=`<div class="card"><p>${esc(e.message)}</p><a class="btn" href="#home">Back</a></div>`}
 }
 window.onhashchange=route;
 
+let joinMode='new';
 function join(){
-  app.innerHTML=(CONFIG.credit?'<footer>'+esc(CONFIG.credit)+'</footer>':'')+`<div class="card"><h1>Join the mock</h1>
-  <label>Full name<input id="n" autocomplete="name"></label>
-  <label>Nickname (shown on the leaderboard)<input id="k" maxlength="20"></label>
+  const isNew=joinMode==='new';
+  app.innerHTML=`${NEURON}<div class="cover"><p class="eyebrow">Practice examination</p><h1>${isNew?'Register for the mock':'Welcome back'}</h1>${CONFIG.credit?'<span class="mute">'+esc(CONFIG.credit)+'</span>':''}</div>
+  <div class="tabs"><button data-m="new" class="${isNew?'on':''}">New student</button><button data-m="in" class="${isNew?'':'on'}">Log in</button></div>
+  <div class="card">${isNew?'<label>Full name<input id="n" autocomplete="name"></label>':''}
+  <label>Nickname${isNew?' (shown on the leaderboard)':''}<input id="k" maxlength="20" autocomplete="username"></label>
   <label>PIN (4 to 8 digits)<input id="p" type="password" inputmode="numeric" maxlength="8"></label>
-  <p class="mute">Coming back or changing phone? Use the same nickname and PIN.</p>
-  <button id="go" style="width:100%">Continue</button></div>`;
-  $('#go').onclick=async()=>{try{const d=await rpc('mock_join',{p_name:$('#n').value,p_nick:$('#k').value,p_pin:$('#p').value});token=d.token;store.set('mock_token',token);location.hash='home';route()}catch(e){toast(e.message)}};
+  ${isNew?'<p class="mute">Remember your nickname and PIN. You need them on another phone or browser.</p>':''}
+  <button id="go" style="width:100%">${isNew?'Register':'Log in'}</button></div>`;
+  app.onclick=async e=>{
+    if(e.target.dataset.m){joinMode=e.target.dataset.m;join()}
+    else if(e.target.id==='go'){try{const d=await rpc('mock_join',{p_name:$('#n')?.value||'',p_nick:$('#k').value,p_pin:$('#p').value});token=d.token;store.set('mock_token',token);location.hash='home';route()}
+      catch(x){toast(!isNew&&x.message==='Enter your full name'?'No account with that nickname':x.message)}}};
 }
 
 async function home(){
   const d=await rpc('mock_home',{p_token:token});
-  if(!d.paper){app.innerHTML='<div class="card">No exam is set yet. Check back soon.</div>';return}
+  if(!d.paper){app.innerHTML='<div class="card">No exam is set yet. Check back soon.</div><a class="btn ghost" href="#past">Past exams</a>';return}
   const p=d.paper,s=p.settings;
   const info={tf:`${s.tf_minutes} min · 100 marks`,essay:`${s.essay_minutes} min · 100 marks · type, dictate or photograph`,practical:`20 stations · ${s.station_seconds}s each · 40 marks`};
-  app.innerHTML=`<h1>${esc(p.title)}</h1><p class="mute">Signed in as <b>${esc(d.nickname)}</b> · <a href="#" id="out">log out</a><br>
-  ${p.opens_at?'Opens '+when(p.opens_at):''} ${p.closes_at?'· Closes '+when(p.closes_at):''}</p>`+
+  app.innerHTML=`<div class="cover"><p class="eyebrow">Practice examination</p><h1>${esc(p.title)}</h1><span class="mute">Signed in as <b>${esc(d.nickname)}</b> · <a href="#" id="out" style="color:inherit">log out</a><br>
+  ${p.opens_at?'Opens '+when(p.opens_at):''} ${p.closes_at?'· Closes '+when(p.closes_at):''}</span></div>`+
   ['tf','essay','practical'].map(k=>{const a=d.sections[k],start=p.mode==='together'?(s[k+'_start']||p.opens_at):p.opens_at,
     early=start&&now()<Date.parse(start),shut=p.closes_at&&now()>Date.parse(p.closes_at);
-    return `<div class="card"><h2>${NAMES[k]}</h2><p class="mute">${info[k]}</p>${a?.submitted?'<b class="good">✓ Submitted</b>':
+    return `<div class="card sec ${a?.submitted?'done':''}"><div class="head">${ICONS[k]}<div><h2>${NAMES[k]}</h2><span class="mute">${info[k]}</span></div></div>${a?.submitted?'<b class="good">✓ Submitted</b>':
     early?`<span class="warn">Opens ${when(start)}</span>`:shut?'<span class="bad">Closed</span>':`<button data-s="${k}">${a?'Resume':'Start'}</button>`}</div>`}).join('')+
-  `<div class="row"><a class="btn grow" href="#results">My results</a><a class="btn ghost grow" href="#board">Leaderboard</a></div>`+(CONFIG.credit?'<footer>'+esc(CONFIG.credit)+'</footer>':'');
+  `<div class="row"><a class="btn grow" href="#results">My results</a><a class="btn ghost grow" href="#board">Leaderboard</a></div><p><a class="btn ghost" style="width:100%" href="#past">Past exams</a></p>`+(CONFIG.credit?'<footer>'+esc(CONFIG.credit)+'</footer>':'');
   app.querySelectorAll('[data-s]').forEach(b=>b.onclick=async()=>{
     const k=b.dataset.s;
     if(b.textContent==='Start'&&!await ask('Start '+NAMES[k]+'?',k==='practical'?'Each station is timed and you cannot go back. The clock keeps running if you leave.':'The timer starts now and keeps running if you leave.','Start now'))return;
@@ -226,8 +265,14 @@ async function practicalView(){
   draw();
 }
 
-async function results(){
-  const d=await rpc('mock_results',{p_token:token});
+async function past(){
+  const d=await rpc('mock_past',{p_token:token});
+  app.innerHTML=BACK+'<h1>Past exams</h1>'+(d.papers.map(p=>{const i=encodeURIComponent(p.id);return `<div class="card sec"><h2>${esc(p.title)}</h2><p class="mute">${when(p.date)}</p><div class="row"><a class="btn grow" href="#results/${i}">Review</a><a class="btn ghost grow" href="#board/${i}">Leaderboard</a></div></div>`}).join('')||'<div class="card">No past exams yet.</div>');
+}
+
+async function results(paper){
+  const d=await rpc('mock_results',paper?{p_token:token,p_paper:paper}:{p_token:token});
+  const back=paper?BACK.replace('#home','#past'):BACK;
   if(!d.released){app.innerHTML='<div class="card"><h2>Results are not out yet</h2><p class="mute">They will appear here when the exam closes.</p><a class="btn" href="#home">Back</a></div>';return}
   const A=d.attempts,K=d.key,Q=d.questions;let tab='over',wrongOnly=true;
   const pending=Object.values(A).some(a=>a.mark_state!=='done');
@@ -237,7 +282,7 @@ async function results(){
   const list=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
   function body(){
     if(tab==='over'){const tot=Object.values(A).reduce((s,a)=>s+ +a.score,0);
-      return `<div class="card"><h2>${pct(tot,240)}% <span class="mute">(${tot} / 240)</span></h2>${['tf','essay','practical'].map(k=>`<div class="row"><span class="grow">${NAMES[k]}</span><b>${A[k]?.submitted?A[k].score+' / '+A[k].max+' · '+pct(A[k].score,A[k].max)+'%':'—'}</b></div>`).join('')}
+      return `<div class="card"><p class="score">${pct(tot,240)}% <span class="mute">${tot} / 240</span></p>${['tf','essay','practical'].map(k=>`<div class="row"><span class="grow">${NAMES[k]}</span><b>${A[k]?.submitted?A[k].score+' / '+A[k].max+' · '+pct(A[k].score,A[k].max)+'%':'—'}</b></div>`).join('')}
       ${pending?'<p class="warn">Some answers are still being marked, so your score may rise.</p><button id="retry">Mark my answers now</button>':''}<p class="mute">AI marks are estimates. Ask the admin to check any you disagree with.</p></div>
       <div class="card"><h2>Where to focus (weakest first)</h2>${Object.entries(topics).sort((a,b)=>a[1].s/a[1].m-b[1].s/b[1].m).map(([t,v])=>{const p=Math.round(100*v.s/v.m);return `<p style="margin:10px 0 4px">${esc(t)} <b style="float:right">${p}%</b></p><div class="meter"><i style="width:${p}%"></i></div>`}).join('')||'<p class="mute">Nothing marked yet.</p>'}</div>`}
     const a=A[tab]||{answers:{},marks:{}},M=a.marks,show=id=>!wrongOnly||!M[id]||M[id].score<M[id].max;
@@ -248,15 +293,15 @@ async function results(){
       ${m?.note?`<p class="why">${esc(m.note)}</p>`:''}${m?.got?.length?`<p class="good">You got</p><ul>${list(m.got)}</ul>`:''}${m?.missed?.length?`<p class="bad">Missing</p><ul>${list(m.missed)}</ul>`:''}
       <details><summary>Full marking guide</summary><ul>${k.points.map(x=>`<li>[${x.m}] ${esc(x.t)}</li>`).join('')}</ul></details></details>`}).join('')}</div>`).join('');
   }
-  function draw(){app.innerHTML=BACK+`<div class="tabs">${[['over','Overview'],['tf','True/False'],['essay','Essay'],['practical','Steeplechase']].map(([k,l])=>`<button data-t="${k}" class="${tab===k?'on':''}">${l}</button>`).join('')}</div>${body()}`}
+  function draw(){app.innerHTML=back+`<h2>${esc(d.title)}</h2><div class="tabs">${[['over','Overview'],['tf','True/False'],['essay','Essay'],['practical','Steeplechase']].map(([k,l])=>`<button data-t="${k}" class="${tab===k?'on':''}">${l}</button>`).join('')}</div>${body()}`}
   app.onclick=async e=>{const t=e.target.dataset.t;if(t){tab=t;draw()}if(e.target.id==='retry'){e.target.disabled=true;e.target.textContent='Marking…';const err=await mark({token});if(err)toast('The marker is busy. Try again later.');route()}};
   app.onchange=e=>{if(e.target.id==='w'){wrongOnly=e.target.checked;draw()}};
   draw();
 }
 
-async function board(){
-  const d=await rpc('mock_leaderboard',{p_token:token});
-  app.innerHTML=BACK+(d.released?`<div class="card"><h2>Leaderboard</h2><table><tr><th>#</th><th>Nickname</th><th>T/F</th><th>Essay</th><th>Prac</th><th>Total</th><th>%</th></tr>${d.rows.map((r,i)=>`<tr class="${r.me?'me':''}"><td>${i+1}</td><td>${esc(r.nickname)}${r.pending?' *':''}</td><td>${r.tf??'—'}</td><td>${r.essay??'—'}</td><td>${r.practical??'—'}</td><td>${r.total}</td><td>${pct(r.total,240)}</td></tr>`).join('')}</table><p class="mute">* still being marked</p></div>`
+async function board(paper){
+  const d=await rpc('mock_leaderboard',paper?{p_token:token,p_paper:paper}:{p_token:token});
+  app.innerHTML=(paper?BACK.replace('#home','#past'):BACK)+(d.released?`<div class="card"><p class="eyebrow">${esc(d.title)}</p><h2>Leaderboard</h2><table><tr><th>#</th><th>Nickname</th><th>T/F</th><th>Essay</th><th>Prac</th><th>Total</th><th>%</th></tr>${d.rows.map((r,i)=>`<tr class="${r.me?'me':''}"><td>${i+1}</td><td>${esc(r.nickname)}${r.pending?' *':''}</td><td>${r.tf??'—'}</td><td>${r.essay??'—'}</td><td>${r.practical??'—'}</td><td>${r.total}</td><td>${pct(r.total,240)}</td></tr>`).join('')}</table><p class="mute">* still being marked</p></div>`
   :'<div class="card">The leaderboard opens with the results.</div>');
 }
 
