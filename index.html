@@ -83,17 +83,6 @@ header button{background:transparent;color:#fff;border:0;min-height:36px;padding
 @keyframes spin{to{transform:rotate(360deg)}}
 #lock{position:fixed;inset:0;z-index:7;background:#000a;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font-size:18px}
 #lock[hidden]{display:none}
-
-  :root{--brand:#3b1f4e;--acc:#5b2a6e;--mark:#d4527a;--bg:#f4f3f4}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--brand:#1d0f27;--acc:#d3b4e8;--mark:#f08aa8;--bg:#140e18;--card:#1f1724;--line:#3a2d42;--on:#1d0f27}}
-:root[data-theme=dark]{--brand:#1d0f27;--acc:#d3b4e8;--mark:#f08aa8;--bg:#140e18;--card:#1f1724;--line:#3a2d42;--on:#1d0f27}
-
-  .card{border-radius:18px;padding:20px}
-button,.btn{border-radius:999px}
-input,textarea,select{border-radius:14px}
-.tfb button,.nums button{border-radius:12px}
-dialog{border-radius:24px}
-  
 </style>
 </head>
 <body>
@@ -216,9 +205,10 @@ async function home(){
   const info={tf:`${s.tf_minutes} min · 100 marks`,essay:`${s.essay_minutes} min · 100 marks · type, dictate or photograph`,practical:`20 stations · ${s.station_seconds}s each · 40 marks`};
   app.innerHTML=`<div class="cover"><p class="eyebrow">Practice examination</p><h1>${esc(p.title)}</h1><span class="mute">Signed in as <b>${esc(d.nickname)}</b> · <a href="#" id="out" style="color:inherit">log out</a><br>
   ${p.opens_at?'Opens '+when(p.opens_at):''} ${p.closes_at?'· Closes '+when(p.closes_at):''}</span></div>`+
-  ['tf','essay','practical'].map(k=>{const a=d.sections[k],start=p.mode==='together'?(s[k+'_start']||p.opens_at):p.opens_at,
-    early=start&&now()<Date.parse(start),shut=p.closes_at&&now()>Date.parse(p.closes_at);
-    return `<div class="card sec ${a?.submitted?'done':''}"><div class="head">${ICONS[k]}<div><h2>${NAMES[k]}</h2><span class="mute">${info[k]}</span></div></div>${a?.submitted?'<b class="good">✓ Submitted</b>':
+  ['tf','essay','practical'].map(k=>{const a=d.sections[k],start=p.mode==='together'?(s[k+'_start']||p.opens_at):(s[k+'_open']||p.opens_at),
+    end=p.mode==='together'?p.closes_at:[s[k+'_close'],p.closes_at].filter(Boolean).sort((x,y)=>Date.parse(x)-Date.parse(y))[0],
+    early=start&&now()<Date.parse(start),shut=end&&now()>Date.parse(end);
+    return `<div class="card sec ${a?.submitted?'done':''}"><div class="head">${ICONS[k]}<div><h2>${NAMES[k]}</h2><span class="mute">${info[k]}${p.mode!=='together'&&s[k+'_close']&&!a?.submitted?' · closes '+when(end):''}</span></div></div>${a?.submitted?'<b class="good">✓ Submitted</b>':
     early?`<span class="warn">Opens ${when(start)}</span>`:shut?'<span class="bad">Closed</span>':`<button data-s="${k}">${a?'Resume':'Start'}</button>`}</div>`}).join('')+
   `<div class="row"><a class="btn grow" href="#results">My results</a><a class="btn ghost grow" href="#board">Leaderboard</a></div><p><a class="btn ghost" style="width:100%" href="#past">Past exams</a></p>`+(CONFIG.credit?'<footer>'+esc(CONFIG.credit)+'</footer>':'');
   app.querySelectorAll('[data-s]').forEach(b=>b.onclick=async()=>{
@@ -370,13 +360,15 @@ async function admin(){
   const call=(a,data={})=>rpc('mock_admin',{p_pass:pass,p_action:a,p_data:data});
   let d=await call('list');
   function draw(){
-    app.innerHTML=`<div class="card"><h2>Add or update a paper</h2><p class="mute">Choose the PRIVATE .json file from your device.</p><input type="file" id="imp" accept=".json"></div>`+
+    const writing=d.attempts.filter(a=>!a.submitted).length,st=d.students||[];
+    app.innerHTML=`<p><button id="ref" style="width:100%">↻ Refresh</button></p><div class="card"><h2>Right now</h2><p>${st.length} registered · ${writing} paper${writing===1?'':'s'} being written</p><details><summary>All registered students</summary><table><tr><th>Name</th><th>Nickname</th><th>Started</th></tr>${st.map(u=>`<tr><td>${esc(u.name)}</td><td>${esc(u.nickname)}</td><td>${u.started} of 3</td></tr>`).join('')}</table></details></div><div class="card"><h2>Add or update a paper</h2><p class="mute">Choose the PRIVATE .json file from your device.</p><input type="file" id="imp" accept=".json"></div>`+
     d.papers.map((p,i)=>{const s=p.settings;return `<div class="card" data-paper="${i}"><h2>${esc(p.title)}</h2>
       <label><input type="checkbox" class="active" style="width:auto" ${p.active?'checked':''}> Active (students see this one)</label>
       <label>Timing<select class="mode"><option value="personal" ${p.mode!=='together'?'selected':''}>Personal timer: start any time while open</option><option value="together" ${p.mode==='together'?'selected':''}>Together: one clock for everyone</option></select></label>
       <label>Opens<input type="datetime-local" class="opens" value="${local(p.opens_at)}"></label><label>Closes<input type="datetime-local" class="closes" value="${local(p.closes_at)}"></label>
-      <details><summary>Lengths and start times</summary>${[['tf_minutes','True/False minutes'],['essay_minutes','Essay minutes'],['station_seconds','Seconds per station']].map(([k,l])=>`<label>${l}<input type="number" class="${k}" value="${s[k]}"></label>`).join('')}
-      <p class="mute">Only for "Together" mode. Blank means the opening time.</p>${['tf','essay','practical'].map(k=>`<label>${NAMES[k]} starts<input type="datetime-local" class="${k}_start" value="${local(s[k+'_start'])}"></label>`).join('')}</details>
+      <details><summary>Lengths and times for each paper</summary>${[['tf_minutes','True/False minutes'],['essay_minutes','Essay minutes'],['station_seconds','Seconds per station']].map(([k,l])=>`<label>${l}<input type="number" class="${k}" value="${s[k]}"></label>`).join('')}
+      <p class="mute"><b>Personal timer:</b> times for each paper. Blank means the overall Opens and Closes above.</p>${['tf','essay','practical'].map(k=>`<label>${NAMES[k]} opens<input type="datetime-local" class="${k}_open" value="${local(s[k+'_open'])}"></label><label>${NAMES[k]} closes<input type="datetime-local" class="${k}_close" value="${local(s[k+'_close'])}"></label>`).join('')}
+      <p class="mute"><b>Together:</b> start time of each paper. Blank means the opening time.</p>${['tf','essay','practical'].map(k=>`<label>${NAMES[k]} starts<input type="datetime-local" class="${k}_start" value="${local(s[k+'_start'])}"></label>`).join('')}</details>
       <label>Show results<select class="release">${[['closed','After the closing time'],['submit','When a student finishes all 3 (answers could leak)'],['now','Right now, to everyone']].map(([v,l])=>`<option value="${v}" ${p.release===v?'selected':''}>${l}</option>`).join('')}</select></label>
       <button data-save="${i}">Save</button></div>`}).join('')+
     `<div class="card"><h2>Submissions</h2><p class="mute">${d.attempts.filter(a=>a.submitted&&a.mark_state!=='done').length} waiting for AI marking</p><div class="row"><button id="markall">Mark all waiting</button><button class="ghost" id="csv">Download CSV</button></div>
@@ -389,9 +381,10 @@ async function admin(){
     Object.keys(r.key).sort().map(q=>{const m=a.marks[q],k=r.key[q];return `<div class="card"><b>${q}</b> <span class="mute">${k.answer?'Key: '+esc(k.answer):k.a!=null?'Key: '+(k.a?'T':'F'):''}</span><p style="white-space:pre-wrap">${esc(a.answers[q]||'(blank)')}</p>${m?`<p class="mute">${esc(m.by)} ${esc(m.note||'')}</p><div class="row"><input type="number" step="0.5" min="0" max="${m.max}" value="${m.score}" style="width:90px" data-score="${q}"><span>/ ${m.max}</span><button class="ghost" data-ov="${q}" data-id="${id}">Set mark</button></div>`:''}</div>`}).join('');
   }
   app.onclick=async e=>{const t=e.target;try{
-    if(t.dataset.save!=null){const i=t.dataset.save,p=d.papers[i],c=app.querySelector(`[data-paper="${i}"]`),v=k=>c.querySelector('.'+k).value;
+    if(t.id==='ref'){d=await call('list');draw();toast('Updated')}
+    else if(t.dataset.save!=null){const i=t.dataset.save,p=d.papers[i],c=app.querySelector(`[data-paper="${i}"]`),v=k=>c.querySelector('.'+k).value;
       const settings={tf_minutes:+v('tf_minutes'),essay_minutes:+v('essay_minutes'),station_seconds:+v('station_seconds')};
-      for(const k of ['tf','essay','practical'])if(v(k+'_start'))settings[k+'_start']=iso(v(k+'_start'));
+      for(const k of ['tf','essay','practical'])for(const x of ['_start','_open','_close'])if(v(k+x))settings[k+x]=iso(v(k+x));
       d=await call('settings',{id:p.id,active:c.querySelector('.active').checked,mode:v('mode'),release:v('release'),opens_at:iso(v('opens')),closes_at:iso(v('closes')),settings});draw();toast('Saved')}
     else if(t.dataset.view)await view(+t.dataset.view);
     else if(t.id==='back'){d=await call('list');draw()}
