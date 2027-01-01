@@ -75,6 +75,7 @@ The source contains overlapping/similar topic names (for example, two records ab
 ### Mock physiology examination
 - 30 timed stations plus 4 applied questions.
 - Station prompts, answers and related image references are present in the source.
+- The timed station image references are mapped through the original `MO`, `MQ`, `MA` and `MI` lookups; the 19 associated JPEGs are retained as separate files.
 
 ## Existing progress and preferences
 
@@ -117,4 +118,13 @@ A source-wide scan found **158 unique embedded JPEG payloads** (approximately 6.
 
 All 158 image files have been extracted to `practical-prep/assets/images/`. `practical-prep/data/visual-content.json` maps 157 of them to their known content groups and preserves the remaining PQ image as explicitly unassigned. `practical-prep/assets/image-manifest.json` records the source offsets and adjacent source context.
 
-The first preview intentionally does not copy these embedded images yet. Image extraction must be accompanied by a manifest that records the original data reference, displayed label, related topic/station, and any secondary/answer image. This is necessary to avoid pairing a correct label with the wrong specimen or diagram.
+All 158 JPEG payloads have now been extracted byte-for-byte into `practical-prep/assets/images/` and recorded in `practical-prep/assets/image-manifest.json`. Their mapped references are represented in `practical-prep/data/visual-content.json`: 48 histology images, 21 anatomy station images, 14 apparatus-bank images, 55 gallery images, 19 mock-exam images and one past-paper blood-film image. No image payload remains unmapped. The visual preview uses these external files with lazy loading; image optimisation is a separate next pass so the original image quality and labels are not accidentally damaged.
+
+
+## Current redesign implementation progress
+
+- The preview's Learn area now renders the histology atlas, anatomy stations, apparatus/cell bank, four image galleries and the past-paper blood-film image question from the extracted asset files.
+- The Simulator area now has working timed rounds for the 30-station mock physiology examination, 24-slide histology steeplechase, 21 anatomy stations and 14 apparatus/cell spotters. Each station/item uses the source's 60-second timing, with answer reveal and next controls.
+- Four additional mock applied questions are available as a separate untimed self-check.
+- All 158 image references in the visual data JSON resolve to a committed JPEG file.
+- JavaScript syntax was checked after the simulator changes. Browser-level visual and interaction testing on GitHub Pages is still pending.
