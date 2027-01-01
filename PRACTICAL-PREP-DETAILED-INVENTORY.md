@@ -12,7 +12,7 @@ Audited from `practical-prep-final (2).html` on the `practical-prep-redesign` br
 | Histology atlas slides | 24 |
 | Anatomy stations | 21 |
 | Mock physiology examination entries | 34 (30 timed stations + 4 applied questions) |
-| Physiology picture-gallery images | 45 across 3 galleries |
+| Physiology picture-gallery images | 55 across 4 galleries |
 
 ### Topic records
 
@@ -53,7 +53,7 @@ The source contains overlapping/similar topic names (for example, two records ab
 ## Visual and station content
 
 ### Histology
-- 24 atlas entries, each with an embedded image, specimen name and identifying features.
+- 24 atlas entries, each with two embedded image views, specimen name and identifying features (48 image files).
 - A timed histology steeplechase is generated from those atlas entries.
 
 ### Anatomy
@@ -62,14 +62,15 @@ The source contains overlapping/similar topic names (for example, two records ab
 - The existing timed station mode uses a 60-second countdown.
 
 ### Physiology picture galleries
-- Blood apparatus: 24 images.
-- Blood cells: 9 images.
-- Muscle and heart equipment and tracings: 12 images.
+- Blood apparatus: 24 entries/images.
+- Blood cells: 9 entries/images.
+- Muscle and heart equipment and tracings: 12 entries using 19 images (some tracings have two image views).
+- Blood pressure and breathing equipment: 3 entries/images.
 - Gallery entries include labels and explanatory text; a test mode is available.
 
 ### Other image-based practice
 - Apparatus and cell identification bank is also present and is used by the timed spotter.
-- Its exact distinct-image count and overlap with the galleries still need a separate image-reference audit. Do not add its images to the totals above until duplicates and shared references have been resolved.
+- The separate apparatus/cell identification bank contains 14 images. It is mapped separately from the galleries.
 
 ### Mock physiology examination
 - 30 timed stations plus 4 applied questions.
@@ -106,13 +107,14 @@ Keep these as separate, contextual tools initially:
 
 ## Embedded image payload audit
 
-A source-wide scan found **158 unique embedded JPEG payloads** (approximately 6.7 MB decoded). The clearly identified collections account for:
-- Histology atlas: 48 image payloads across 24 entries (two image variants per entry).
+A source-wide scan found **158 unique embedded JPEG payloads** (approximately 6.7 MB decoded). Their current mapping is:
+- Histology atlas: 48 image payloads across 24 entries (two views per entry).
 - Anatomy stations: 21 image payloads.
 - Apparatus/cell identification bank: 14 image payloads.
-- Named Physiology galleries: 45 image payloads.
-- Mock-exam image lookup: 19 image payloads.
+- Named visual galleries: 55 image payloads across 4 galleries (some tracing entries have two views).
+- Mock-exam image bank: 19 image payloads, with the original keys retained.
+- One image in the PQ data region remains unassigned pending verification of its exact question association.
 
-The remaining 11 payloads occur in other embedded content/reference structures and still need to be traced to their exact labels and uses. Do not discard them as duplicates or orphaned files without checking those references.
+All 158 image files have been extracted to `practical-prep/assets/images/`. `practical-prep/data/visual-content.json` maps 157 of them to their known content groups and preserves the remaining PQ image as explicitly unassigned. `practical-prep/assets/image-manifest.json` records the source offsets and adjacent source context.
 
 The first preview intentionally does not copy these embedded images yet. Image extraction must be accompanied by a manifest that records the original data reference, displayed label, related topic/station, and any secondary/answer image. This is necessary to avoid pairing a correct label with the wrong specimen or diagram.
