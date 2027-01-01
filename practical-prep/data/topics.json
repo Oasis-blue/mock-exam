@@ -210,7 +210,7 @@
         ],
         [
           "Reading an ECG",
-          "## What spirometry measures\\nSpirometry measures how much air a person breathes out and how quickly. First take a full breath in, then blow out as hard and fast as possible.\\n## The breathing cycle\\nQuiet inspiration: the diaphragm contracts and moves down; the chest expands and air flows in. Quiet expiration: the diaphragm relaxes, the lungs recoil and air flows out. Forced expiration uses extra muscles to push more air out.\\n## Lung volumes\\nTidal volume: air moved in a normal quiet breath (about 500 mL). Inspiratory reserve volume: extra air breathed in after a normal breath in. Expiratory reserve volume: extra air breathed out after a normal breath out. Residual volume: air left after breathing out as hard as possible; ordinary spirometry cannot measure it.\\n## Capacities\\nVital capacity = tidal + inspiratory reserve + expiratory reserve. Inspiratory capacity = tidal + inspiratory reserve. Functional residual capacity = expiratory reserve + residual volume. Total lung capacity = all four volumes.\\n## FEV₁ and FVC (the terms in your result)\\nFEV₁ means the amount of air forced out in the FIRST second. FVC means the TOTAL amount forced out after a full breath in. The FEV₁/FVC ratio compares the first-second amount with the total amount.\\nA LOW ratio suggests obstruction: narrowed airways make it difficult to get air out quickly (for example, asthma or COPD). A normal or HIGH ratio with a reduced FVC can suggest restriction: the lungs cannot expand to their usual size (for example, pulmonary fibrosis). A clinician interprets this with the full test and reference values; the ratio alone is not the whole diagnosis."
+          "## What an ECG records\nAn electrocardiogram (ECG) is a tracing of the heart's electrical activity. It does not directly record the pumping force or blood flow. Electrical signals happen first and trigger the muscle contraction.\n\n## The three main waves\n- **P wave:** the atria are electrically activated (atrial depolarisation). This is followed by atrial contraction.\n- **QRS complex:** the ventricles are electrically activated (ventricular depolarisation). This is followed by ventricular contraction. Atrial recovery occurs at about the same time and is hidden by this larger complex.\n- **T wave:** the ventricles recover electrically (ventricular repolarisation) as they prepare for the next beat.\n\n## Intervals and segments\nThe **PR interval** runs from the start of the P wave to the start of the QRS complex. It represents the time taken for the impulse to travel from the atria through the AV node and into the ventricular conduction system; a typical adult value is 0.12–0.20 seconds.\nAn **interval** includes one or more waves; a **segment** is the portion between waves.\n\n## Heart rate from the trace\nAt the standard paper speed of 25 mm/s:\n- If the rhythm is regular, heart rate = 300 divided by the number of large squares between successive R waves.\n- Alternatively, heart rate = 1,500 divided by the number of small squares between successive R waves.\nThese quick methods are not reliable for an irregular rhythm; use a longer strip and count the QRS complexes.\n\n## Before recording\nThe usual calibration is 10 mm = 1 mV and paper speed 25 mm/s. Attach electrodes to clean, dry skin, ask the person to relax and keep still, and check that the trace is not affected by movement or poor electrode contact.\n\n## How to read it systematically\nCheck the rate, rhythm, P waves, PR interval, QRS width and shape, ST segment and T waves. Compare the tracing with the person's symptoms and clinical context; a single feature should not be interpreted in isolation.\n\nIn plain language\nThink of the ECG as the heart's electrical timetable: P is the atria switching on, QRS is the ventricles switching on, and T is the ventricles resetting. The squeeze follows the electrical signal; the ECG records the signal, not the squeeze itself."
         ],
         [
           "Obstruction or restriction",
@@ -251,15 +251,15 @@
       "l": [
         [
           "Twitch",
-          "One stimulus gives a latent period, then contraction, then relaxation."
+          "One stimulus gives a latent period, then contraction, then relaxation.\n\nIn plain language\nA twitch is one brief response to one effective stimulus. The latent period is not wasted time: electrical activity is travelling and calcium is being released before the muscle can shorten. The contraction phase is when tension rises; relaxation is when calcium is taken back up and tension falls."
         ],
         [
           "Summation and tetanus",
-          "Stimuli arriving before relaxation add up. Very frequent ones fuse into tetanus. Long stimulation causes fatigue."
+          "Stimuli arriving before relaxation add up. Very frequent ones fuse into tetanus. Long stimulation causes fatigue.\n\nIn plain language\nImagine a second stimulus arriving before the first twitch has finished. The muscle is still partly contracted, so the next response adds to it (summation). If stimuli arrive so rapidly that the muscle cannot relax between them, the contractions merge into tetanus. Fatigue is a later fall in performance despite continued stimulation."
         ],
         [
           "Receptors",
-          "The same chemical can act differently by tissue: acetylcholine slows the heart but contracts the gut."
+          "The same chemical can act differently by tissue: acetylcholine slows the heart but contracts the gut.\n\nIn plain language\nA receptor is a protein that recognises a particular chemical signal. The signal only produces an effect in cells that have the matching receptor and the right internal machinery. That is why acetylcholine can slow the heart but make intestinal muscle contract."
         ]
       ],
       "g": "Physiology"
@@ -320,15 +320,15 @@
       "l": [
         [
           "Where pathways cross",
-          "Dorsal columns cross in the medulla. Spinothalamic fibres cross near where they enter the cord. So one-sided cord damage affects the two on opposite sides."
+          "Dorsal columns cross in the medulla. Spinothalamic fibres cross near where they enter the cord. So one-sided cord damage affects the two on opposite sides.\n\nIn plain language\nThese pathways carry different kinds of information. The dorsal column pathway carries fine touch, vibration and conscious position sense; it travels up the same side of the spinal cord and crosses in the lower brainstem. The spinothalamic pathway carries pain and temperature and crosses soon after entering the spinal cord. This explains why a one-sided spinal cord lesion can affect the two modalities on different sides."
         ],
         [
           "Reflex arc",
-          "Receptor, sensory nerve, spinal cord, motor nerve, muscle. Upper motor neurone damage exaggerates reflexes; lower motor neurone damage reduces them."
+          "Receptor, sensory nerve, spinal cord, motor nerve, muscle. Upper motor neurone damage exaggerates reflexes; lower motor neurone damage reduces them.\n\nIn plain language\nA reflex is a fast, automatic response that does not need a deliberate decision. The receptor detects a stimulus; the sensory neurone carries it to the spinal cord or brainstem; a connection is made to a motor neurone; and the motor neurone activates a muscle or gland. The brain can still influence many reflexes."
         ],
         [
           "Rinne and Weber",
-          "Normally air conduction beats bone. A blocked ear hears bone better, and Weber goes to that ear."
+          "Normally air conduction beats bone. A blocked ear hears bone better, and Weber goes to that ear.\n\nIn plain language\nRinne compares air conduction with bone conduction in the same ear. Normally sound through the air is heard longer because the outer and middle ear amplify it. Weber checks which ear hears a tuning fork placed on the forehead: conductive loss tends to make it louder in the affected ear, while sensorineural loss tends to make it louder in the better ear."
         ]
       ],
       "g": "Physiology"
@@ -401,15 +401,15 @@
       "l": [
         [
           "Colorimetry",
-          "Zero with the blank, read standard and test. More colour means more absorbance and more substance."
+          "Zero with the blank, read standard and test. More colour means more absorbance and more substance.\n\nIn plain language\nA colorimeter shines light through a coloured solution. The solution absorbs some of that light; the instrument measures what gets through and reports absorbance. If the reaction produces more coloured product, absorbance usually rises. The blank removes the reading caused by the reagents and cuvette, while the standard gives a known value for comparison."
         ],
         [
           "Glucose oxidase method",
-          "Glucose oxidase makes hydrogen peroxide; peroxidase uses it to form a pink dye read near 505 nm."
+          "Glucose oxidase makes hydrogen peroxide; peroxidase uses it to form a pink dye read near 505 nm.\n\nIn plain language\nThis is an enzyme-coupled test: glucose oxidase reacts with glucose and produces hydrogen peroxide. Peroxidase then uses that peroxide to make a coloured dye. The colour is therefore an indirect measure of the glucose present; the instrument does not simply see glucose itself."
         ],
         [
           "Biuret",
-          "Copper in alkali binds peptide bonds and turns violet."
+          "Copper in alkali binds peptide bonds and turns violet.\n\nIn plain language\nProteins contain peptide bonds linking amino acids. In the alkaline Biuret reaction, copper ions form a violet complex with these bonds. More peptide bonds in the sample generally produce a deeper violet colour, which can be measured against a standard."
         ]
       ],
       "g": "Biochemistry"
@@ -442,11 +442,11 @@
       "l": [
         [
           "Why both pathways matter",
-          "Position and vibration test the dorsal columns; pain and temperature test the spinothalamic tract."
+          "Position and vibration test the dorsal columns; pain and temperature test the spinothalamic tract.\n\nIn plain language\nThe dorsal columns and spinothalamic tract are tested separately because they carry different sensations and can be damaged independently. Testing vibration or joint position checks the dorsal columns; testing pinprick and temperature checks the spinothalamic pathway. Comparing both sides helps localise a problem."
         ],
         [
           "Cerebellum",
-          "It compares intended and actual movement. Damage causes overshoot, intention tremor and unsteady gait."
+          "It compares intended and actual movement. Damage causes overshoot, intention tremor and unsteady gait.\n\nIn plain language\nThe cerebellum helps coordinate the timing, direction and force of movement. It compares the movement intended by the brain with feedback from the body, then adjusts the action. Damage can make movements inaccurate or poorly timed even when muscle strength is relatively preserved."
         ]
       ],
       "g": "Physiology"
@@ -458,19 +458,19 @@
       "l": [
         [
           "The preparation",
-          "Frog sciatic nerve with gastrocnemius, recorded on a kymograph. Frog tissue survives at room temperature with little oxygen; gastrocnemius is large, fast and easy to isolate."
+          "Frog sciatic nerve with gastrocnemius, recorded on a kymograph. Frog tissue survives at room temperature with little oxygen; gastrocnemius is large, fast and easy to isolate.\n\nIn plain language\nThe sciatic nerve carries motor signals to the gastrocnemius muscle. An electrical stimulus activates the nerve, the signal reaches the muscle at the neuromuscular junction, and the muscle contracts. The kymograph records the resulting movement or tension as a trace."
         ],
         [
           "Stimulus strength",
-          "Subminimal gives nothing, minimal just a response. Stronger stimuli recruit more fibres up to maximal; supramaximal gives no more."
+          "Subminimal gives nothing, minimal just a response. Stronger stimuli recruit more fibres up to maximal; supramaximal gives no more.\n\nIn plain language\nA single muscle fibre follows an all-or-none response once its threshold is reached. A whole muscle has many motor units, however, so a stronger stimulus can activate more nerve fibres and recruit more motor units. The recorded response therefore grows until all available units are recruited."
         ],
         [
           "Correction: the twitch curve",
-          "A twitch records shortening, so it has no hyperpolarisation dip. Hyperpolarisation belongs to the action potential and is due to slowly closing potassium channels."
+          "A twitch records shortening, so it has no hyperpolarisation dip. Hyperpolarisation belongs to the action potential and is due to slowly closing potassium channels.\n\nIn plain language\nA muscle twitch is a mechanical response to stimulation, not an electrical recording. Its trace shows a delay, rising contraction and falling relaxation. The action potential is a separate electrical event and can include after-hyperpolarisation; that dip should not be labelled as part of the mechanical twitch."
         ],
         [
           "Correction: afterload",
-          "Preload raises force up to an optimum length, then lowers it. More afterload steadily reduces shortening and speed; it does not later increase them."
+          "Preload raises force up to an optimum length, then lowers it. More afterload steadily reduces shortening and speed; it does not later increase them.\n\nIn plain language\nPreload is the stretch on the muscle before it contracts; within a useful range, greater preload can increase force because the muscle starts at a more favourable length. Afterload is the load it must lift while contracting. A heavier afterload generally makes shortening slower and smaller, and may prevent shortening altogether."
         ]
       ],
       "q": [
@@ -547,7 +547,7 @@
       "l": [
         [
           "Order of work for an unknown sugar",
-          "Molisch (is it a carbohydrate?), iodine (polysaccharide?), Benedict (reducing?), Barfoed (monosaccharide?), then Seliwanoff (ketose?) and Bial (pentose?)."
+          "Molisch (is it a carbohydrate?), iodine (polysaccharide?), Benedict (reducing?), Barfoed (monosaccharide?), then Seliwanoff (ketose?) and Bial (pentose?).\n\nIn plain language\nThe tests are arranged to narrow down the identity of an unknown carbohydrate. Molisch is a broad screen for carbohydrates; iodine helps identify starch-like polysaccharides; Benedict detects reducing sugars; Barfoed helps distinguish monosaccharides from disaccharides under controlled timing; Seliwanoff helps distinguish ketoses; and Bial is used for pentoses. No single colour test should be interpreted without its conditions and controls."
         ]
       ],
       "q": [
@@ -624,11 +624,11 @@
       "l": [
         [
           "One formula for most tests",
-          "Test concentration = (optical density (the colour reading) (OD) test - OD blank) / (OD standard - OD blank) x standard concentration."
+          "Test concentration = (optical density (the colour reading) (OD) test - OD blank) / (OD standard - OD blank) x standard concentration.\n\nIn plain language\nThe blank corrects for background colour from the reagents and cuvette. The standard is a sample with a known concentration. Comparing the test absorbance with the standard estimates the unknown concentration, provided the readings are in the method's linear range and the blank has been subtracted consistently."
         ],
         [
           "Clearance",
-          "The plasma volume cleared per minute: urine concentration x urine flow / plasma concentration."
+          "The plasma volume cleared per minute: urine concentration x urine flow / plasma concentration.\n\nIn plain language\nClearance is the notional volume of plasma from which a substance is completely removed each minute. It is calculated from how much appears in urine each minute divided by its concentration in plasma. It is a way to assess kidney handling of a substance, not the actual volume of urine produced."
         ]
       ],
       "q": [
@@ -669,7 +669,7 @@
       "l": [
         [
           "What the test does",
-          "Aim\nTo measure how much glucose is in blood.\n\nThe idea behind it\nGlucose is heated with O-toluidine in acid and forms a green compound. The more glucose there is, the darker the green. A colorimeter measures the darkness at 630 nanometres.\n\nExtra reagents\nTrichloroacetic acid removes blood proteins. Thiourea keeps the O-toluidine reaction stable.",
+          "Aim\nTo measure how much glucose is in blood.\n\nThe idea behind it\nGlucose is heated with O-toluidine in acid and forms a green compound. The more glucose there is, the darker the green. A colorimeter measures the darkness at 630 nanometres.\n\nExtra reagents\nTrichloroacetic acid removes blood proteins. Thiourea keeps the O-toluidine reaction stable.\n\nIn plain language\nThe method turns glucose into a coloured chemical product. The colour intensity is compared with a tube containing a known glucose concentration, so the unknown can be estimated. This is an older O-toluidine method; handle the reagent with appropriate protective equipment because it is hazardous.",
           null
         ],
         [
@@ -725,17 +725,17 @@
       "l": [
         [
           "The ideas",
-          "Absorption spectrum\nA graph of how much light a substance absorbs at each wavelength (colour of light). The peak is the wavelength of maximum absorption.\n\nBeer-Lambert law\nThe light absorbed goes up in step with the concentration of the solution and the distance the light travels through it.",
+          "Absorption spectrum\nA graph of how much light a substance absorbs at each wavelength (colour of light). The peak is the wavelength of maximum absorption.\n\nBeer-Lambert law\nThe light absorbed goes up in step with the concentration of the solution and the distance the light travels through it.\n\nIn plain language\nWhite light contains many wavelengths. A coloured solution absorbs some wavelengths more strongly than others, so its absorption spectrum is a graph of absorbance against wavelength. The peak wavelength is where the solution absorbs most strongly and is often the best wavelength for measurement.",
           null
         ],
         [
           "Finding the peak wavelength",
-          "Steps\n1. Set the machine to zero with water.\n2. Measure the absorbance of the dye.\n3. Change the wavelength, zero with water again, and measure again.\n4. Plot absorbance against wavelength. The highest point is the answer.",
+          "Steps\n1. Set the machine to zero with water.\n2. Measure the absorbance of the dye.\n3. Change the wavelength, zero with water again, and measure again.\n4. Plot absorbance against wavelength. The highest point is the answer.\n\nIn plain language\nTo find the peak, measure the same solution at a series of wavelengths while keeping concentration and path length constant. Plot absorbance against wavelength; the highest point is the absorption maximum (lambda max).",
           null
         ],
         [
           "Checking the law",
-          "Steps\n1. Put 0, 2, 4, 6, 8 and 10 mL of dye into six tubes.\n2. Add water to make each up to 10 mL.\n3. Read each at the dye's peak wavelength.\n4. Plot absorbance against amount of dye.\n\nReading the result\nA straight line through zero shows the law is obeyed. You can then read an unknown concentration off the line.\n\nWatch out\nYour sheet names bromothymol blue in one place and bromophenol blue in another, and gives two different strengths. Check which your lecturer uses.",
+          "Steps\n1. Put 0, 2, 4, 6, 8 and 10 mL of dye into six tubes.\n2. Add water to make each up to 10 mL.\n3. Read each at the dye's peak wavelength.\n4. Plot absorbance against amount of dye.\n\nReading the result\nA straight line through zero shows the law is obeyed. You can then read an unknown concentration off the line.\n\nWatch out\nYour sheet names bromothymol blue in one place and bromophenol blue in another, and gives two different strengths. Check which your lecturer uses.\n\nIn plain language\nBeer-Lambert law says absorbance is proportional to concentration when the wavelength, path length and chemical conditions are fixed. A straight-line calibration graph made from known concentrations lets you estimate the concentration of an unknown.",
           null
         ]
       ],
@@ -773,12 +773,12 @@
       "l": [
         [
           "Biuret test (for proteins)",
-          "Aim\nTo detect proteins.\n\nThe idea behind it\nCopper in an alkaline solution reacts with peptide bonds (the links between amino acids) to give a violet colour. At least two peptide bonds are needed.\n\nSteps\n1. Put 2 mL of sample in a tube.\n2. Add 2 mL of 10% sodium hydroxide and mix.\n3. Add 5 to 10 drops of 0.5% copper sulphate.\n\nReading the result\nViolet or purple means protein is present.",
+          "Aim\nTo detect proteins.\n\nThe idea behind it\nCopper in an alkaline solution reacts with peptide bonds (the links between amino acids) to give a violet colour. At least two peptide bonds are needed.\n\nSteps\n1. Put 2 mL of sample in a tube.\n2. Add 2 mL of 10% sodium hydroxide and mix.\n3. Add 5 to 10 drops of 0.5% copper sulphate.\n\nReading the result\nViolet or purple means protein is present.\n\nIn plain language\nThe Biuret test detects peptide bonds, so it responds to proteins and larger peptides rather than to free amino acids. A violet colour is positive. The intensity can be used for estimation when compared with a suitable standard.",
           null
         ],
         [
           "Ninhydrin test (for amino acids)",
-          "Aim\nTo detect amino acids.\n\nThe idea behind it\nNinhydrin reacts with alpha amino acids, releasing carbon dioxide and forming a blue-violet compound.\n\nSteps\n1. Put 2 mL of sample in a tube.\n2. Add 5 drops of 1% ninhydrin.\n3. Heat in a boiling water bath for 1 minute.\n\nReading the result\nPurple means an amino acid is present. Proline gives yellow, because its nitrogen is locked in a ring.",
+          "Aim\nTo detect amino acids.\n\nThe idea behind it\nNinhydrin reacts with alpha amino acids, releasing carbon dioxide and forming a blue-violet compound.\n\nSteps\n1. Put 2 mL of sample in a tube.\n2. Add 5 drops of 1% ninhydrin.\n3. Heat in a boiling water bath for 1 minute.\n\nReading the result\nPurple means an amino acid is present. Proline gives yellow, because its nitrogen is locked in a ring.\n\nIn plain language\nNinhydrin reacts with free amino groups, producing a purple colour with many amino acids. It is useful for detecting amino acids, including those released when proteins are broken down. Proline gives a different yellow reaction because of its secondary amino group.",
           null
         ]
       ],
@@ -812,22 +812,22 @@
       "l": [
         [
           "Electrocardiogram (ECG)",
-          "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS complex: the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR interval: time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.",
+          "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS complex: the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR interval: time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.\n\nIn plain language\nThe ECG does not record the mechanical squeeze directly; it records electrical changes that trigger it. The P wave represents atrial depolarisation, the QRS complex ventricular depolarisation, and the T wave ventricular repolarisation. Atrial repolarisation is usually hidden by the much larger QRS complex.",
           null
         ],
         [
           "ECG leads",
-          "## Limb leads (two electrodes)\nLead I: left arm compared with right arm.\nLead II: left leg compared with right arm.\nLead III: left leg compared with left arm.\nThese three form Einthoven's triangle.\n## Augmented leads\naVR (right arm), aVL (left arm), aVF (left leg). Each compares one limb with the other two.\n## Chest leads\nV1: 4th space between the ribs, right edge of breastbone.\nV2: 4th space, left edge.\nV3: halfway between V2 and V4.\nV4: 5th space, middle of the collarbone line.\nV5: front fold of the armpit, level with V4.\nV6: middle of the armpit, level with V4.",
+          "## Limb leads (two electrodes)\nLead I: left arm compared with right arm.\nLead II: left leg compared with right arm.\nLead III: left leg compared with left arm.\nThese three form Einthoven's triangle.\n## Augmented leads\naVR (right arm), aVL (left arm), aVF (left leg). Each compares one limb with the other two.\n## Chest leads\nV1: 4th space between the ribs, right edge of breastbone.\nV2: 4th space, left edge.\nV3: halfway between V2 and V4.\nV4: 5th space, middle of the collarbone line.\nV5: front fold of the armpit, level with V4.\nV6: middle of the armpit, level with V4.\n\nIn plain language\nA lead is a particular electrical viewpoint of the heart, created by comparing electrode potentials. Different leads look at the same electrical event from different directions, which is why a wave can look upright in one lead and downward in another. The electrodes are not all separate leads; the lead is the view created by their arrangement.",
           null
         ],
         [
           "Pulse and heart sounds",
-          "## Where to feel a pulse\nNeck (carotid), wrist (radial), elbow (brachial), groin (femoral), top of foot (dorsalis pedis). Above the neck: carotid, facial or superficial temporal.\n## Normal rate\n60 to 100 beats per minute in a resting adult.\n## Describe it\nRate, rhythm, volume, character, state of the vessel wall, and any delay between the two sides.\n## Where to listen\nAortic valve: right of breastbone, 2nd space.\nPulmonary valve: left of breastbone, 2nd space.\nTricuspid valve: lower left edge of breastbone.\nMitral valve: 5th space, middle of collarbone line.",
+          "## Where to feel a pulse\nNeck (carotid), wrist (radial), elbow (brachial), groin (femoral), top of foot (dorsalis pedis). Above the neck: carotid, facial or superficial temporal.\n## Normal rate\n60 to 100 beats per minute in a resting adult.\n## Describe it\nRate, rhythm, volume, character, state of the vessel wall, and any delay between the two sides.\n## Where to listen\nAortic valve: right of breastbone, 2nd space.\nPulmonary valve: left of breastbone, 2nd space.\nTricuspid valve: lower left edge of breastbone.\nMitral valve: 5th space, middle of collarbone line.\n\nIn plain language\nA pulse is the pressure wave travelling through an artery after the left ventricle ejects blood. The first heart sound (S1) is mainly closure of the mitral and tricuspid valves at the start of ventricular systole; the second (S2) is closure of the aortic and pulmonary valves at the end of systole.",
           null
         ],
         [
           "Blood pressure",
-          "## What you need\nA sphygmomanometer (cuff and pressure gauge) and a stethoscope.\n## Reading\nThe first tapping sound is the systolic pressure. The point where sounds disappear is the diastolic pressure.\nNormal is about 120/80 mmHg.\n## Calculations\nPulse pressure = systolic minus diastolic.\nMean arterial pressure = diastolic plus one third of the pulse pressure.",
+          "## What you need\nA sphygmomanometer (cuff and pressure gauge) and a stethoscope.\n## Reading\nThe first tapping sound is the systolic pressure. The point where sounds disappear is the diastolic pressure.\nNormal is about 120/80 mmHg.\n## Calculations\nPulse pressure = systolic minus diastolic.\nMean arterial pressure = diastolic plus one third of the pulse pressure.\n\nIn plain language\nThe cuff temporarily compresses the brachial artery. While cuff pressure is above systolic pressure, the artery is closed and no sound is heard. As pressure falls below systolic, blood spurts through and creates Korotkoff sounds. When cuff pressure falls below diastolic, flow becomes smooth and the sounds disappear.",
           null
         ]
       ],
@@ -877,17 +877,17 @@
       "l": [
         [
           "Lung volumes",
-          "## What spirometry is\nA test that measures how much air you breathe in and out, and how fast.\n## Volumes\nTidal volume: a normal quiet breath, about 500 mL.\nInspiratory reserve volume: extra air you can breathe in, 2,500 to 3,000 mL.\nExpiratory reserve volume: extra air you can breathe out, 900 to 1,300 mL.\nResidual volume: air left after breathing out as hard as you can. A spirometer cannot measure it.\n## Capacities (two or more volumes added)\nVital capacity = tidal + inspiratory reserve + expiratory reserve.\nInspiratory capacity = tidal + inspiratory reserve.\nFunctional residual capacity = expiratory reserve + residual.\nTotal lung capacity = all four volumes.",
+          "## What spirometry is\nA test that measures how much air you breathe in and out, and how fast.\n## Volumes\nTidal volume: a normal quiet breath, about 500 mL.\nInspiratory reserve volume: extra air you can breathe in, 2,500 to 3,000 mL.\nExpiratory reserve volume: extra air you can breathe out, 900 to 1,300 mL.\nResidual volume: air left after breathing out as hard as you can. A spirometer cannot measure it.\n## Capacities (two or more volumes added)\nVital capacity = tidal + inspiratory reserve + expiratory reserve.\nInspiratory capacity = tidal + inspiratory reserve.\nFunctional residual capacity = expiratory reserve + residual.\nTotal lung capacity = all four volumes.\n\nIn plain language\nA lung volume is one measured amount of air, such as the air in a quiet breath. A capacity is the sum of two or more volumes. Residual volume remains after the strongest possible breath out, so simple spirometry cannot measure it; tests such as gas dilution or body plethysmography are needed.",
           null
         ],
         [
           "Forced breathing",
-          "## Terms\nFEV1: the volume forced out in the first second.\nFVC: the total volume forced out after a full breath in.\n## Reading the ratio (FEV1 divided by FVC)\nObstructive disease (asthma, COPD): the ratio is low, below about 70 to 75%. Air has trouble getting out.\nRestrictive disease (lung fibrosis, kyphoscoliosis): FVC is small but the ratio is normal or high. The lungs cannot expand fully.",
+          "## Terms\nFEV1: the volume forced out in the first second.\nFVC: the total volume forced out after a full breath in.\n## Reading the ratio (FEV1 divided by FVC)\nObstructive disease (asthma, COPD): the ratio is low, below about 70 to 75%. Air has trouble getting out.\nRestrictive disease (lung fibrosis, kyphoscoliosis): FVC is small but the ratio is normal or high. The lungs cannot expand fully.\n\nIn plain language\nFEV1 is the amount expelled in the first second of a forced breath out; FVC is the total amount expelled during that forced manoeuvre. In obstructive disease, narrowed airways slow the first second disproportionately, lowering the ratio. In restriction, total volume is reduced, but the ratio is often preserved or raised. A low FVC alone does not prove restriction; confirmation may require measuring total lung capacity.",
           null
         ],
         [
           "Peak flow meter",
-          "## What it measures\nPeak expiratory flow rate: how fast you can blow out, in litres per minute.\n## Steps\n1. Loosen tight clothing and stand up.\n2. Set the pointer to zero and hold the meter level.\n3. Breathe in fully and seal your lips round the mouthpiece.\n4. Blow out as hard and fast as you can.\n5. Repeat for three readings and take the best.\n## What affects it\nAge, sex, height and effort.\n## Severity, as a percentage of predicted (your synopsis)\nAbove 85%: normal. 65 to 85%: mild. 50 to 65%: moderate. Below 50%: severe.",
+          "## What it measures\nPeak expiratory flow rate: how fast you can blow out, in litres per minute.\n## Steps\n1. Loosen tight clothing and stand up.\n2. Set the pointer to zero and hold the meter level.\n3. Breathe in fully and seal your lips round the mouthpiece.\n4. Blow out as hard and fast as you can.\n5. Repeat for three readings and take the best.\n## What affects it\nAge, sex, height and effort.\n## Severity, as a percentage of predicted (your synopsis)\nAbove 85%: normal. 65 to 85%: mild. 50 to 65%: moderate. Below 50%: severe.\n\nIn plain language\nPeak flow is the fastest flow reached during a forceful breath out. It is strongly effort- and technique-dependent, so the person should use the same meter and technique each time. It is useful for monitoring changes in airway narrowing, especially in asthma, but it does not replace spirometry.",
           null
         ]
       ],
@@ -929,12 +929,12 @@
       "l": [
         [
           "Specific gravity of urine",
-          "## What it means\nHow heavy urine is compared with the same volume of water. It shows how concentrated the urine is. Normal is about 1.003 to 1.030.\n## Method\nFloat a urinometer in the urine and read the scale.\n## Temperature correction\nAdd 0.001 for every 3 degrees above the temperature the urinometer was made for. Subtract 0.001 for every 3 degrees below.\nExample: made for 20 degrees, urine at 35 degrees. The difference is 15, so add 0.005.\n## Small samples\nIf there is too little urine to float the urinometer, add a known amount of distilled water.\nDilution factor = final volume divided by original urine volume. Multiply the figures after the decimal point by this factor.",
+          "## What it means\nHow heavy urine is compared with the same volume of water. It shows how concentrated the urine is. Normal is about 1.003 to 1.030.\n## Method\nFloat a urinometer in the urine and read the scale.\n## Temperature correction\nAdd 0.001 for every 3 degrees above the temperature the urinometer was made for. Subtract 0.001 for every 3 degrees below.\nExample: made for 20 degrees, urine at 35 degrees. The difference is 15, so add 0.005.\n## Small samples\nIf there is too little urine to float the urinometer, add a known amount of distilled water.\nDilution factor = final volume divided by original urine volume. Multiply the figures after the decimal point by this factor.\n\nIn plain language\nSpecific gravity compares the density of urine with the density of water. More dissolved substances usually make urine denser. It gives a rough indication of concentration, but glucose and protein can also raise it, so it is not a pure measure of hydration.",
           null
         ],
         [
           "Urine volume",
-          "## How urine is formed: three processes\\n1. **Filtration:** blood pressure pushes water and small dissolved substances from the glomerular capillaries into Bowman's capsule. Blood cells and most large proteins stay in the blood.\\n2. **Selective reabsorption:** useful substances such as all the glucose (normally), amino acids, needed salts and much of the water move from the kidney tubules back into the blood.\\n3. **Tubular secretion:** the tubules move additional substances, such as hydrogen ions, potassium and some drugs, from the blood into the tubular fluid. This helps regulate pH and remove substances.\\nThe fluid left in the tubule becomes urine and passes through collecting ducts, renal pelvis, ureter and bladder. Normal GFR in a healthy adult is roughly 125 mL/min; actual values vary with age and body size.",
+          "## How urine is formed: three processes\\n1. **Filtration:** blood pressure pushes water and small dissolved substances from the glomerular capillaries into Bowman's capsule. Blood cells and most large proteins stay in the blood.\\n2. **Selective reabsorption:** useful substances such as all the glucose (normally), amino acids, needed salts and much of the water move from the kidney tubules back into the blood.\\n3. **Tubular secretion:** the tubules move additional substances, such as hydrogen ions, potassium and some drugs, from the blood into the tubular fluid. This helps regulate pH and remove substances.\\nThe fluid left in the tubule becomes urine and passes through collecting ducts, renal pelvis, ureter and bladder. Normal GFR in a healthy adult is roughly 125 mL/min; actual values vary with age and body size.\n\nIn plain language\nThe kidneys make urine by filtering plasma at the glomerulus, taking useful substances and much of the water back into the blood, and adding selected wastes or ions into the tubule. The amount of urine finally passed depends on how much water and solute the tubules reabsorb, which is influenced by hormones such as ADH.",
           null
         ]
       ],
@@ -968,22 +968,22 @@
       "l": [
         [
           "The simple muscle twitch",
-          "## Three parts\nLatent period: from the stimulus until contraction starts (about 0.01 seconds).\nContraction period: the muscle shortens (about 0.04 seconds).\nRelaxation period: it returns to length (about 0.05 seconds).\n## Why there is a latent period\nThe signal travels down the nerve, crosses the nerve-muscle junction, spreads over the muscle and releases calcium.\n## Temperature\nWarmth makes the twitch faster and stronger. Cold slows it.",
+          "## Three parts\nLatent period: from the stimulus until contraction starts (about 0.01 seconds).\nContraction period: the muscle shortens (about 0.04 seconds).\nRelaxation period: it returns to length (about 0.05 seconds).\n## Why there is a latent period\nThe signal travels down the nerve, crosses the nerve-muscle junction, spreads over the muscle and releases calcium.\n## Temperature\nWarmth makes the twitch faster and stronger. Cold slows it.\n\nIn plain language\nThe latent period is the short delay between the stimulus and visible shortening. During it, the nerve impulse reaches the muscle, acetylcholine is released at the neuromuscular junction, an action potential spreads over the muscle, and calcium is released inside the fibre. Calcium allows actin and myosin to interact, producing contraction.",
           null
         ],
         [
           "Stimuli, tetanus and fatigue",
-          "## Strength of stimulus\nSubthreshold: too weak to respond. Threshold: the weakest that works. Maximal: gives the biggest response. Supramaximal: stronger still, with no bigger response.\n## Terms\nMotor unit: one nerve cell and all the muscle fibres it supplies.\nAll-or-none law: a fibre contracts fully or not at all.\nSummation: a second stimulus adds to the first contraction.\nTetanus: one smooth, sustained contraction from rapid stimuli.\nFatigue: weaker response after long use.\nBeneficial effect: the first few contractions get stronger.",
+          "## Strength of stimulus\nSubthreshold: too weak to respond. Threshold: the weakest that works. Maximal: gives the biggest response. Supramaximal: stronger still, with no bigger response.\n## Terms\nMotor unit: one nerve cell and all the muscle fibres it supplies.\nAll-or-none law: a fibre contracts fully or not at all.\nSummation: a second stimulus adds to the first contraction.\nTetanus: one smooth, sustained contraction from rapid stimuli.\nFatigue: weaker response after long use.\nBeneficial effect: the first few contractions get stronger.\n\nIn plain language\nThreshold is the weakest stimulus that produces a response. A maximal stimulus recruits all the muscle's available motor units; a supramaximal stimulus is stronger but adds no further response. Repeated stimuli can add tension (summation); at sufficiently high frequency, separate twitches merge into tetanus.",
           null
         ],
         [
           "Frog heart",
-          "## Set-up\nPithing destroys the brain and spinal cord so the animal feels nothing and does not move. Frog Ringer solution keeps the tissue alive.\n## Key points\nThe sinus venosus is the pacemaker.\nStimulating the white crescent line stimulates vagal fibres, so the heart slows or stops.\nCardiac muscle has a long refractory period (a time when it cannot respond), so it cannot be tetanised.\nStannius ligature 1, between sinus and atria: atria and ventricle stop.\nStannius ligature 2, between atria and ventricle: the ventricle stops, like heart block.\n## Drugs\nAcetylcholine slows and weakens. Adrenaline speeds and strengthens. Atropine blocks acetylcholine. Extra calcium strengthens, and in excess stops the heart contracted. Extra potassium stops it relaxed.",
+          "## Set-up\nPithing destroys the brain and spinal cord so the animal feels nothing and does not move. Frog Ringer solution keeps the tissue alive.\n## Key points\nThe sinus venosus is the pacemaker.\nStimulating the white crescent line stimulates vagal fibres, so the heart slows or stops.\nCardiac muscle has a long refractory period (a time when it cannot respond), so it cannot be tetanised.\nStannius ligature 1, between sinus and atria: atria and ventricle stop.\nStannius ligature 2, between atria and ventricle: the ventricle stops, like heart block.\n## Drugs\nAcetylcholine slows and weakens. Adrenaline speeds and strengthens. Atropine blocks acetylcholine. Extra calcium strengthens, and in excess stops the heart contracted. Extra potassium stops it relaxed.\n\nIn plain language\nThe frog heart is useful for demonstrating intrinsic rhythm and how nerves, ions and drugs modify it. The sinus venosus normally initiates the beat. The long refractory period of cardiac muscle prevents a sustained tetanic contraction, which is essential because the heart must relax to fill between beats.",
           null
         ],
         [
           "Intestinal smooth muscle",
-          "## Set-up\nA piece of rabbit intestine in Tyrode solution at 37 degrees (body temperature), with air bubbled through for oxygen. The rabbit is fasted so the gut is empty.\n## Drugs\nAcetylcholine, histamine and barium chloride cause contraction. Adrenaline causes relaxation. Atropine blocks acetylcholine.\n## Features\nIt contracts on its own, contracts slowly, can hold tension using little energy (latch mechanism), and cells pass signals through gap junctions.\n## Law of the intestine\nWhen food stretches the gut, the muscle behind it contracts and the muscle ahead relaxes.",
+          "## Set-up\nA piece of rabbit intestine in Tyrode solution at 37 degrees (body temperature), with air bubbled through for oxygen. The rabbit is fasted so the gut is empty.\n## Drugs\nAcetylcholine, histamine and barium chloride cause contraction. Adrenaline causes relaxation. Atropine blocks acetylcholine.\n## Features\nIt contracts on its own, contracts slowly, can hold tension using little energy (latch mechanism), and cells pass signals through gap junctions.\n## Law of the intestine\nWhen food stretches the gut, the muscle behind it contracts and the muscle ahead relaxes.\n\nIn plain language\nUnlike skeletal muscle, intestinal smooth muscle can generate rhythmic activity on its own. Acetylcholine usually increases contraction, while adrenaline usually relaxes the gut. The longitudinal and circular muscle layers coordinate to move contents forward; contraction behind a bolus and relaxation ahead of it help produce peristalsis.",
           null
         ]
       ],
@@ -1029,17 +1029,17 @@
       "l": [
         [
           "Reflexes",
-          "## What a reflex is\nAn automatic response. Its path is: receptor, sensory nerve, centre, motor nerve, effector (muscle or gland).\n## Deep (tendon) reflexes\nKnee: L2, L3, L4 (femoral nerve). Ankle: S1, S2. Biceps: musculocutaneous nerve. Triceps: radial nerve. Jaw: 5th cranial nerve.\n## Superficial reflexes\nAbdominal: T6 to T12. Cremasteric: L1, L2. Plantar: L5, S1. Anal: S3, S4.\nCorneal: in through cranial nerve 5, out through cranial nerve 7.\n## Babinski sign\nStroke the outer sole. The big toe goes up and the other toes fan out. In adults it means damage to the upper motor neurone (the pathway from the brain). It is normal in infants.\n## Reinforcement\nJendrassik manoeuvre: the person hooks the fingers together and pulls while you test a leg reflex. It makes a weak reflex easier to see.",
+          "## What a reflex is\nAn automatic response. Its path is: receptor, sensory nerve, centre, motor nerve, effector (muscle or gland).\n## Deep (tendon) reflexes\nKnee: L2, L3, L4 (femoral nerve). Ankle: S1, S2. Biceps: musculocutaneous nerve. Triceps: radial nerve. Jaw: 5th cranial nerve.\n## Superficial reflexes\nAbdominal: T6 to T12. Cremasteric: L1, L2. Plantar: L5, S1. Anal: S3, S4.\nCorneal: in through cranial nerve 5, out through cranial nerve 7.\n## Babinski sign\nStroke the outer sole. The big toe goes up and the other toes fan out. In adults it means damage to the upper motor neurone (the pathway from the brain). It is normal in infants.\n## Reinforcement\nJendrassik manoeuvre: the person hooks the fingers together and pulls while you test a leg reflex. It makes a weak reflex easier to see.\n\nIn plain language\nA deep tendon reflex tests a short neural circuit. Tapping the tendon briefly stretches the muscle; stretch receptors send a signal into the spinal cord, which activates motor neurones back to that muscle. Compare sides and interpret an absent or exaggerated response alongside tone, power and other findings.",
           null
         ],
         [
           "Sensation",
-          "## Touch, position and vibration\nCarried in the dorsal column. Test with eyes closed so the person cannot guess by looking.\nVibration: use a 128 Hz tuning fork on a bony point.\n## Pain and temperature\nCarried in the lateral spinothalamic tract. Use a pin, not a needle, and tubes of warm and cold water. Compare both sides.\n## Romberg test\nThe person stands with feet together, eyes open then closed. Steady with eyes open but swaying with them closed is positive: position sense is faulty.",
+          "## Touch, position and vibration\nCarried in the dorsal column. Test with eyes closed so the person cannot guess by looking.\nVibration: use a 128 Hz tuning fork on a bony point.\n## Pain and temperature\nCarried in the lateral spinothalamic tract. Use a pin, not a needle, and tubes of warm and cold water. Compare both sides.\n## Romberg test\nThe person stands with feet together, eyes open then closed. Steady with eyes open but swaying with them closed is positive: position sense is faulty.\n\nIn plain language\nSensory examination asks whether a person can detect a stimulus and identify where it is. Test one modality at a time with the eyes closed, compare matching points on both sides, and avoid giving clues. Different modalities travel in different spinal pathways, so the pattern of loss can help locate a lesion.",
           null
         ],
         [
           "Coordination and gait",
-          "## Tests\nFinger to nose, heel down the shin, drawing circles, rapid turning of the hand, walking in a straight line.\n## What it means\nThese mainly test the cerebellum. Missing the target is past pointing. Failing at rapid alternating movements is dysdiadochokinesia.",
+          "## Tests\nFinger to nose, heel down the shin, drawing circles, rapid turning of the hand, walking in a straight line.\n## What it means\nThese mainly test the cerebellum. Missing the target is past pointing. Failing at rapid alternating movements is dysdiadochokinesia.\n\nIn plain language\nCoordination tests assess whether movements are accurate, smooth and correctly timed. The cerebellum is important for this. In cerebellar disease, a person may overshoot a target, have difficulty with rapid alternating movements, or walk with a broad-based unsteady gait.",
           null
         ]
       ],
@@ -1081,17 +1081,17 @@
       "l": [
         [
           "Vision",
-          "## Distance vision\nUse Snellen's chart at 6 metres, one eye at a time. 6/18 means the person reads at 6 metres what a normal eye reads at 18 metres.\n## Near vision\nUse Jaeger's chart.\n## Colour vision\nUse Ishihara plates in good light. Red-green colour blindness is inherited as X-linked recessive, so it is commoner in males.\nProtan means red, deutan means green, tritan means blue. \"Anomaly\" is weakness; \"anopia\" is absence.\n## Visual field\nTest by confrontation or with a perimeter. Bitemporal hemianopia means loss of the outer half on both sides.\n## Pupil reflexes\nLight in one eye shrinks that pupil (direct) and the other one (consensual). In is cranial nerve 2, out is cranial nerve 3.\nLooking at a near object also shrinks the pupils (accommodation).\n## Lenses\nShort sight is corrected with a concave lens. Long sight with a convex lens.",
+          "## Distance vision\nUse Snellen's chart at 6 metres, one eye at a time. 6/18 means the person reads at 6 metres what a normal eye reads at 18 metres.\n## Near vision\nUse Jaeger's chart.\n## Colour vision\nUse Ishihara plates in good light. Red-green colour blindness is inherited as X-linked recessive, so it is commoner in males.\nProtan means red, deutan means green, tritan means blue. \"Anomaly\" is weakness; \"anopia\" is absence.\n## Visual field\nTest by confrontation or with a perimeter. Bitemporal hemianopia means loss of the outer half on both sides.\n## Pupil reflexes\nLight in one eye shrinks that pupil (direct) and the other one (consensual). In is cranial nerve 2, out is cranial nerve 3.\nLooking at a near object also shrinks the pupils (accommodation).\n## Lenses\nShort sight is corrected with a concave lens. Long sight with a convex lens.\n\nIn plain language\nEach vision test checks a different function: visual acuity checks detail, colour plates check colour discrimination, confrontation or perimetry checks the visual field, and the light reflex checks the pathway controlling pupil constriction. A normal result in one test does not guarantee that all visual functions are normal.",
           null
         ],
         [
           "Hearing",
-          "## Rinne test\nPut a vibrating fork on the bone behind the ear, then near the ear canal. Normally air conduction is better than bone (called positive). Bone better than air (negative) means conductive deafness.\n## Weber test\nPut the fork in the middle of the forehead. Normally both sides hear equally. In conductive deafness it is louder in the bad ear. In nerve (sensorineural) deafness it is louder in the good ear.\n## Audiometry\nA graph of the quietest sound heard at each pitch. Normal is between minus 10 and 20 decibels. Right ear is marked with a red O, left with a blue X.",
+          "## Rinne test\nPut a vibrating fork on the bone behind the ear, then near the ear canal. Normally air conduction is better than bone (called positive). Bone better than air (negative) means conductive deafness.\n## Weber test\nPut the fork in the middle of the forehead. Normally both sides hear equally. In conductive deafness it is louder in the bad ear. In nerve (sensorineural) deafness it is louder in the good ear.\n## Audiometry\nA graph of the quietest sound heard at each pitch. Normal is between minus 10 and 20 decibels. Right ear is marked with a red O, left with a blue X.\n\nIn plain language\nRinne and Weber are bedside screening tests, not precise measurements of hearing. Rinne compares air with bone conduction; Weber compares sound perception between ears. Audiometry measures hearing thresholds across pitches and helps quantify the type and degree of hearing loss.",
           null
         ],
         [
           "Taste",
-          "## Method\nDry the tongue, apply sweet (sucrose), sour (acetic acid), salty (sodium chloride) and bitter (quinine) solutions. Use bitter last because it lingers.\n## Facts\nThe five tastes include umami. Cranial nerves 7, 9 and 10 carry taste. The old \"tongue map\" is doubted by newer research, but your synopsis still uses it: sweet at the tip, sour at the sides, bitter at the back.\nAgeusia: no taste. Hypogeusia: less taste. Dysgeusia: distorted taste.",
+          "## Method\nDry the tongue, apply sweet (sucrose), sour (acetic acid), salty (sodium chloride) and bitter (quinine) solutions. Use bitter last because it lingers.\n## Facts\nThe five tastes include umami. Cranial nerves 7, 9 and 10 carry taste. The old \"tongue map\" is doubted by newer research, but your synopsis still uses it: sweet at the tip, sour at the sides, bitter at the back.\nAgeusia: no taste. Hypogeusia: less taste. Dysgeusia: distorted taste.\n\nIn plain language\nTaste testing should use separate labelled solutions, rinse between them, and avoid telling the person which taste is coming. Taste information travels mainly through cranial nerves VII, IX and X. The traditional tongue map is an oversimplification: all basic tastes can be detected across much of the tongue.",
           null
         ]
       ],
@@ -1133,17 +1133,17 @@
       "l": [
         [
           "Biuret method for total protein",
-          "## The idea\nIn alkaline solution, copper joins peptide bonds and turns purple. More protein gives a deeper colour.\n## Reagent\nCopper sulphate in alkali. Sodium potassium tartrate keeps the copper dissolved. Potassium iodide stops the copper being reduced by itself.\n## Reading\nAbout 540 to 546 nanometres.\n## What results mean\nLow protein: blood loss, nephrotic syndrome, severe burns, kwashiorkor.\nHigh protein: dehydration, multiple myeloma.\nThe albumin to globulin ratio changes in liver cirrhosis and kidney disease.",
+          "## The idea\nIn alkaline solution, copper joins peptide bonds and turns purple. More protein gives a deeper colour.\n## Reagent\nCopper sulphate in alkali. Sodium potassium tartrate keeps the copper dissolved. Potassium iodide stops the copper being reduced by itself.\n## Reading\nAbout 540 to 546 nanometres.\n## What results mean\nLow protein: blood loss, nephrotic syndrome, severe burns, kwashiorkor.\nHigh protein: dehydration, multiple myeloma.\nThe albumin to globulin ratio changes in liver cirrhosis and kidney disease.\n\nIn plain language\nThe Biuret reaction estimates total protein because peptide bonds bind copper in alkaline solution and produce a violet colour. A standard of known concentration is used to convert the colour reading into a concentration. Albumin and globulins both contribute to the total.",
           null
         ],
         [
           "Blank, standard and test",
-          "## Meaning\nBlank: no sample, used to set zero. Standard: known concentration. Test: the unknown.\n## Formula\nConcentration of test = optical density of test divided by optical density of standard, times concentration of standard.\n## Standard curve\nA graph of absorbance against several known concentrations. Read the unknown from the line.\n## Instruments\nA colorimeter uses filters and reads visible light. A spectrophotometer uses a prism and also reads ultraviolet light.",
+          "## Meaning\nBlank: no sample, used to set zero. Standard: known concentration. Test: the unknown.\n## Formula\nConcentration of test = optical density of test divided by optical density of standard, times concentration of standard.\n## Standard curve\nA graph of absorbance against several known concentrations. Read the unknown from the line.\n## Instruments\nA colorimeter uses filters and reads visible light. A spectrophotometer uses a prism and also reads ultraviolet light.\n\nIn plain language\nThe blank contains everything except the substance being measured, so it corrects background absorbance. The standard contains a known amount and anchors the calculation. The test contains the unknown. A standard curve uses several known concentrations to create a line from which an unknown can be read.",
           null
         ],
         [
           "Other ways to measure glucose",
-          "## Enzyme methods\nGlucose oxidase-peroxidase (read at 505 nanometres), hexokinase and glucose dehydrogenase (read at 340 nanometres).\n## Benedict's test\nReducing sugars turn blue copper into a brick-red solid when heated.\n## Fasting values\nNormal: 70 to 100 mg/dL. Pre-diabetes: 100 to 125. Diabetes: 126 or more.",
+          "## Enzyme methods\nGlucose oxidase-peroxidase (read at 505 nanometres), hexokinase and glucose dehydrogenase (read at 340 nanometres).\n## Benedict's test\nReducing sugars turn blue copper into a brick-red solid when heated.\n## Fasting values\nNormal: 70 to 100 mg/dL. Pre-diabetes: 100 to 125. Diabetes: 126 or more.\n\nIn plain language\nDifferent enzyme methods measure glucose through different chemical reactions and wavelengths. Glucose oxidase-peroxidase makes a coloured product; hexokinase measures a reaction linked to NAD(P)H change; glucose dehydrogenase uses a different enzyme reaction. Benedict's is a broad reducing-sugar test, not a specific quantitative glucose test.",
           null
         ]
       ],
@@ -1181,17 +1181,17 @@
       "l": [
         [
           "Stethography",
-          "## What it is\nRecording the movements of breathing. The instrument is a stethograph; the recording is a stethogram.\n## Where and how\nTie it at the 4th space between the ribs, where the chest moves most, with the person sitting upright. Record normal breathing before and after each activity.",
+          "## What it is\nRecording the movements of breathing. The instrument is a stethograph; the recording is a stethogram.\n## Where and how\nTie it at the 4th space between the ribs, where the chest moves most, with the person sitting upright. Record normal breathing before and after each activity.\n\nIn plain language\nA stethograph detects movement of the chest or abdomen as the person breathes. The trace shows the timing and relative size of respiratory movements; it does not directly measure the volume of air unless the apparatus is calibrated for that purpose.",
           null
         ],
         [
           "Breath holding and hyperventilation",
-          "## Breaking point\nThe moment you can no longer hold your breath. Mainly because carbon dioxide builds up; low oxygen also helps.\n## Holding longer\nBreathe deeply and fast first (this lowers carbon dioxide), or breathe pure oxygen.\n## After hyperventilating\nBreathing stops briefly because carbon dioxide has been washed out, then starts again as it rises.\n## Deglutition apnoea\nBreathing stops for a moment during swallowing, so food does not enter the airway.\n## Valsalva manoeuvre\nBreathing out hard against a closed voice box, as in straining.",
+          "## Breaking point\nThe moment you can no longer hold your breath. Mainly because carbon dioxide builds up; low oxygen also helps.\n## Holding longer\nBreathe deeply and fast first (this lowers carbon dioxide), or breathe pure oxygen.\n## After hyperventilating\nBreathing stops briefly because carbon dioxide has been washed out, then starts again as it rises.\n## Deglutition apnoea\nBreathing stops for a moment during swallowing, so food does not enter the airway.\n## Valsalva manoeuvre\nBreathing out hard against a closed voice box, as in straining.\n\nIn plain language\nHyperventilation removes carbon dioxide faster than the body produces it. Because carbon dioxide helps drive the urge to breathe, the person may temporarily be able to hold their breath longer afterwards. Deliberate hyperventilation before breath-holding is dangerous, especially in water, because it can delay the warning urge to breathe while oxygen is falling.",
           null
         ],
         [
           "Words and exercise",
-          "## Breathing words\nEupnoea: normal. Apnoea: stopped. Tachypnoea: fast. Bradypnoea: slow. Hyperpnoea: more air moved. Hypoxia: too little oxygen in tissues.\n## Exercise\nBreathing gets deeper and faster. It stays raised afterwards to repay the oxygen debt and clear lactic acid.\n## Cheyne-Stokes breathing\nBreaths grow deeper, then shallower, then stop, in a repeating cycle. It is a sign of illness such as heart failure or brain damage.",
+          "## Breathing words\nEupnoea: normal. Apnoea: stopped. Tachypnoea: fast. Bradypnoea: slow. Hyperpnoea: more air moved. Hypoxia: too little oxygen in tissues.\n## Exercise\nBreathing gets deeper and faster. It stays raised afterwards to repay the oxygen debt and clear lactic acid.\n## Cheyne-Stokes breathing\nBreaths grow deeper, then shallower, then stop, in a repeating cycle. It is a sign of illness such as heart failure or brain damage.\n\nIn plain language\nEupnoea means normal breathing; tachypnoea is an increased rate; bradypnoea is a slow rate; apnoea is absence of breathing. Hyperpnoea means increased depth (and often rate) appropriate to demand. During exercise, ventilation rises to meet increased oxygen demand and remove extra carbon dioxide.",
           null
         ]
       ],
@@ -1233,12 +1233,12 @@
       "l": [
         [
           "Pregnancy test",
-          "## The idea\nThe test detects human chorionic gonadotrophin (hCG), a hormone from the placenta, in urine or blood using antibodies.\n## Why antibody tests replaced animal tests\nThey are faster, cheaper, more sensitive and need no animals.\n## What hCG does\nIt keeps the corpus luteum alive so that progesterone continues to be made.",
+          "## The idea\nThe test detects human chorionic gonadotrophin (hCG), a hormone from the placenta, in urine or blood using antibodies.\n## Why antibody tests replaced animal tests\nThey are faster, cheaper, more sensitive and need no animals.\n## What hCG does\nIt keeps the corpus luteum alive so that progesterone continues to be made.\n\nIn plain language\nA pregnancy test detects hCG, which is produced by placental tissue after implantation. The test strip contains antibodies that bind hCG; a coloured test line appears when enough hormone is present. A negative result very early in pregnancy may need repeating because hCG may still be below the test's detection limit.",
           null
         ],
         [
           "Semen analysis",
-          "## Collection\nAfter 2 to 7 days without ejaculation (your compendium says 48 hours).\n## Timing\nLet the semen turn liquid (about 20 to 30 minutes), then examine it soon, ideally within an hour. Sperm lose movement with time.\n## What is checked\nVolume, sperm count, movement and shape.\n## Normal count\nYour compendium gives 15 to 200 million per millilitre. A low count is oligospermia.",
+          "## Collection\nAfter 2 to 7 days without ejaculation (your compendium says 48 hours).\n## Timing\nLet the semen turn liquid (about 20 to 30 minutes), then examine it soon, ideally within an hour. Sperm lose movement with time.\n## What is checked\nVolume, sperm count, movement and shape.\n## Normal count\nYour compendium gives 15 to 200 million per millilitre. A low count is oligospermia.\n\nIn plain language\nSemen analysis evaluates several features together: volume, sperm concentration, total number, movement (motility) and shape (morphology). Results vary between samples, so an abnormal result is usually confirmed with a repeat sample and interpreted using current laboratory reference standards.",
           null
         ]
       ],
@@ -1276,12 +1276,12 @@
       "l": [
         [
           "University of Jos 2025: name cells A to D",
-          "A: basophil (large dark granules, bent nucleus).\nB: lymphocyte (large round nucleus, little cytoplasm).\nC: red blood cells (small discs, no nucleus).\nD: eosinophil (two-lobed nucleus, orange-pink granules).",
+          "A: basophil (large dark granules, bent nucleus).\nB: lymphocyte (large round nucleus, little cytoplasm).\nC: red blood cells (small discs, no nucleus).\nD: eosinophil (two-lobed nucleus, orange-pink granules).\n\nIn plain language\nBlood-cell identification relies on a combination of size, nucleus shape, cytoplasm and granules. Do not identify a cell from colour alone: compare several features and use a well-spread, well-stained part of the film where cells are not overlapping.",
           14
         ],
         [
           "Jos 2025: physiological solutions",
-          "## Turk's fluid\nGlacial acetic acid bursts red cells, gentian violet stains white cells, distilled water.\n## Hayem's fluid\nSodium chloride, sodium sulphate, mercuric chloride, distilled water.\n## Frog Ringer\nSodium chloride, potassium chloride, calcium chloride, sodium bicarbonate, water.",
+          "## Turk's fluid\nGlacial acetic acid bursts red cells, gentian violet stains white cells, distilled water.\n## Hayem's fluid\nSodium chloride, sodium sulphate, mercuric chloride, distilled water.\n## Frog Ringer\nSodium chloride, potassium chloride, calcium chloride, sodium bicarbonate, water.\n\nIn plain language\nPhysiological solutions contain salts in proportions that help keep isolated tissues functioning. Frog Ringer resembles the ionic environment needed by frog tissue; Turk's fluid is not a physiological solution but a diluting fluid that lyses red cells and stains white-cell nuclei; Hayem's fluid preserves red cells for counting.",
           null
         ]
       ],
@@ -1355,22 +1355,22 @@
       "l": [
         [
           "Reticulocyte count",
-          "## What it is\nReticulocytes are young red cells. Counting them shows how actively the bone marrow is making blood.\n## Method\nMix blood with a living-cell stain such as brilliant cresyl blue, wait, make a thin film and count reticulocytes among red cells.\n## Normal\nAbout 0.5 to 2% in adults. It rises after bleeding, or when treatment for anaemia starts working.",
+          "## What it is\nReticulocytes are young red cells. Counting them shows how actively the bone marrow is making blood.\n## Method\nMix blood with a living-cell stain such as brilliant cresyl blue, wait, make a thin film and count reticulocytes among red cells.\n## Normal\nAbout 0.5 to 2% in adults. It rises after bleeding, or when treatment for anaemia starts working.\n\nIn plain language\nReticulocytes are newly released red cells that still contain traces of ribosomal RNA. A higher percentage can mean the bone marrow is responding to blood loss or red-cell destruction; a low response in someone with anaemia can suggest inadequate production. Interpret the percentage with the haemoglobin and, when appropriate, the corrected reticulocyte count.",
           null
         ],
         [
           "Sickling test",
-          "## What it is\nA test for sickle haemoglobin.\n## Method\nMix a drop of blood with fresh 2% sodium metabisulphite, cover, seal and look under the microscope.\n## Result\nSickle-shaped cells mean sickle haemoglobin is present. It cannot tell a carrier from a person with sickle cell disease; electrophoresis does that.",
+          "## What it is\nA test for sickle haemoglobin.\n## Method\nMix a drop of blood with fresh 2% sodium metabisulphite, cover, seal and look under the microscope.\n## Result\nSickle-shaped cells mean sickle haemoglobin is present. It cannot tell a carrier from a person with sickle cell disease; electrophoresis does that.\n\nIn plain language\nThe sickling test creates conditions in which haemoglobin S loses oxygen and red cells may change shape. A positive screen suggests HbS is present, but it cannot distinguish sickle-cell trait from sickle-cell disease. Haemoglobin electrophoresis or a similar confirmatory method is needed.",
           null
         ],
         [
           "Arneth count",
-          "## What it is\nNeutrophils are grouped by the number of lobes in the nucleus, from one to five or more.\n## Meaning\nMore young cells with few lobes is a shift to the left, as in infection. More cells with many lobes is a shift to the right, as in vitamin B12 or folate deficiency.",
+          "## What it is\nNeutrophils are grouped by the number of lobes in the nucleus, from one to five or more.\n## Meaning\nMore young cells with few lobes is a shift to the left, as in infection. More cells with many lobes is a shift to the right, as in vitamin B12 or folate deficiency.\n\nIn plain language\nThe Arneth count classifies neutrophils by how many lobes their nucleus has. A left shift means more immature forms with fewer lobes are appearing, often because the marrow is responding to infection or inflammation. It is an older method and is less useful than a modern full blood count with differential.",
           null
         ],
         [
           "Red cell formation and anaemia",
-          "## Where red cells are made\nBefore birth: yolk sac, then liver and spleen, then bone marrow. After birth: red bone marrow.\n## Main controller\nThe hormone erythropoietin, released mainly by the kidneys when oxygen is low.\n## Causes of anaemia\nBlood loss, red cells being destroyed, or too few being made (for example low iron).",
+          "## Where red cells are made\nBefore birth: yolk sac, then liver and spleen, then bone marrow. After birth: red bone marrow.\n## Main controller\nThe hormone erythropoietin, released mainly by the kidneys when oxygen is low.\n## Causes of anaemia\nBlood loss, red cells being destroyed, or too few being made (for example low iron).\n\nIn plain language\nRed cells carry oxygen using haemoglobin. The kidneys release erythropoietin when oxygen delivery is low; this hormone stimulates the bone marrow to make more red cells. Anaemia can result from blood loss, increased destruction, or inadequate production.",
           null
         ]
       ],
@@ -1416,7 +1416,7 @@
       "l": [
         [
           "Equipment",
-          "## Kymograph\nA rotating drum that records muscle movement as a trace.\n## Stimulator\nGives electric shocks of chosen strength and frequency.\n## Beneficial effect (staircase)\nWhen equal stimuli follow one another, the first few contractions get steadily taller, because warmth and extra calcium help the muscle.",
+          "## Kymograph\nA rotating drum that records muscle movement as a trace.\n## Stimulator\nGives electric shocks of chosen strength and frequency.\n## Beneficial effect (staircase)\nWhen equal stimuli follow one another, the first few contractions get steadily taller, because warmth and extra calcium help the muscle.\n\nIn plain language\nThe kymograph turns a moving drum so a pen can trace changes over time. The stimulator delivers controlled electrical pulses. By changing stimulus strength, frequency or the load on the muscle, students can compare the shape and size of recorded contractions.",
           null
         ]
       ],
@@ -1438,32 +1438,32 @@
       "l": [
         [
           "Precipitating proteins",
-          "## The idea\nProteins come out of solution when their water covering or charge is removed.\n## Ways to do it\nStrong salt (ammonium sulphate), heavy metals, strong acids, alcohol or heat.\n## Isoelectric point\nThe pH at which a protein has no overall charge. It is least soluble there, so it settles out most easily.",
+          "## The idea\nProteins come out of solution when their water covering or charge is removed.\n## Ways to do it\nStrong salt (ammonium sulphate), heavy metals, strong acids, alcohol or heat.\n## Isoelectric point\nThe pH at which a protein has no overall charge. It is least soluble there, so it settles out most easily.\n\nIn plain language\nA protein stays dissolved partly because it interacts with water and carries electrical charges. High salt, extreme pH, heat, alcohol or heavy metals can disrupt those interactions and make protein molecules aggregate and precipitate. Different proteins precipitate under different conditions.",
           null
         ],
         [
           "Osazone test",
-          "## What it is\nSugars heated with phenylhydrazine form yellow crystals.\n## Why it helps\nCrystal shape identifies the sugar: glucose gives needles in bundles, maltose a sunflower shape, and lactose a powder-puff shape.",
+          "## What it is\nSugars heated with phenylhydrazine form yellow crystals.\n## Why it helps\nCrystal shape identifies the sugar: glucose gives needles in bundles, maltose a sunflower shape, and lactose a powder-puff shape.\n\nIn plain language\nOsazone crystals form when certain reducing sugars react with phenylhydrazine. Crystal appearance was traditionally used to distinguish sugars, but some sugars form similar crystals, so it should be treated as a classical practical identification clue rather than a definitive modern test.",
           null
         ],
         [
           "Making a buffer",
-          "## Method\nMix a weak acid with its salt in a chosen ratio, then check with a pH meter.\n## Formula\npH = pKa + log (salt ÷ acid). Equal amounts give a pH equal to the pKa.",
+          "## Method\nMix a weak acid with its salt in a chosen ratio, then check with a pH meter.\n## Formula\npH = pKa + log (salt ÷ acid). Equal amounts give a pH equal to the pKa.\n\nIn plain language\nA buffer resists sudden changes in pH because it contains a weak acid and its conjugate base. Added acid is partly absorbed by the base; added alkali is partly neutralised by the acid. The Henderson-Hasselbalch equation predicts the pH from their ratio.",
           null
         ],
         [
           "Titratable acidity of urine",
-          "## What it is\nThe amount of alkali needed to bring urine back to pH 7.4.\n## Method\nTitrate urine with 0.1 normal sodium hydroxide, using phenolphthalein, until a faint lasting pink appears.",
+          "## What it is\nThe amount of alkali needed to bring urine back to pH 7.4.\n## Method\nTitrate urine with 0.1 normal sodium hydroxide, using phenolphthalein, until a faint lasting pink appears.\n\nIn plain language\nTitratable acidity estimates the amount of base needed to bring urine to a chosen endpoint. It reflects acids buffered in urine, especially phosphate, rather than measuring every acid in the urine. It is one part of how the kidneys help regulate blood pH.",
           null
         ],
         [
           "Fats: soap formation and acid value",
-          "## Saponification\nHeating fat with alkali gives soap and glycerol.\n## Acid value\nThe milligrams of potassium hydroxide needed to neutralise the free fatty acids in 1 gram of fat. A high value suggests spoiled fat.\n## Iodine number\nThe grams of iodine taken up by 100 grams of fat. A higher number means more unsaturated fat.",
+          "## Saponification\nHeating fat with alkali gives soap and glycerol.\n## Acid value\nThe milligrams of potassium hydroxide needed to neutralise the free fatty acids in 1 gram of fat. A high value suggests spoiled fat.\n## Iodine number\nThe grams of iodine taken up by 100 grams of fat. A higher number means more unsaturated fat.\n\nIn plain language\nSaponification breaks triglycerides apart with alkali, producing glycerol and fatty-acid salts (soap). Acid value estimates free fatty acids already present in a fat; iodine value estimates the degree of unsaturation because iodine reacts with carbon-carbon double bonds.",
           null
         ],
         [
           "Kidney clearance tests",
-          "## Formula\nClearance = urine concentration × urine volume per minute ÷ plasma concentration.\n## Creatinine clearance\nEstimates the filtration rate of the kidneys. Normal is roughly 90 to 130 mL per minute.\n## Urea clearance\nNormal is about 75 mL per minute when urine flow is above 2 mL per minute.",
+          "## Formula\nClearance = urine concentration × urine volume per minute ÷ plasma concentration.\n## Creatinine clearance\nEstimates the filtration rate of the kidneys. Normal is roughly 90 to 130 mL per minute.\n## Urea clearance\nNormal is about 75 mL per minute when urine flow is above 2 mL per minute.\n\nIn plain language\nCreatinine is produced from muscle metabolism and is filtered by the kidneys, so its clearance is used to estimate glomerular filtration. Urea is also filtered but is reabsorbed to a variable extent, so urea clearance is less reliable as a filtration estimate.",
           null
         ]
       ],
