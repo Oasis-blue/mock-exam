@@ -52,7 +52,7 @@ function studyImages(t,lesson){
  const title=String(lesson[0]||"").toLowerCase();
  const all=visualData.galleries.flatMap(g=>g.items);
  let names=[];
- if(/blood pressure/.test(title))names=["Digital blood pressure monitor","Manual sphygmomanometer","Stethoscope"];
+ if(/blood pressure/.test(title))names=["Digital blood pressure monitor","Mercury sphygmomanometer","Stethoscope"];
  else if(/reading an ecg|electrocardiogram/.test(title))names=["ECG intervals and segments","Limb lead placement","Normal sinus rhythm ECG","ECG waveform components"];
  else if(/lung volumes|forced breathing/.test(title))names=["Spirogram and lung volumes","Incentive spirometer"];
  else if(/peak flow/.test(title))names=["Peak flow meter"];
