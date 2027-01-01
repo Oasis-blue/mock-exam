@@ -1,4 +1,5 @@
 name: Optimize Practical Prep images
+run-name: Generate WebP image derivatives
 
 on:
   push:
