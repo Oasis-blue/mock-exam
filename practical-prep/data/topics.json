@@ -37,7 +37,7 @@
         ],
         [
           "Which microscope lens do you use to count white cells, and why?",
-          "The 10x lens. It shows a wide area, so it covers the large corner squares, and white blood cells are still easy to see. Your slides say 40x, so confirm with your lecturer."
+          "The 10× objective is commonly used to scan the large corner squares of a Neubauer chamber. Its wider field makes it easier to locate and count white cells."
         ],
         [
           "Name two methods of measuring haemoglobin. What does 9 grams per decilitre mean in a pregnant woman?",
@@ -96,7 +96,7 @@
         ],
         [
           "Total white blood cell count",
-          "What it is for\nTo check for infection or a disease of the white blood cells.\n\nWhat you need\nA white cell pipette (it has a white bead inside), Turk's diluting fluid, a Neubauer counting chamber and a microscope.\n\nSteps\n1. Suck blood up to the 0.5 mark on the pipette.\n2. Suck Turk's fluid up to the 11 mark.\n3. Mix, throw away the first few drops, then fill the counting chamber.\n4. Using the 10x lens, count the white cells in the 4 large corner squares.\n\nReading the result\nMultiply the number you counted by 50. This gives white cells per microlitre of blood.\nNormal: 4,000 to 11,000.\n\nWhy it works\nTurk's fluid contains a weak acid that bursts the red cells, so they are out of the way. It also contains a violet dye that colours the white cells so you can see them.\n\nMistakes to avoid\nDo not overfill the counting chamber.\nYour slides say to use the 40x lens here, but your synopsis says 10x. 10x is the usual choice, so confirm what your lecturer expects.",
+          "What it is for\nTo check for infection or a disease of the white blood cells.\n\nWhat you need\nA white cell pipette (it has a white bead inside), Turk's diluting fluid, a Neubauer counting chamber and a microscope.\n\nSteps\n1. Suck blood up to the 0.5 mark on the pipette.\n2. Suck Turk's fluid up to the 11 mark.\n3. Mix, throw away the first few drops, then fill the counting chamber.\n4. Using the 10x lens, count the white cells in the 4 large corner squares.\n\nReading the result\nMultiply the number you counted by 50. This gives white cells per microlitre of blood.\nNormal: 4,000 to 11,000.\n\nWhy it works\nTurk's fluid contains a weak acid that bursts the red cells, so they are out of the way. It also contains a violet dye that colours the white cells so you can see them.\n\nMistakes to avoid\nDo not overfill the counting chamber.\nUse the 10× objective to scan and count white cells in the four large corner squares. Follow the microscope and chamber protocol specified for the practical examination.",
           2
         ],
         [
@@ -136,7 +136,7 @@
         ],
         [
           "Bleeding time and clotting time",
-          "What it is for\nBleeding time checks the platelets and blood vessels. Clotting time checks the clotting proteins in the blood.\n\nWhat you need\nA sterile lancet, filter paper, capillary tubes and a stopwatch.\n\nSteps\n1. For bleeding time (Duke method): prick the ear lobe and start timing.\n2. Every 30 seconds, touch the drop with filter paper until the bleeding stops.\n3. For clotting time: prick, start timing and fill a capillary tube with blood.\n4. Every 30 seconds, break off a small piece of the tube until you see a thin thread joining the pieces.\n\nReading the result\nNormal bleeding time: about 1 to 5 minutes.\nNormal clotting time: your slides give 5 to 11 minutes.\n\nWhy it works\nA small wound stops bleeding when platelets form a plug. The thin thread in the tube is fibrin, and it shows that the blood has clotted.\n\nMistakes to avoid\nDo not squeeze or rub the wound.\nIn haemophilia (an inherited clotting disorder) clotting time is long, but bleeding time is normal.",
+          "What it is for\nBleeding time checks the platelets and blood vessels. Clotting time checks the clotting proteins in the blood.\n\nWhat you need\nA sterile lancet, filter paper, capillary tubes and a stopwatch.\n\nSteps\n1. For bleeding time (Duke method): prick the ear lobe and start timing.\n2. Every 30 seconds, touch the drop with filter paper until the bleeding stops.\n3. For clotting time: prick, start timing and fill a capillary tube with blood.\n4. Every 30 seconds, break off a small piece of the tube until you see a thin thread joining the pieces.\n\nReading the result\nNormal bleeding time: about 1 to 5 minutes.\nNormal clotting time: approximately 5 to 11 minutes with the capillary-tube method; reference ranges vary with the method used.\n\nWhy it works\nA small wound stops bleeding when platelets form a plug. The thin thread in the tube is fibrin, and it shows that the blood has clotted.\n\nMistakes to avoid\nDo not squeeze or rub the wound.\nIn haemophilia (an inherited clotting disorder) clotting time is long, but bleeding time is normal.",
           null
         ]
       ],
@@ -454,7 +454,7 @@
     {
       "n": "Nerve, muscle and frog heart",
       "g": "Physiology",
-      "i": "From your class notes, with two points corrected.",
+      "i": "A practical guide to nerve, skeletal muscle and frog-heart experiments, including the equipment, procedures and physiological principles.",
       "l": [
         [
           "The preparation",
@@ -679,7 +679,7 @@
         ],
         [
           "Calculating the result",
-          "Formula\nGlucose (mg/dL (milligrams per decilitre)) = optical density of Test ÷ optical density of Standard × 100\n\nWatch out\nYour sheet also allows 0.5 mL of protein-free filtrate (0.1 mL blood in 0.9 mL acid). That holds only half as much blood as the Standard, so the formula above would give about half the true value. Ask your lecturer how to correct it.\n\nSafety\nO-toluidine can cause cancer. Wear gloves and never pipette it by mouth.",
+          "Formula\nGlucose (mg/dL (milligrams per decilitre)) = optical density of Test ÷ optical density of Standard × 100\n\nWatch out\nIf 0.5 mL of protein-free filtrate is prepared from 0.1 mL of blood plus 0.9 mL of acid, the calculation must account for that additional dilution. Use the validated protocol and its stated correction factor rather than applying the standard-sample formula unchanged.\n\nSafety\nO-toluidine can cause cancer. Wear gloves and never pipette it by mouth.",
           null
         ]
       ],
@@ -735,7 +735,7 @@
         ],
         [
           "Checking the law",
-          "Steps\n1. Put 0, 2, 4, 6, 8 and 10 mL of dye into six tubes.\n2. Add water to make each up to 10 mL.\n3. Read each at the dye's peak wavelength.\n4. Plot absorbance against amount of dye.\n\nReading the result\nA straight line through zero shows the law is obeyed. You can then read an unknown concentration off the line.\n\nWatch out\nYour sheet names bromothymol blue in one place and bromophenol blue in another, and gives two different strengths. Check which your lecturer uses.\n\nIn plain language\nBeer-Lambert law says absorbance is proportional to concentration when the wavelength, path length and chemical conditions are fixed. A straight-line calibration graph made from known concentrations lets you estimate the concentration of an unknown.",
+          "Steps\n1. Put 0, 2, 4, 6, 8 and 10 mL of dye into six tubes.\n2. Add water to make each up to 10 mL.\n3. Read each at the dye's peak wavelength.\n4. Plot absorbance against amount of dye.\n\nReading the result\nA straight line through zero shows the law is obeyed. You can then read an unknown concentration off the line.\n\nWatch out\nBromothymol blue and bromophenol blue are different indicators. Use one specified dye and concentration throughout a calibration series; do not combine results obtained with different indicators.\n\nIn plain language\nBeer-Lambert law says absorbance is proportional to concentration when the wavelength, path length and chemical conditions are fixed. A straight-line calibration graph made from known concentrations lets you estimate the concentration of an unknown.",
           null
         ]
       ],
@@ -887,7 +887,7 @@
         ],
         [
           "Peak flow meter",
-          "## What it measures\nPeak expiratory flow rate: how fast you can blow out, in litres per minute.\n## Steps\n1. Loosen tight clothing and stand up.\n2. Set the pointer to zero and hold the meter level.\n3. Breathe in fully and seal your lips round the mouthpiece.\n4. Blow out as hard and fast as you can.\n5. Repeat for three readings and take the best.\n## What affects it\nAge, sex, height and effort.\n## Severity, as a percentage of predicted (your synopsis)\nAbove 85%: normal. 65 to 85%: mild. 50 to 65%: moderate. Below 50%: severe.\n\nIn plain language\nPeak flow is the fastest flow reached during a forceful breath out. It is strongly effort- and technique-dependent, so the person should use the same meter and technique each time. It is useful for monitoring changes in airway narrowing, especially in asthma, but it does not replace spirometry.",
+          "## What it measures\nPeak expiratory flow rate: how fast you can blow out, in litres per minute.\n## Steps\n1. Loosen tight clothing and stand up.\n2. Set the pointer to zero and hold the meter level.\n3. Breathe in fully and seal your lips round the mouthpiece.\n4. Blow out as hard and fast as you can.\n5. Repeat for three readings and take the best.\n## What affects it\nAge, sex, height and effort.\n## Severity, as a percentage of predicted\nAbove 85%: normal. 65 to 85%: mild. 50 to 65%: moderate. Below 50%: severe.\n\nIn plain language\nPeak flow is the fastest flow reached during a forceful breath out. It is strongly effort- and technique-dependent, so the person should use the same meter and technique each time. It is useful for monitoring changes in airway narrowing, especially in asthma, but it does not replace spirometry.",
           null
         ]
       ],
@@ -1091,7 +1091,7 @@
         ],
         [
           "Taste",
-          "## Method\nDry the tongue, apply sweet (sucrose), sour (acetic acid), salty (sodium chloride) and bitter (quinine) solutions. Use bitter last because it lingers.\n## Facts\nThe five tastes include umami. Cranial nerves 7, 9 and 10 carry taste. The old \"tongue map\" is doubted by newer research, but your synopsis still uses it: sweet at the tip, sour at the sides, bitter at the back.\nAgeusia: no taste. Hypogeusia: less taste. Dysgeusia: distorted taste.\n\nIn plain language\nTaste testing should use separate labelled solutions, rinse between them, and avoid telling the person which taste is coming. Taste information travels mainly through cranial nerves VII, IX and X. The traditional tongue map is an oversimplification: all basic tastes can be detected across much of the tongue.",
+          "## Method\nDry the tongue, apply sweet (sucrose), sour (acetic acid), salty (sodium chloride) and bitter (quinine) solutions. Use bitter last because it lingers.\n## Facts\nThe five tastes include umami. Cranial nerves 7, 9 and 10 carry taste. The old \"tongue map\" is doubted by newer research, although this traditional map is an oversimplification and should not be treated as a precise distribution.\nAgeusia: no taste. Hypogeusia: less taste. Dysgeusia: distorted taste.\n\nIn plain language\nTaste testing should use separate labelled solutions, rinse between them, and avoid telling the person which taste is coming. Taste information travels mainly through cranial nerves VII, IX and X. The traditional tongue map is an oversimplification: all basic tastes can be detected across much of the tongue.",
           null
         ]
       ],

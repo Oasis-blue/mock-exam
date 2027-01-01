@@ -736,7 +736,7 @@
         },
         {
           "name": "Separate twitches (labelled \"summation\" on the sheet)",
-          "description": "The peaks shown do not fuse. Ask your lecturer what this sheet is meant to show.",
+          "description": "The peaks shown do not fuse. The trace can be used to discuss the timing and summation of recorded contractions; identify the stimulus and recording conditions before drawing a conclusion.",
           "images": [
             "image-127.jpg",
             "image-128.jpg"
