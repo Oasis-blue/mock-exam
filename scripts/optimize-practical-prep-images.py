@@ -30,13 +30,15 @@ def crop_phone_screenshot(image):
     if not active_rows:
         return rgb
     pad = max(2, int(height * 0.012))
-    top = max(0, active_rows[0] - pad)
-    bottom = min(height, active_rows[-1] + pad + 1)
+    # Phone captures retain a small amount of status/navigation UI even when
+    # those bars are light rather than black. Remove a conservative outer rim.
+    top = max(int(height * 0.06), active_rows[0] - pad)
+    bottom = min(int(height * 0.94), active_rows[-1] + pad + 1)
     if bottom - top < height * 0.28:
         return rgb
     # Some phone captures also have dark side gutters. Trim only columns that
     # are overwhelmingly dark, preserving genuine dark content in the image.
-    left, right = 0, width
+    left, right = int(width * 0.025), int(width * 0.975)
     for x in range(width // 3):
         dark_fraction = sum(
             1 for y in range(top, bottom) if max(pixels[x, y]) < 55
