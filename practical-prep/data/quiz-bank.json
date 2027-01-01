@@ -1501,6 +1501,926 @@
         "To keep the instrument's selected wavelength unchanged"
       ],
       "explanation": "A series of standards shows how instrument response varies with known concentration and helps identify the range in which unknowns can be estimated reliably."
+    },
+    {
+      "id": "PPQ126",
+      "topicIndex": 0,
+      "question": "A blood film shows many small red cells with a large central pallor. Which pattern is most likely?",
+      "answer": "Microcytic, hypochromic red cells",
+      "options": [
+        "Macrocytic cells with normal colour",
+        "Spherocytes with no central pallor",
+        "Large reticulocytes with blue cytoplasm"
+      ],
+      "explanation": "Small cells with increased central pallor suggest microcytosis and hypochromia. Iron deficiency is a common cause; confirm with the full blood count and iron studies."
+    },
+    {
+      "id": "PPQ127",
+      "topicIndex": 0,
+      "question": "A chamber count gives 480 red cells in the five counted squares. Using the stated factor of 10,000, what is the red-cell count?",
+      "answer": "4.8 million cells/µL",
+      "options": [
+        "480,000 red cells per microlitre of blood",
+        "48 million red cells per microlitre of blood",
+        "4,800 red cells per microlitre of blood"
+      ],
+      "explanation": "Multiply 480 by 10,000 = 4,800,000 cells/µL, or 4.8 million cells per microlitre."
+    },
+    {
+      "id": "PPQ128",
+      "topicIndex": 1,
+      "question": "A patient has a pulse of 75 beats/min. What is the duration of one cardiac cycle?",
+      "answer": "0.8 seconds",
+      "options": [
+        "0.08 seconds",
+        "1.25 seconds",
+        "8 seconds"
+      ],
+      "explanation": "Duration = 60 ÷ heart rate = 60 ÷ 75 = 0.8 seconds per beat."
+    },
+    {
+      "id": "PPQ129",
+      "topicIndex": 1,
+      "question": "A spirometry trace shows a reduced FEV1/FVC ratio. Which pattern does this support?",
+      "answer": "Obstructive ventilatory defect",
+      "options": [
+        "Restrictive defect with a preserved ratio",
+        "Normal spirometry in every case",
+        "Isolated reduction in residual volume"
+      ],
+      "explanation": "Airflow obstruction reduces FEV1 disproportionately, so the FEV1/FVC ratio falls. Interpret with predicted values and clinical context."
+    },
+    {
+      "id": "PPQ130",
+      "topicIndex": 2,
+      "question": "A muscle preparation receives a second stimulus before it has relaxed from the first twitch. What may occur?",
+      "answer": "Temporal summation of tension",
+      "options": [
+        "Complete loss of all muscle excitability",
+        "Immediate conversion to smooth muscle",
+        "A permanent fall in resting length"
+      ],
+      "explanation": "A second stimulus can increase tension before relaxation is complete. Repeated stimulation may produce summation and, at high frequency, tetanus."
+    },
+    {
+      "id": "PPQ131",
+      "topicIndex": 2,
+      "question": "A patient taking a drug develops marked skeletal-muscle weakness after the drug blocks nicotinic receptors at the neuromuscular junction. Which transmission step is impaired?",
+      "answer": "Motor end-plate nicotinic receptor activation",
+      "options": [
+        "Calcium binding to haemoglobin in circulating red blood cells",
+        "Noradrenaline release from sympathetic ganglia and adrenal tissue",
+        "Insulin binding to glucose transporters in skeletal-muscle cells"
+      ],
+      "explanation": "Nicotinic acetylcholine receptors at the motor end plate generate the end-plate potential. Blocking them impairs neuromuscular transmission."
+    },
+    {
+      "id": "PPQ132",
+      "topicIndex": 3,
+      "question": "A patient cannot identify an object placed in the hand despite intact primary touch sensation. Which cortical function is impaired?",
+      "answer": "Stereognosis",
+      "options": [
+        "Pupillary light reflex",
+        "Auditory conduction",
+        "Pain withdrawal"
+      ],
+      "explanation": "Stereognosis is recognition of a familiar object by touch without seeing it. It depends on intact sensory pathways and parietal association cortex."
+    },
+    {
+      "id": "PPQ133",
+      "topicIndex": 3,
+      "question": "A tuning fork is heard longer by air conduction than bone conduction in both ears. How is this Rinne result described?",
+      "answer": "Rinne positive",
+      "options": [
+        "Rinne negative",
+        "Weber lateralised",
+        "No measurable conduction"
+      ],
+      "explanation": "Air conduction normally exceeds bone conduction, giving a positive Rinne result. This can occur in normal hearing or sensorineural loss."
+    },
+    {
+      "id": "PPQ134",
+      "topicIndex": 4,
+      "question": "A sample has absorbance 0.30 while a 100 mg/dL standard has absorbance 0.50 under identical conditions. What is the sample concentration?",
+      "answer": "60 mg/dL",
+      "options": [
+        "40 mg/dL",
+        "150 mg/dL",
+        "200 mg/dL"
+      ],
+      "explanation": "Ctest = (ODtest ÷ ODstandard) × Cstandard = (0.30 ÷ 0.50) × 100 = 60 mg/dL."
+    },
+    {
+      "id": "PPQ135",
+      "topicIndex": 4,
+      "question": "A protein solution gives a violet colour after addition of alkaline copper reagent. Which chemical feature produced the reaction?",
+      "answer": "Peptide bonds",
+      "options": [
+        "Free aldehyde groups",
+        "Phosphodiester bonds",
+        "Sulphydryl groups only"
+      ],
+      "explanation": "The Biuret reaction detects peptide bonds. Copper(II) ions form a violet complex with these bonds in alkaline solution."
+    },
+    {
+      "id": "PPQ136",
+      "topicIndex": 5,
+      "question": "During examination, a patient asks you to stop an uncomfortable procedure. What is the appropriate response?",
+      "answer": "Stop, check their concerns and discuss whether to continue",
+      "options": [
+        "Continue because consent was already given earlier",
+        "Ask a relative to decide without checking with the patient",
+        "Finish quickly without explaining the next steps"
+      ],
+      "explanation": "Consent is ongoing. A patient can withdraw it; stop the procedure, address concerns and only continue if valid consent is given."
+    },
+    {
+      "id": "PPQ137",
+      "topicIndex": 5,
+      "question": "A specimen label is missing when a sample reaches the laboratory. What should happen?",
+      "answer": "Reject the sample and request a correctly labelled replacement",
+      "options": [
+        "Guess the patient's identity using details on the laboratory request form",
+        "Label the tube using identifying details from another available specimen",
+        "Process the sample first and correct its missing label after analysis"
+      ],
+      "explanation": "An unlabelled specimen cannot be reliably linked to a patient. Follow the identification and rejection policy and request recollection where required."
+    },
+    {
+      "id": "PPQ138",
+      "topicIndex": 6,
+      "question": "A frog heart continues beating briefly after it is removed from the body and placed in suitable physiological solution. Which property does this demonstrate?",
+      "answer": "Myogenic automaticity",
+      "options": [
+        "Dependence on voluntary motor input",
+        "Absence of pacemaker activity",
+        "Skeletal-muscle motor-unit recruitment"
+      ],
+      "explanation": "Cardiac tissue can generate rhythmic impulses intrinsically. The heart is myogenic, although autonomic input modifies its rate and force."
+    },
+    {
+      "id": "PPQ139",
+      "topicIndex": 6,
+      "question": "A kymograph trace rises by 18 mm during a contraction. If the recording lever magnification is 3, what is the actual movement?",
+      "answer": "6 mm",
+      "options": [
+        "3 mm",
+        "18 mm",
+        "54 mm"
+      ],
+      "explanation": "Actual movement = recorded displacement ÷ magnification = 18 mm ÷ 3 = 6 mm."
+    },
+    {
+      "id": "PPQ140",
+      "topicIndex": 7,
+      "question": "A reducing-sugar test changes from blue to yellow after heating. What does this suggest?",
+      "answer": "A low or moderate amount of reducing sugar",
+      "options": [
+        "A strong positive with abundant brick-red precipitate",
+        "A positive test for peptide bonds",
+        "Absence of reducing sugar"
+      ],
+      "explanation": "In Benedict's test, increasing reducing-sugar concentration changes the colour from green through yellow and orange to brick-red."
+    },
+    {
+      "id": "PPQ141",
+      "topicIndex": 7,
+      "question": "A solution turns violet after Biuret reagent is added. Which control should be used to check the reagent background?",
+      "answer": "A reagent blank containing all reagents but no protein",
+      "options": [
+        "A concentrated glucose standard with known concentration",
+        "Distilled water added only after the colour develops",
+        "A sample containing extra protein for comparison"
+      ],
+      "explanation": "A reagent blank measures background absorbance from reagents and the instrument, allowing correction of the sample reading."
+    },
+    {
+      "id": "PPQ142",
+      "topicIndex": 8,
+      "question": "A urine dipstick is positive for glucose in a patient with marked hyperglycaemia. What is the most likely explanation?",
+      "answer": "Filtered glucose exceeds the renal reabsorptive capacity",
+      "options": [
+        "The kidneys normally secrete large amounts of glucose",
+        "Glucose is produced and released by the urinary bladder",
+        "Urine glucose proves that a urinary tract infection is present"
+      ],
+      "explanation": "When plasma glucose exceeds the renal threshold, filtered glucose can exceed proximal tubular reabsorption and appear in urine."
+    },
+    {
+      "id": "PPQ143",
+      "topicIndex": 8,
+      "question": "A urine sample has a specific gravity of 1.030. Compared with a sample at 1.010, what does this generally indicate?",
+      "answer": "The first sample is more concentrated",
+      "options": [
+        "The first sample is more dilute",
+        "Both samples have identical concentration",
+        "Specific gravity measures urine acidity only"
+      ],
+      "explanation": "A higher urine specific gravity usually indicates more dissolved substances per unit volume, although glucose and protein can also raise it."
+    },
+    {
+      "id": "PPQ144",
+      "topicIndex": 9,
+      "question": "A glucose standard is 5 mmol/L with absorbance 0.40. A test has absorbance 0.32. What is the test glucose concentration?",
+      "answer": "4 mmol/L",
+      "options": [
+        "2 mmol/L",
+        "6.25 mmol/L",
+        "8 mmol/L"
+      ],
+      "explanation": "Ctest = (0.32 ÷ 0.40) × 5 = 4 mmol/L, assuming the assay is linear and conditions are identical."
+    },
+    {
+      "id": "PPQ145",
+      "topicIndex": 9,
+      "question": "A fasting plasma glucose result is unexpectedly high, but the sample was left unseparated for several hours. What pre-analytical issue is relevant?",
+      "answer": "Ongoing glycolysis by blood cells can lower measured glucose",
+      "options": [
+        "Evaporation always raises the measured glucose substantially",
+        "Haemolysis converts all glucose into stored glycogen",
+        "Light exposure converts dissolved glucose into protein"
+      ],
+      "explanation": "Blood cells continue consuming glucose after collection. Delayed separation can cause a falsely low result, so prompt processing or an appropriate inhibitor is important."
+    },
+    {
+      "id": "PPQ146",
+      "topicIndex": 10,
+      "question": "A cuvette path length is doubled while concentration and wavelength remain constant. What happens to absorbance in the linear range?",
+      "answer": "It doubles",
+      "options": [
+        "It halves",
+        "It remains unchanged",
+        "It falls to zero"
+      ],
+      "explanation": "Beer–Lambert law is A = εlc. If path length l doubles while other factors remain fixed, absorbance doubles."
+    },
+    {
+      "id": "PPQ147",
+      "topicIndex": 10,
+      "question": "A sample transmits 25% of incident light. What is its absorbance?",
+      "answer": "0.602",
+      "options": [
+        "0.125",
+        "0.250",
+        "1.602"
+      ],
+      "explanation": "Absorbance A = −log10(T), where T = 0.25. Therefore A = −log10(0.25) ≈ 0.602."
+    },
+    {
+      "id": "PPQ148",
+      "topicIndex": 11,
+      "question": "A protein sample gives a yellow colour after treatment with concentrated nitric acid. Which test is positive?",
+      "answer": "Xanthoproteic test",
+      "options": [
+        "Biuret test for peptide bonds in proteins",
+        "Benedict test for reducing sugars in solution",
+        "Molisch test for general carbohydrate detection"
+      ],
+      "explanation": "The xanthoproteic reaction nitrates aromatic amino-acid rings, producing a yellow colour that may deepen to orange in alkaline conditions."
+    },
+    {
+      "id": "PPQ149",
+      "topicIndex": 11,
+      "question": "A cysteine-containing sample is heated with an appropriate lead reagent and forms a dark precipitate. Which compound is responsible?",
+      "answer": "Lead sulphide",
+      "options": [
+        "Copper sulphate",
+        "Silver chloride",
+        "Calcium oxalate"
+      ],
+      "explanation": "Sulphur released from suitable sulphur-containing amino acids can react with lead ions to form dark lead sulphide."
+    },
+    {
+      "id": "PPQ150",
+      "topicIndex": 12,
+      "question": "A blood pressure is 126/78 mmHg. What is the pulse pressure?",
+      "answer": "48 mmHg",
+      "options": [
+        "204 mmHg",
+        "78 mmHg",
+        "52 mmHg"
+      ],
+      "explanation": "Pulse pressure = systolic − diastolic = 126 − 78 = 48 mmHg. It represents the difference between peak systolic and end-diastolic arterial pressure."
+    },
+    {
+      "id": "PPQ151",
+      "topicIndex": 12,
+      "question": "A blood pressure is 120/80 mmHg. Estimate mean arterial pressure using DBP + one-third pulse pressure.",
+      "answer": "93 mmHg",
+      "options": [
+        "40 mmHg",
+        "80 mmHg",
+        "120 mmHg"
+      ],
+      "explanation": "Pulse pressure = 120 − 80 = 40. MAP ≈ 80 + (40 ÷ 3) = 93.3 mmHg, approximately 93 mmHg."
+    },
+    {
+      "id": "PPQ152",
+      "topicIndex": 13,
+      "question": "A person has a tidal volume of 500 mL and breathes 12 times per minute. What is minute ventilation?",
+      "answer": "6,000 mL/min",
+      "options": [
+        "500 mL/min",
+        "1,000 mL/min",
+        "12,000 mL/min"
+      ],
+      "explanation": "Minute ventilation = tidal volume × respiratory rate = 500 mL × 12/min = 6,000 mL/min (6 L/min)."
+    },
+    {
+      "id": "PPQ153",
+      "topicIndex": 13,
+      "question": "A patient has FVC 3.0 L and FEV1 1.5 L. What is the FEV1/FVC ratio?",
+      "answer": "50%",
+      "options": [
+        "25%",
+        "75%",
+        "200%"
+      ],
+      "explanation": "FEV1/FVC = 1.5 ÷ 3.0 = 0.50, or 50%. A reduced ratio may indicate airflow obstruction."
+    },
+    {
+      "id": "PPQ154",
+      "topicIndex": 14,
+      "question": "A urine sample has a measured specific gravity of 1.020 at 20°C. The method used requires adding 0.001 for every 3°C above calibration temperature; the sample is 26°C. What is the corrected value?",
+      "answer": "1.022",
+      "options": [
+        "1.018",
+        "1.020",
+        "1.026"
+      ],
+      "explanation": "The sample is 6°C above calibration: two 3°C intervals. Add 0.002, giving 1.022. Apply the correction specified for the instrument used."
+    },
+    {
+      "id": "PPQ155",
+      "topicIndex": 14,
+      "question": "A patient produces 2,400 mL of urine in 24 hours. What is the average urine output per hour?",
+      "answer": "100 mL/hour",
+      "options": [
+        "24 mL/hour",
+        "60 mL/hour",
+        "240 mL/hour"
+      ],
+      "explanation": "Average hourly output = 2,400 mL ÷ 24 hours = 100 mL/hour. This is an average; assess actual output over time and in relation to body weight and clinical state."
+    },
+    {
+      "id": "PPQ156",
+      "topicIndex": 15,
+      "question": "A muscle trace shows a sustained smooth contraction after rapid repeated stimulation. What is this response called?",
+      "answer": "Tetanus",
+      "options": [
+        "A single twitch",
+        "Latent period",
+        "Complete relaxation"
+      ],
+      "explanation": "At sufficiently high stimulation frequency, individual twitches summate and produce a sustained contraction called tetanus."
+    },
+    {
+      "id": "PPQ157",
+      "topicIndex": 15,
+      "question": "A muscle develops tension but does not shorten because the load is too great. Which contraction is occurring?",
+      "answer": "Isometric contraction",
+      "options": [
+        "Isotonic shortening with a measurable change in muscle length",
+        "Concentric movement produced by active muscle shortening",
+        "Passive relaxation after removal of the stimulating load"
+      ],
+      "explanation": "In an isometric contraction, muscle length stays approximately constant while tension develops. In isotonic contraction, length changes."
+    },
+    {
+      "id": "PPQ158",
+      "topicIndex": 16,
+      "question": "A patient cannot perform rapid alternating hand movements smoothly. Which function is being tested?",
+      "answer": "Coordination",
+      "options": [
+        "Visual acuity",
+        "Olfaction",
+        "Pain threshold"
+      ],
+      "explanation": "Rapid alternating movements assess coordination and can reveal cerebellar dysfunction when movements are slow or irregular."
+    },
+    {
+      "id": "PPQ159",
+      "topicIndex": 16,
+      "question": "A tendon reflex is absent, but the opposite limb responds normally. What is the best next step during examination?",
+      "answer": "Assess related reflexes, sensation and motor function",
+      "options": [
+        "Diagnose a complete spinal cord lesion immediately without further examination",
+        "Ignore the finding because tendon reflexes are always perfectly symmetrical",
+        "Repeat only the visual-acuity examination and do not assess the limb"
+      ],
+      "explanation": "An absent reflex may reflect a local peripheral nerve, root, muscle or technical issue. Interpret it alongside strength, sensation and other reflexes."
+    },
+    {
+      "id": "PPQ160",
+      "topicIndex": 17,
+      "question": "A patient reads distant letters poorly but near vision is preserved. Which chart is most appropriate for measuring distance visual acuity?",
+      "answer": "Snellen chart",
+      "options": [
+        "Ishihara plates",
+        "Amsler grid",
+        "Jaeger near-vision card"
+      ],
+      "explanation": "The Snellen chart measures distance visual acuity. Ishihara plates screen colour vision, while Jaeger cards assess near vision."
+    },
+    {
+      "id": "PPQ161",
+      "topicIndex": 17,
+      "question": "A tuning fork placed at the centre of the forehead is heard louder in the right ear. What is this Weber result called?",
+      "answer": "Lateralisation to the right",
+      "options": [
+        "Rinne positive on both sides",
+        "No lateralisation",
+        "Bilateral conductive deafness confirmed"
+      ],
+      "explanation": "Weber's test assesses lateralisation. Sound may lateralise to an ear with conductive loss or away from an ear with sensorineural loss; correlate with Rinne."
+    },
+    {
+      "id": "PPQ162",
+      "topicIndex": 18,
+      "question": "A standard contains 80 g/L protein and has absorbance 0.40. A test absorbance is 0.25. Estimate test protein concentration.",
+      "answer": "50 g/L",
+      "options": [
+        "20 g/L",
+        "64 g/L",
+        "128 g/L"
+      ],
+      "explanation": "Concentration = (0.25 ÷ 0.40) × 80 = 50 g/L, assuming a linear response and identical assay conditions."
+    },
+    {
+      "id": "PPQ163",
+      "topicIndex": 18,
+      "question": "A centrifuge rotor radius is 10 cm and speed is 3,000 rpm. Which factor is needed to calculate relative centrifugal force?",
+      "answer": "Rotor radius and rotational speed",
+      "options": [
+        "Tube colour and sample volume",
+        "Room humidity and reagent pH",
+        "Microscope magnification and wavelength"
+      ],
+      "explanation": "Relative centrifugal force depends on rotor radius and rotational speed. RPM alone does not specify the force because rotor sizes differ."
+    },
+    {
+      "id": "PPQ164",
+      "topicIndex": 19,
+      "question": "A person breathes 20 times per minute with a tidal volume of 600 mL. What is minute ventilation?",
+      "answer": "12 L/min",
+      "options": [
+        "6 L/min",
+        "10 L/min",
+        "20 L/min"
+      ],
+      "explanation": "Minute ventilation = 20 × 600 mL = 12,000 mL/min, which is 12 L/min."
+    },
+    {
+      "id": "PPQ165",
+      "topicIndex": 19,
+      "question": "During moderate exercise, ventilation rises. Which combination usually contributes?",
+      "answer": "Increased tidal volume and breathing frequency",
+      "options": [
+        "Reduced tidal volume with a slower breathing frequency",
+        "Increased residual volume without any other change",
+        "Complete cessation of expiratory airflow during exercise"
+      ],
+      "explanation": "Minute ventilation rises through increases in both tidal volume and respiratory rate, with the relative contribution varying with exercise intensity."
+    },
+    {
+      "id": "PPQ166",
+      "topicIndex": 20,
+      "question": "A semen sample has a volume of 1.5 mL and concentration of 20 million sperm/mL. What is the total sperm number?",
+      "answer": "30 million",
+      "options": [
+        "13.3 million",
+        "21.5 million",
+        "300 million"
+      ],
+      "explanation": "Total sperm number = volume × concentration = 1.5 mL × 20 million/mL = 30 million."
+    },
+    {
+      "id": "PPQ167",
+      "topicIndex": 20,
+      "question": "A pregnancy test detects human chorionic gonadotrophin. Which tissue produces this hormone after implantation?",
+      "answer": "Syncytiotrophoblast",
+      "options": [
+        "Corpus albicans of the regressed ovarian follicle",
+        "Endometrial glands lining the uterine cavity",
+        "Anterior pituitary cells in the maternal brain"
+      ],
+      "explanation": "The syncytiotrophoblast of the developing placenta produces human chorionic gonadotrophin (hCG), which is detected by pregnancy tests."
+    },
+    {
+      "id": "PPQ168",
+      "topicIndex": 21,
+      "question": "A practical question asks for the best interpretation of a result outside the reference interval. What should be considered first?",
+      "answer": "The clinical context, specimen quality and method limitations",
+      "options": [
+        "That the result proves one diagnosis by itself",
+        "That the reference interval applies identically to every patient",
+        "That analytical error is impossible"
+      ],
+      "explanation": "Reference intervals support interpretation but do not diagnose alone. Consider symptoms, pre-analytical factors, method performance and relevant patient factors."
+    },
+    {
+      "id": "PPQ169",
+      "topicIndex": 21,
+      "question": "A student scores 36 correct answers from 45 questions. What percentage is correct?",
+      "answer": "80%",
+      "options": [
+        "45%",
+        "75%",
+        "90%"
+      ],
+      "explanation": "Percentage = (36 ÷ 45) × 100 = 80%. Divide the number correct by the total number of questions, then multiply by 100."
+    },
+    {
+      "id": "PPQ170",
+      "topicIndex": 22,
+      "question": "A haemoglobin result is 12 g/dL and packed cell volume is 36%. Calculate MCHC using Hb × 100 ÷ PCV.",
+      "answer": "33.3 g/dL",
+      "options": [
+        "3.3 g/dL as the calculated haemoglobin concentration",
+        "30 g/dL as the calculated haemoglobin concentration",
+        "48 g/dL as the calculated haemoglobin concentration"
+      ],
+      "explanation": "MCHC = (12 × 100) ÷ 36 = 33.3 g/dL. Use haemoglobin in g/dL and packed cell volume as a percentage."
+    },
+    {
+      "id": "PPQ171",
+      "topicIndex": 22,
+      "question": "A Westergren erythrocyte sedimentation rate tube shows a fall of 18 mm in one hour. How should the result be reported?",
+      "answer": "18 mm/hour",
+      "options": [
+        "18 mm/minute",
+        "1.8 mm/hour",
+        "180 mm/hour"
+      ],
+      "explanation": "The erythrocyte sedimentation rate is reported as the distance red cells fall in one hour, in millimetres per hour."
+    },
+    {
+      "id": "PPQ172",
+      "topicIndex": 23,
+      "question": "A recording drum rotates at 2 mm per second. A contraction lasts 3 seconds. How far does the drum paper move during the contraction?",
+      "answer": "6 mm",
+      "options": [
+        "1.5 mm",
+        "3 mm",
+        "9 mm"
+      ],
+      "explanation": "Distance = speed × time = 2 mm/s × 3 s = 6 mm. The calculation assumes the drum moves at a constant paper speed throughout the contraction."
+    },
+    {
+      "id": "PPQ173",
+      "topicIndex": 23,
+      "question": "A stimulator is set to deliver pulses that are too weak to reach threshold. What response is expected?",
+      "answer": "No propagated action potential",
+      "options": [
+        "A maximal action potential on every pulse",
+        "A sustained tetanic contraction",
+        "A spontaneous increase in pulse frequency"
+      ],
+      "explanation": "A stimulus below threshold does not trigger a propagated action potential in the excitable tissue. Increase intensity cautiously according to the protocol."
+    },
+    {
+      "id": "PPQ174",
+      "topicIndex": 24,
+      "question": "A reaction mixture is diluted from 1 mL to a final volume of 5 mL. What is the dilution factor?",
+      "answer": "5",
+      "options": [
+        "1",
+        "4",
+        "10"
+      ],
+      "explanation": "Dilution factor = final volume ÷ sample volume = 5 mL ÷ 1 mL = 5."
+    },
+    {
+      "id": "PPQ175",
+      "topicIndex": 24,
+      "question": "A 2 mL aliquot of serum is mixed with 8 mL of diluent. What is the serum fraction of the final mixture?",
+      "answer": "20%",
+      "options": [
+        "10%",
+        "25%",
+        "80%"
+      ],
+      "explanation": "Final volume = 2 + 8 = 10 mL. Serum fraction = 2 ÷ 10 × 100 = 20%."
+    },
+    {
+      "id": "PPQ176",
+      "topicIndex": 0,
+      "image": "image-059.jpg",
+      "question": "A stained blood film shows the cell in this image. Which white-cell type is it?",
+      "answer": "Neutrophil",
+      "options": [
+        "Eosinophil",
+        "Basophil",
+        "Monocyte"
+      ],
+      "explanation": "A neutrophil has a segmented, multilobed nucleus and fine granules. It is an important phagocyte in acute bacterial infection."
+    },
+    {
+      "id": "PPQ177",
+      "topicIndex": 1,
+      "image": "image-005.jpg",
+      "question": "The tissue shown has branching fibres and intercalated discs. Identify it.",
+      "answer": "Cardiac muscle",
+      "options": [
+        "Smooth muscle",
+        "Skeletal muscle",
+        "Dense regular connective tissue"
+      ],
+      "explanation": "Cardiac muscle fibres branch, usually have central nuclei and are joined by intercalated discs."
+    },
+    {
+      "id": "PPQ178",
+      "topicIndex": 2,
+      "image": "image-015.jpg",
+      "question": "Which muscle tissue is represented by the spindle-shaped, non-striated cells?",
+      "answer": "Smooth muscle",
+      "options": [
+        "Cardiac muscle",
+        "Skeletal muscle",
+        "Elastic cartilage"
+      ],
+      "explanation": "Smooth muscle cells are spindle-shaped and lack visible cross-striations. They occur in walls of hollow organs and blood vessels."
+    },
+    {
+      "id": "PPQ179",
+      "topicIndex": 3,
+      "image": "image-076.jpg",
+      "question": "The section shown is cerebellar cortex. Which layer is the dark, densely cellular layer?",
+      "answer": "Granular layer",
+      "options": [
+        "Molecular layer",
+        "Purkinje cell layer",
+        "Pia mater"
+      ],
+      "explanation": "The cerebellar cortex has an outer pale molecular layer, a Purkinje cell layer and an inner dark granular layer."
+    },
+    {
+      "id": "PPQ180",
+      "topicIndex": 6,
+      "image": "image-049.jpg",
+      "question": "Identify the pipette shown. It is used for a 1-in-200 dilution in red-cell counting.",
+      "answer": "Red cell pipette",
+      "options": [
+        "White cell pipette",
+        "ESR pipette",
+        "Haemoglobin pipette"
+      ],
+      "explanation": "The red cell pipette has a red bead and graduations used to prepare the usual 1-in-200 dilution for manual red-cell counting."
+    },
+    {
+      "id": "PPQ181",
+      "topicIndex": 7,
+      "image": "image-060.jpg",
+      "question": "Which white blood cell is shown by the bilobed nucleus and prominent orange-red granules?",
+      "answer": "Eosinophil",
+      "options": [
+        "Neutrophil",
+        "Basophil",
+        "Lymphocyte"
+      ],
+      "explanation": "Eosinophils typically have a bilobed nucleus and coarse orange-red granules. They are associated with parasitic infection and allergic responses."
+    },
+    {
+      "id": "PPQ182",
+      "topicIndex": 8,
+      "image": "image-050.jpg",
+      "question": "What is the main purpose of the counting chamber shown?",
+      "answer": "Manual counting of cells in a known volume",
+      "options": [
+        "Measuring haemoglobin concentration by light absorbance",
+        "Separating serum from blood cells by centrifugation",
+        "Measuring arterial blood pressure with a cuff"
+      ],
+      "explanation": "A haemocytometer has a ruled grid of known dimensions and depth, allowing cell concentration to be calculated from the number counted."
+    },
+    {
+      "id": "PPQ183",
+      "topicIndex": 11,
+      "image": "image-061.jpg",
+      "question": "Which leukocyte is shown by coarse dark granules that partly obscure the nucleus?",
+      "answer": "Basophil",
+      "options": [
+        "Monocyte",
+        "Eosinophil",
+        "Neutrophil"
+      ],
+      "explanation": "Basophils contain coarse dark blue-purple granules that can obscure the nucleus and contain mediators such as histamine."
+    },
+    {
+      "id": "PPQ184",
+      "topicIndex": 12,
+      "image": "image-069.jpg",
+      "question": "Which chamber of the heart is shown in this anatomical station image?",
+      "answer": "Right ventricle",
+      "options": [
+        "Left atrium receiving blood from the pulmonary veins",
+        "Right atrium receiving blood from the venae cavae",
+        "Left ventricle pumping blood into the aorta"
+      ],
+      "explanation": "The right ventricle forms much of the anterior surface of the heart. Its internal features include trabeculae carneae and a moderator band."
+    },
+    {
+      "id": "PPQ185",
+      "topicIndex": 13,
+      "image": "image-023.jpg",
+      "question": "Which organ is represented by this histology image, showing numerous thin-walled air spaces?",
+      "answer": "Lung",
+      "options": [
+        "Liver",
+        "Kidney",
+        "Thyroid gland"
+      ],
+      "explanation": "Lung tissue contains alveoli, thin-walled air spaces specialised for gas exchange."
+    },
+    {
+      "id": "PPQ186",
+      "topicIndex": 14,
+      "image": "image-031.jpg",
+      "question": "Which kidney region is shown by the presence of glomeruli and Bowman's capsules?",
+      "answer": "Renal cortex",
+      "options": [
+        "Renal medulla",
+        "Renal pelvis",
+        "Ureter"
+      ],
+      "explanation": "The renal cortex contains renal corpuscles, including glomeruli within Bowman's capsules. The medulla contains loops and collecting ducts but no glomeruli."
+    },
+    {
+      "id": "PPQ187",
+      "topicIndex": 15,
+      "image": "image-015.jpg",
+      "question": "Which feature in this image distinguishes smooth muscle from skeletal muscle?",
+      "answer": "Absence of cross-striations",
+      "options": [
+        "Multiple peripheral nuclei",
+        "Sarcomeres with clear striations",
+        "Long cylindrical fibres"
+      ],
+      "explanation": "Smooth muscle cells are spindle-shaped and non-striated, unlike the long, striated fibres of skeletal muscle."
+    },
+    {
+      "id": "PPQ188",
+      "topicIndex": 16,
+      "image": "image-075.jpg",
+      "question": "Which brain structure is shown by the tightly folded surface and narrow parallel folia?",
+      "answer": "Cerebellum",
+      "options": [
+        "Cerebrum",
+        "Medulla oblongata",
+        "Thalamus"
+      ],
+      "explanation": "The cerebellum has many narrow folds called folia and is important for coordination, balance and motor learning."
+    },
+    {
+      "id": "PPQ189",
+      "topicIndex": 17,
+      "image": "image-083.jpg",
+      "question": "The red sensory territory in this hand diagram is supplied by which nerve?",
+      "answer": "Superficial branch of the radial nerve",
+      "options": [
+        "Median nerve supplying the palmar lateral three-and-a-half fingers",
+        "Ulnar nerve supplying the medial one-and-a-half fingers",
+        "Musculocutaneous nerve supplying the lateral forearm skin"
+      ],
+      "explanation": "The superficial branch of the radial nerve supplies much of the dorsolateral hand skin. The median and ulnar nerves supply other distinct territories."
+    },
+    {
+      "id": "PPQ190",
+      "topicIndex": 18,
+      "image": "image-054.jpg",
+      "question": "Which measurement is read using the instrument shown?",
+      "answer": "Packed cell volume",
+      "options": [
+        "Erythrocyte sedimentation rate",
+        "Bleeding time",
+        "Blood glucose concentration"
+      ],
+      "explanation": "A microhaematocrit reader is used to read the packed red-cell column after centrifugation."
+    },
+    {
+      "id": "PPQ191",
+      "topicIndex": 19,
+      "image": "image-023.jpg",
+      "question": "Which microscopic structure in the lung provides the main surface for gas exchange?",
+      "answer": "Alveoli",
+      "options": [
+        "Bronchi cartilage plates",
+        "Pleural cavity",
+        "Tracheal rings"
+      ],
+      "explanation": "Alveoli provide a large, thin-walled surface closely associated with capillaries for oxygen and carbon-dioxide exchange."
+    },
+    {
+      "id": "PPQ192",
+      "topicIndex": 20,
+      "image": "image-084.jpg",
+      "question": "In the labelled blood-cell image, which cell is identified as D?",
+      "answer": "Eosinophil",
+      "options": [
+        "Basophil",
+        "Lymphocyte",
+        "Red blood cell"
+      ],
+      "explanation": "The visual key identifies cell D as an eosinophil, recognisable by its bilobed nucleus and coarse orange-red granules."
+    },
+    {
+      "id": "PPQ193",
+      "topicIndex": 22,
+      "image": "image-062.jpg",
+      "question": "Which leukocyte is shown by a large cell body and kidney-shaped nucleus?",
+      "answer": "Monocyte",
+      "options": [
+        "Neutrophil",
+        "Basophil",
+        "Eosinophil"
+      ],
+      "explanation": "Monocytes are large circulating white cells with abundant cytoplasm and a kidney- or horseshoe-shaped nucleus."
+    },
+    {
+      "id": "PPQ194",
+      "topicIndex": 23,
+      "image": "image-056.jpg",
+      "question": "What is the purpose of the stand shown?",
+      "answer": "To hold erythrocyte sedimentation tubes vertically",
+      "options": [
+        "To rotate a centrifuge rotor at a set speed",
+        "To measure haemoglobin absorbance in a cuvette",
+        "To deliver electrical pulses to a nerve preparation"
+      ],
+      "explanation": "The Westergren stand keeps the sedimentation tube upright and undisturbed while the erythrocyte sedimentation rate is measured."
+    },
+    {
+      "id": "PPQ195",
+      "topicIndex": 24,
+      "image": "image-052.jpg",
+      "question": "Which laboratory task is performed using the item shown?",
+      "answer": "Holding slides during staining",
+      "options": [
+        "Counting cells in a ruled chamber",
+        "Measuring a liquid's specific gravity",
+        "Recording muscle contraction"
+      ],
+      "explanation": "A staining rack holds microscope slides securely while stains and rinses are applied."
+    },
+    {
+      "id": "PPQ196",
+      "topicIndex": 4,
+      "question": "A laboratory prepares 2 mL of a 1:10 dilution. What final volume is required if the sample volume is 2 mL?",
+      "answer": "20 mL",
+      "options": [
+        "10 mL total volume for the diluted sample",
+        "5 mL total volume for the diluted sample",
+        "40 mL total volume for the diluted sample"
+      ],
+      "explanation": "For a 1:10 dilution, the sample is one-tenth of the final volume. Final volume = 2 mL × 10 = 20 mL; add 18 mL diluent."
+    },
+    {
+      "id": "PPQ197",
+      "topicIndex": 5,
+      "question": "A blood specimen arrives with a leaking container. What is the safest action?",
+      "answer": "Isolate it and follow the spill and rejection procedure",
+      "options": [
+        "Wipe the outside and open the leaking specimen on the laboratory bench",
+        "Transfer the specimen into a new tube without protective equipment",
+        "Store the leaking container together with intact patient specimens"
+      ],
+      "explanation": "A leaking specimen presents an exposure risk. Use the laboratory spill and exposure procedure, appropriate protective equipment and recollection policy."
+    },
+    {
+      "id": "PPQ198",
+      "topicIndex": 9,
+      "question": "A glucose assay gives a test absorbance of 0.45 and a standard absorbance of 0.30. The standard is 4 mmol/L. What is the test concentration?",
+      "answer": "6 mmol/L",
+      "options": [
+        "3 mmol/L under the same assay conditions",
+        "4 mmol/L under the same assay conditions",
+        "8 mmol/L under the same assay conditions"
+      ],
+      "explanation": "Ctest = (ODtest ÷ ODstandard) × Cstandard = (0.45 ÷ 0.30) × 4 = 6 mmol/L, assuming a linear assay response."
+    },
+    {
+      "id": "PPQ199",
+      "topicIndex": 10,
+      "question": "A solution has transmittance of 10%. What is its absorbance?",
+      "answer": "1.00",
+      "options": [
+        "0.10 when expressed as absorbance",
+        "0.50 when expressed as absorbance",
+        "2.00 when expressed as absorbance"
+      ],
+      "explanation": "Convert 10% transmittance to T = 0.10. Absorbance = −log10(0.10) = 1.00."
+    },
+    {
+      "id": "PPQ200",
+      "topicIndex": 21,
+      "question": "A student answers 42 of 50 questions correctly. What is the score as a percentage?",
+      "answer": "84%",
+      "options": [
+        "72% of the questions answered correctly",
+        "80% of the questions answered correctly",
+        "92% of the questions answered correctly"
+      ],
+      "explanation": "Percentage = (correct answers ÷ total questions) × 100 = (42 ÷ 50) × 100 = 84%."
     }
   ]
 }
