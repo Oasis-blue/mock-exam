@@ -99,7 +99,7 @@ Keep these as separate, contextual tools initially:
 
 1. Keep the original source page unchanged while the replacement is being built.
 2. Preserve all 25 topic records, 79 lesson sections and 224 question/answer pairs, including their exact text and associations.
-3. Preserve all image-to-label and image-to-explanation associations. Do not optimize or rename image files until a manifest has been generated and verified.
+3. Preserve all image-to-label and image-to-explanation associations. Do not rename image files without updating and validating the manifest and all content references. Optimisation must preserve the source-to-content mapping.
 4. Preserve the existing 21 anatomy stations and all 34 mock-exam entries, including order and answer content.
 5. Preserve the flashcard and theme storage keys, or implement and test a backwards-compatible migration.
 6. Keep similarly named topic records separate until a human-reviewed content crosswalk confirms whether they are duplicates.
@@ -116,9 +116,7 @@ A source-wide scan found **158 unique embedded JPEG payloads** (approximately 6.
 - Mock-exam image bank: 19 image payloads, with the original keys retained.
 - All 158 image payloads are now mapped to a known content group; the past-paper blood-cell image is linked to its "Cells A to D" prompt.
 
-All 158 image files have been extracted to `practical-prep/assets/images/`. `practical-prep/data/visual-content.json` maps 157 of them to their known content groups and preserves the remaining PQ image as explicitly unassigned. `practical-prep/assets/image-manifest.json` records the source offsets and adjacent source context.
-
-All 158 JPEG payloads have now been extracted byte-for-byte into `practical-prep/assets/images/` and recorded in `practical-prep/assets/image-manifest.json`. Their mapped references are represented in `practical-prep/data/visual-content.json`: 48 histology images, 21 anatomy station images, 14 apparatus-bank images, 55 gallery images, 19 mock-exam images and one past-paper blood-film image. No image payload remains unmapped. The visual preview uses these external files with lazy loading; image optimisation is a separate next pass so the original image quality and labels are not accidentally damaged.
+All 158 JPEG payloads have been extracted byte-for-byte into `practical-prep/assets/images/` and recorded in `practical-prep/assets/image-manifest.json`. The structured map in `practical-prep/data/visual-content.json` accounts for all 158: 48 histology images, 21 anatomy station images, 15 apparatus/cell images (including the past-paper blood-film image), 55 gallery images and 19 mock-exam images. There are no unmapped image payloads. The preview uses the external files with lazy loading; image optimisation remains a separate next pass so image-to-content associations and source quality can be checked before any conversion.
 
 
 ## Current redesign implementation progress
