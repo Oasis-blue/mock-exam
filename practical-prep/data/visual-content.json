@@ -1,0 +1,1244 @@
+{
+  "schemaVersion": 1,
+  "source": "practical-prep-final (2).html",
+  "histology": [
+    {
+      "name": "Hyaline cartilage",
+      "features": "Cell nests in lacunae, glassy matrix",
+      "images": [
+        "image-001.jpg",
+        "image-002.jpg"
+      ]
+    },
+    {
+      "name": "Lymph node",
+      "features": "Cortical nodules, subcapsular sinus, medullary cords",
+      "images": [
+        "image-003.jpg",
+        "image-004.jpg"
+      ]
+    },
+    {
+      "name": "Cardiac muscle",
+      "features": "Branching, central nucleus, intercalated discs",
+      "images": [
+        "image-005.jpg",
+        "image-006.jpg"
+      ]
+    },
+    {
+      "name": "Spleen",
+      "features": "White pulp with central artery, red pulp",
+      "images": [
+        "image-007.jpg",
+        "image-008.jpg"
+      ]
+    },
+    {
+      "name": "Liver",
+      "features": "Hepatocyte cords, sinusoids, central vein",
+      "images": [
+        "image-009.jpg",
+        "image-010.jpg"
+      ]
+    },
+    {
+      "name": "Optic nerve",
+      "features": "Meninges and central retinal vessels",
+      "images": [
+        "image-011.jpg",
+        "image-012.jpg"
+      ]
+    },
+    {
+      "name": "Thyroid gland",
+      "features": "Follicles filled with colloid",
+      "images": [
+        "image-013.jpg",
+        "image-014.jpg"
+      ]
+    },
+    {
+      "name": "Smooth muscle",
+      "features": "Spindle cells, no striations",
+      "images": [
+        "image-015.jpg",
+        "image-016.jpg"
+      ]
+    },
+    {
+      "name": "Elastic artery",
+      "features": "Thick media full of elastic fibres",
+      "images": [
+        "image-017.jpg",
+        "image-018.jpg"
+      ]
+    },
+    {
+      "name": "Trachea",
+      "features": "Ciliated pseudostratified lining, C cartilage",
+      "images": [
+        "image-019.jpg",
+        "image-020.jpg"
+      ]
+    },
+    {
+      "name": "Thin skin",
+      "features": "Hair follicles and sebaceous glands",
+      "images": [
+        "image-021.jpg",
+        "image-022.jpg"
+      ]
+    },
+    {
+      "name": "Lung",
+      "features": "Alveoli, bronchioles, cartilage plates",
+      "images": [
+        "image-023.jpg",
+        "image-024.jpg"
+      ]
+    },
+    {
+      "name": "Thick skin",
+      "features": "Very thick corneum, no hair",
+      "images": [
+        "image-025.jpg",
+        "image-026.jpg"
+      ]
+    },
+    {
+      "name": "Oesophagus",
+      "features": "Stratified squamous lining, submucosal glands",
+      "images": [
+        "image-027.jpg",
+        "image-028.jpg"
+      ]
+    },
+    {
+      "name": "Renal medulla",
+      "features": "Tubules and collecting ducts, no glomeruli",
+      "images": [
+        "image-029.jpg",
+        "image-030.jpg"
+      ]
+    },
+    {
+      "name": "Renal cortex",
+      "features": "Glomerulus with Bowman capsule",
+      "images": [
+        "image-031.jpg",
+        "image-032.jpg"
+      ]
+    },
+    {
+      "name": "Stomach fundus",
+      "features": "Gastric pits, parietal and chief cells",
+      "images": [
+        "image-033.jpg",
+        "image-034.jpg"
+      ]
+    },
+    {
+      "name": "Colon",
+      "features": "No villi, many goblet cells, taenia coli",
+      "images": [
+        "image-035.jpg",
+        "image-036.jpg"
+      ]
+    },
+    {
+      "name": "Duodenum",
+      "features": "Brunner glands in submucosa",
+      "images": [
+        "image-037.jpg",
+        "image-038.jpg"
+      ]
+    },
+    {
+      "name": "Jejunum",
+      "features": "Tall slender villi, no Brunner glands or Peyer patches",
+      "images": [
+        "image-039.jpg",
+        "image-040.jpg"
+      ]
+    },
+    {
+      "name": "Ileum",
+      "features": "Peyer patches",
+      "images": [
+        "image-041.jpg",
+        "image-042.jpg"
+      ]
+    },
+    {
+      "name": "Ovary",
+      "features": "Follicles in cortex, vascular medulla",
+      "images": [
+        "image-043.jpg",
+        "image-044.jpg"
+      ]
+    },
+    {
+      "name": "Uterus, proliferative",
+      "features": "Straight tubular glands",
+      "images": [
+        "image-045.jpg",
+        "image-046.jpg"
+      ]
+    },
+    {
+      "name": "Uterus, secretory",
+      "features": "Tortuous saw-tooth glands",
+      "images": [
+        "image-047.jpg",
+        "image-048.jpg"
+      ]
+    }
+  ],
+  "apparatusBank": [
+    {
+      "name": "Red cell pipette",
+      "description": "Dilutes blood 1 in 200 for red cell count",
+      "image": "image-049.jpg"
+    },
+    {
+      "name": "Haemocytometer",
+      "description": "Counts blood cells",
+      "image": "image-050.jpg"
+    },
+    {
+      "name": "White cell pipette",
+      "description": "Dilutes blood 1 in 20",
+      "image": "image-051.jpg"
+    },
+    {
+      "name": "Staining rack",
+      "description": "Holds slides while staining",
+      "image": "image-052.jpg"
+    },
+    {
+      "name": "Immersion oil",
+      "description": "Improves resolution with the 100x lens",
+      "image": "image-053.jpg"
+    },
+    {
+      "name": "Microhaematocrit reader",
+      "description": "Reads PCV",
+      "image": "image-054.jpg"
+    },
+    {
+      "name": "Spirit lamp",
+      "description": "Heat source, e.g. sealing capillary tubes",
+      "image": "image-055.jpg"
+    },
+    {
+      "name": "Westergren stand",
+      "description": "Holds ESR tubes upright",
+      "image": "image-056.jpg"
+    },
+    {
+      "name": "Westergren tube",
+      "description": "Measures ESR",
+      "image": "image-057.jpg"
+    },
+    {
+      "name": "Bench centrifuge",
+      "description": "Separates cells from plasma",
+      "image": "image-058.jpg"
+    },
+    {
+      "name": "Neutrophil",
+      "description": "Multilobed nucleus, fine granules; fights bacteria",
+      "image": "image-059.jpg"
+    },
+    {
+      "name": "Eosinophil",
+      "description": "Two lobes, orange-red granules; allergy and parasites",
+      "image": "image-060.jpg"
+    },
+    {
+      "name": "Basophil",
+      "description": "Dark blue granules hide the nucleus; releases histamine",
+      "image": "image-061.jpg"
+    },
+    {
+      "name": "Monocyte",
+      "description": "Large, kidney-shaped nucleus; phagocyte",
+      "image": "image-062.jpg"
+    },
+    {
+      "name": "Cells A to D",
+      "description": "Past-paper blood cell identification image: A basophil, B lymphocyte, C red blood cells, D eosinophil.",
+      "image": "image-084.jpg"
+    }
+  ],
+  "anatomyStations": [
+    {
+      "image": "image-063.jpg",
+      "prompt1": "Which joint surface is numbered 3?",
+      "answer1": "Glenoid cavity of the scapula.",
+      "prompt2": "Which bone joins with it?",
+      "answer2": "Humerus (its head).",
+      "note": "The glenoid is the shallow, pear-shaped socket on the outer corner of the scapula."
+    },
+    {
+      "image": "image-064.jpg",
+      "prompt1": "What is the ring shown by the arrow?",
+      "answer1": "Glenoid labrum.",
+      "prompt2": "Give one function of it.",
+      "answer2": "It deepens the socket, which makes the shoulder more stable.",
+      "note": "It is a rim of fibrocartilage around the edge of the glenoid cavity."
+    },
+    {
+      "image": "image-065.jpg",
+      "prompt1": "Which group of muscles is coloured red?",
+      "answer1": "Dorsal interossei of the hand.",
+      "prompt2": "Apart from bending, what do they mainly do at the knuckle joints?",
+      "answer2": "Abduction: they spread the fingers apart.",
+      "note": "Memory aid: DAB means Dorsal ABduct, and PAD means Palmar ADduct."
+    },
+    {
+      "image": "image-066.jpg",
+      "prompt1": "Which clinical test is shown?",
+      "answer1": "Froment's test.",
+      "prompt2": "Which nerve is being tested?",
+      "answer2": "Ulnar nerve.",
+      "note": "The ulnar nerve supplies adductor pollicis. If it is weak, the patient bends the tip of the thumb to grip the paper."
+    },
+    {
+      "image": "image-067.jpg",
+      "prompt1": "Which muscle is shown by the arrow?",
+      "answer1": "Gluteus medius.",
+      "prompt2": "Which nerve moves it?",
+      "answer2": "Superior gluteal nerve.",
+      "note": "It runs from the outer surface of the ilium to the greater trochanter. It keeps the pelvis level when you stand on one leg."
+    },
+    {
+      "image": "image-068.jpg",
+      "prompt1": "In which quarter of the buttock is the needle?",
+      "answer1": "Upper outer (superolateral) quadrant.",
+      "prompt2": "Which large nerve can be injured lower down and towards the middle?",
+      "answer2": "Sciatic nerve.",
+      "note": "The upper outer quarter is well away from the sciatic nerve."
+    },
+    {
+      "image": "image-069.jpg",
+      "prompt1": "Which heart chamber is shown by the arrow?",
+      "answer1": "Right ventricle.",
+      "prompt2": "Name one special feature inside it.",
+      "answer2": "Moderator band (septomarginal trabecula).",
+      "note": "The right ventricle forms most of the front of the heart. It also has muscular ridges called trabeculae carneae."
+    },
+    {
+      "image": "image-070.jpg",
+      "prompt1": "What is the dome-shaped structure on this chest X-ray?",
+      "answer1": "Diaphragm (the right dome).",
+      "prompt2": "Which nerve supplies its muscle?",
+      "answer2": "Phrenic nerve (C3, C4 and C5).",
+      "note": "The right dome sits higher than the left because the liver is under it."
+    },
+    {
+      "image": "image-071.jpg",
+      "prompt1": "Which blue vessel at the root of the lung is shown?",
+      "answer1": "Pulmonary artery.",
+      "prompt2": "Does it carry blood rich or poor in oxygen in an adult?",
+      "answer2": "Poor in oxygen (deoxygenated).",
+      "note": "An artery carries blood away from the heart. This one takes blood to the lungs to pick up oxygen."
+    },
+    {
+      "image": "image-072.jpg",
+      "prompt1": "What is the pale blue sac?",
+      "answer1": "Gallbladder.",
+      "prompt2": "Which duct leaves its neck?",
+      "answer2": "Cystic duct.",
+      "note": "The cystic duct joins the common hepatic duct to form the bile duct."
+    },
+    {
+      "image": "image-073.jpg",
+      "prompt1": "Which deep fissure in the middle is shown?",
+      "answer1": "Longitudinal cerebral fissure.",
+      "prompt2": "Which fold of dura mater sits inside it?",
+      "answer2": "Falx cerebri.",
+      "note": "The fissure separates the two cerebral hemispheres."
+    },
+    {
+      "image": "image-074.jpg",
+      "prompt1": "Which cavity is shown by the arrow?",
+      "answer1": "Anterior (frontal) horn of the lateral ventricle.",
+      "prompt2": "Through which opening does it join the third ventricle?",
+      "answer2": "Interventricular foramen (foramen of Monro).",
+      "note": "The lateral ventricles are the fluid spaces inside the cerebral hemispheres."
+    },
+    {
+      "image": "image-075.jpg",
+      "prompt1": "Which whole brain structure is shown?",
+      "answer1": "Cerebellum.",
+      "prompt2": "What joins its two halves in the middle?",
+      "answer2": "Vermis.",
+      "note": "Its many narrow, parallel folds (folia) identify it."
+    },
+    {
+      "image": "image-076.jpg",
+      "prompt1": "Which tissue is shown?",
+      "answer1": "Cerebellum (cerebellar cortex).",
+      "prompt2": "What is the dark layer shown by the arrow?",
+      "answer2": "Granular cell layer.",
+      "note": "From outside to inside the layers are: molecular (pale), Purkinje cells, then granular (dark)."
+    },
+    {
+      "image": "image-077.jpg",
+      "prompt1": "Which part of the gut is this?",
+      "answer1": "Duodenum.",
+      "prompt2": "Which feature under the mucosa shows this?",
+      "answer2": "Brunner's glands in the submucosa.",
+      "note": "Brunner's glands release alkaline mucus that protects against stomach acid."
+    },
+    {
+      "image": "image-078.jpg",
+      "prompt1": "Which part of the gut is this?",
+      "answer1": "Ileum.",
+      "prompt2": "What are the grouped lymph tissues in the wall called?",
+      "answer2": "Peyer's patches.",
+      "note": "Peyer's patches are the clearest sign of the ileum."
+    },
+    {
+      "image": "image-079.jpg",
+      "prompt1": "Which organ is cut across here?",
+      "answer1": "Appendix.",
+      "prompt2": "Give one feature that tells it apart from colon.",
+      "answer2": "A ring of many lymphoid follicles all around the wall.",
+      "note": "The appendix also has a complete outer lengthwise muscle layer, while the colon gathers that layer into three bands (taeniae coli)."
+    },
+    {
+      "image": "image-080.jpg",
+      "prompt1": "Which bone is coloured green?",
+      "answer1": "Temporal bone.",
+      "prompt2": "Name one of its processes.",
+      "answer2": "Mastoid process (styloid and zygomatic processes are also correct).",
+      "note": "It lies at the side and base of the skull, around the ear."
+    },
+    {
+      "image": "image-081.jpg",
+      "prompt1": "Which yellow nerve is shown by the arrow?",
+      "answer1": "Left recurrent laryngeal nerve.",
+      "prompt2": "Which muscle of the voice box does it NOT supply?",
+      "answer2": "Cricothyroid.",
+      "note": "Cricothyroid is supplied by the external branch of the superior laryngeal nerve. The left recurrent nerve hooks under the arch of the aorta."
+    },
+    {
+      "image": "image-082.jpg",
+      "prompt1": "Which small gland on the back of the thyroid is shown? Be exact.",
+      "answer1": "Inferior parathyroid gland.",
+      "prompt2": "From which pharyngeal pouch does it develop?",
+      "answer2": "Third pouch.",
+      "note": "The superior parathyroids come from the fourth pouch. The inferior ones travel further down, with the thymus."
+    },
+    {
+      "image": "image-083.jpg",
+      "prompt1": "Which nerve supplies the skin of the red area shown by the arrow?",
+      "answer1": "Superficial branch of the radial nerve.",
+      "prompt2": "Which nerves supply the yellow and purple areas?",
+      "answer2": "Yellow: median nerve. Purple: ulnar nerve.",
+      "note": "On the palm, the median nerve covers the thumb side (three and a half fingers) and the ulnar nerve covers the little finger side (one and a half fingers)."
+    }
+  ],
+  "galleries": [
+    {
+      "name": "Blood apparatus",
+      "items": [
+        {
+          "name": "Red cell pipette",
+          "description": "Red bead, marks 0.5 and 101. Dilutes blood 1 in 200.",
+          "images": [
+            "image-085.jpg"
+          ]
+        },
+        {
+          "name": "White cell pipette",
+          "description": "White bead, marks 0.5 and 11. Dilutes blood 1 in 20.",
+          "images": [
+            "image-086.jpg"
+          ]
+        },
+        {
+          "name": "Counting chamber (Neubauer)",
+          "description": "Ruled glass slide used to count blood cells.",
+          "images": [
+            "image-087.jpg"
+          ]
+        },
+        {
+          "name": "Red cell diluting fluid (Hayem)",
+          "description": "Keeps red cells whole and apart.",
+          "images": [
+            "image-088.jpg"
+          ]
+        },
+        {
+          "name": "White cell diluting fluid (Turk)",
+          "description": "Bursts red cells and stains white cell nuclei.",
+          "images": [
+            "image-089.jpg"
+          ]
+        },
+        {
+          "name": "Staining rack",
+          "description": "Holds slides level over a sink while they are stained.",
+          "images": [
+            "image-090.jpg"
+          ]
+        },
+        {
+          "name": "Leishman stain",
+          "description": "Stains a blood film to show the white cells.",
+          "images": [
+            "image-091.jpg"
+          ]
+        },
+        {
+          "name": "Immersion oil",
+          "description": "Used with the 100 times lens for a clearer view.",
+          "images": [
+            "image-092.jpg"
+          ]
+        },
+        {
+          "name": "Immersion oil, dropper bottle",
+          "description": "Used with the 100 times lens for a clearer view.",
+          "images": [
+            "image-093.jpg"
+          ]
+        },
+        {
+          "name": "Microhaematocrit reader",
+          "description": "Reads the packed cell volume.",
+          "images": [
+            "image-094.jpg"
+          ]
+        },
+        {
+          "name": "Heparinised capillary tube",
+          "description": "Holds blood for packed cell volume; heparin stops clotting.",
+          "images": [
+            "image-095.jpg"
+          ]
+        },
+        {
+          "name": "Microhaematocrit centrifuge",
+          "description": "Spins capillary tubes to pack the red cells.",
+          "images": [
+            "image-096.jpg"
+          ]
+        },
+        {
+          "name": "Spirit lamp",
+          "description": "A small flame, for example to seal tubes.",
+          "images": [
+            "image-097.jpg"
+          ]
+        },
+        {
+          "name": "Haemoglobin meter (haemoglobinometer)",
+          "description": "Measures the haemoglobin concentration.",
+          "images": [
+            "image-098.jpg"
+          ]
+        },
+        {
+          "name": "Haemolysing rod",
+          "description": "Stirs blood to burst the red cells before measuring haemoglobin.",
+          "images": [
+            "image-099.jpg"
+          ]
+        },
+        {
+          "name": "Westergren stand",
+          "description": "Holds the sedimentation rate tubes upright.",
+          "images": [
+            "image-100.jpg"
+          ]
+        },
+        {
+          "name": "Westergren tube",
+          "description": "Long narrow tube for the sedimentation rate.",
+          "images": [
+            "image-101.jpg"
+          ]
+        },
+        {
+          "name": "Bench centrifuge",
+          "description": "Separates cells from plasma or serum.",
+          "images": [
+            "image-102.jpg"
+          ]
+        },
+        {
+          "name": "Adam's slide",
+          "description": "A marked slide; your practical slides list it for blood testing.",
+          "images": [
+            "image-103.jpg"
+          ]
+        },
+        {
+          "name": "White tile",
+          "description": "Where drops are mixed for blood grouping.",
+          "images": [
+            "image-104.jpg"
+          ]
+        },
+        {
+          "name": "Anti-A serum (blue)",
+          "description": "Clumps cells that carry the A antigen.",
+          "images": [
+            "image-105.jpg"
+          ]
+        },
+        {
+          "name": "Anti-B serum (yellow)",
+          "description": "Clumps cells that carry the B antigen.",
+          "images": [
+            "image-106.jpg"
+          ]
+        },
+        {
+          "name": "Anti-D serum (colourless)",
+          "description": "Clumps Rhesus positive cells.",
+          "images": [
+            "image-107.jpg"
+          ]
+        },
+        {
+          "name": "Spun capillary tube",
+          "description": "Top: plasma. Thin middle layer: white cells and platelets. Bottom: red cells.",
+          "images": [
+            "image-108.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blood cells",
+      "items": [
+        {
+          "name": "Neutrophil",
+          "description": "Nucleus of several lobes, fine pale granules. Fights bacteria.",
+          "images": [
+            "image-109.jpg"
+          ]
+        },
+        {
+          "name": "Neutrophils, lower power",
+          "description": "Lobed nuclei. Fight bacteria.",
+          "images": [
+            "image-110.jpg"
+          ]
+        },
+        {
+          "name": "Eosinophil (with a neutrophil)",
+          "description": "Large orange-red granules, two lobes. Allergy and worms.",
+          "images": [
+            "image-111.jpg"
+          ]
+        },
+        {
+          "name": "Eosinophil, lower power",
+          "description": "Orange-red granules.",
+          "images": [
+            "image-112.jpg"
+          ]
+        },
+        {
+          "name": "Basophil",
+          "description": "Large dark purple granules hiding the nucleus. Releases histamine.",
+          "images": [
+            "image-113.jpg"
+          ]
+        },
+        {
+          "name": "Basophil, lower power",
+          "description": "Very dark granules.",
+          "images": [
+            "image-114.jpg"
+          ]
+        },
+        {
+          "name": "Monocyte",
+          "description": "Largest white cell, kidney-shaped nucleus. Eats microbes and debris.",
+          "images": [
+            "image-115.jpg"
+          ]
+        },
+        {
+          "name": "Monocyte, lower power",
+          "description": "Curved nucleus, grey-blue cytoplasm.",
+          "images": [
+            "image-116.jpg"
+          ]
+        },
+        {
+          "name": "Lymphocyte",
+          "description": "Large round nucleus, thin rim of cytoplasm. Immunity.",
+          "images": [
+            "image-117.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Muscle and heart equipment and tracings",
+      "items": [
+        {
+          "name": "Smooth muscle experiment set-up",
+          "description": "Keeps a piece of gut alive in a warm bath and records its contractions.",
+          "images": [
+            "image-118.jpg"
+          ]
+        },
+        {
+          "name": "Kymograph",
+          "description": "Rotating drum that records muscle movement.",
+          "images": [
+            "image-119.jpg"
+          ]
+        },
+        {
+          "name": "Simple muscle twitch",
+          "description": "One stimulus: latent period, contraction, relaxation.",
+          "images": [
+            "image-120.jpg"
+          ]
+        },
+        {
+          "name": "Fatigue",
+          "description": "Repeated stimuli: responses become smaller and slower.",
+          "images": [
+            "image-121.jpg",
+            "image-122.jpg"
+          ]
+        },
+        {
+          "name": "Summation",
+          "description": "A second stimulus arrives before relaxation ends, so the response is bigger.",
+          "images": [
+            "image-123.jpg",
+            "image-124.jpg"
+          ]
+        },
+        {
+          "name": "Tetanus",
+          "description": "Rapid stimuli fuse into a sustained contraction.",
+          "images": [
+            "image-125.jpg",
+            "image-126.jpg"
+          ]
+        },
+        {
+          "name": "Separate twitches (labelled \"summation\" on the sheet)",
+          "description": "The peaks shown do not fuse. Ask your lecturer what this sheet is meant to show.",
+          "images": [
+            "image-127.jpg",
+            "image-128.jpg"
+          ]
+        },
+        {
+          "name": "Staircase phenomenon",
+          "description": "The first contractions rise step by step.",
+          "images": [
+            "image-129.jpg",
+            "image-130.jpg"
+          ]
+        },
+        {
+          "name": "Heart muscle cannot be tetanised",
+          "description": "Its long refractory period keeps beats separate.",
+          "images": [
+            "image-131.jpg",
+            "image-132.jpg"
+          ]
+        },
+        {
+          "name": "First Stannius ligature",
+          "description": "Beating stops on the trace after a tie between the sinus venosus and atrium.",
+          "images": [
+            "image-133.jpg",
+            "image-134.jpg"
+          ]
+        },
+        {
+          "name": "Smooth muscle drug recording",
+          "description": "A, B and C mark additions and W marks washing. The sheet does not name the drugs.",
+          "images": [
+            "image-135.jpg"
+          ]
+        },
+        {
+          "name": "Heart or gut drug recording",
+          "description": "Several additions change the height or rate. The handwriting is too faint to name them.",
+          "images": [
+            "image-136.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blood pressure and breathing equipment",
+      "items": [
+        {
+          "name": "Digital blood pressure monitor",
+          "description": "Automatic cuff measuring blood pressure and pulse.",
+          "images": [
+            "image-137.jpg"
+          ]
+        },
+        {
+          "name": "Incentive spirometer",
+          "description": "Breathing exercise device used to encourage slow, deep inspiration.",
+          "images": [
+            "image-138.jpg"
+          ]
+        },
+        {
+          "name": "Peak flow meter",
+          "description": "Measures peak expiratory flow rate.",
+          "images": [
+            "image-139.jpg"
+          ]
+        }
+      ]
+    }
+  ],
+  "retainedUnmapped": [],
+  "mockExamImageBank": [
+    {
+      "sourceKey": "0",
+      "file": "image-140.jpg",
+      "label": "Haemoglobin meter (haemoglobinometer)"
+    },
+    {
+      "sourceKey": "1",
+      "file": "image-141.jpg",
+      "label": "Red cell pipette"
+    },
+    {
+      "sourceKey": "2",
+      "file": "image-142.jpg",
+      "label": "Haemocytometer"
+    },
+    {
+      "sourceKey": "3",
+      "file": "image-143.jpg",
+      "label": "Neutrophil"
+    },
+    {
+      "sourceKey": "4",
+      "file": "image-144.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "5",
+      "file": "image-145.jpg",
+      "label": "Westergren stand"
+    },
+    {
+      "sourceKey": "6",
+      "file": "image-146.jpg",
+      "label": "Microhaematocrit centrifuge"
+    },
+    {
+      "sourceKey": "7",
+      "file": "image-147.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "8",
+      "file": "image-148.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "9",
+      "file": "image-149.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "10",
+      "file": "image-150.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "11",
+      "file": "image-151.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "12",
+      "file": "image-152.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "13",
+      "file": "image-153.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "14",
+      "file": "image-154.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "15",
+      "file": "image-155.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "16",
+      "file": "image-156.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "17",
+      "file": "image-157.jpg",
+      "label": null
+    },
+    {
+      "sourceKey": "18",
+      "file": "image-158.jpg",
+      "label": "Peak flow meter"
+    }
+  ],
+  "mockExam": {
+    "timedStations": [
+      {
+        "number": 1,
+        "type": "timed-station",
+        "question": "Sahli's haemoglobinometer is shown. A woman has 8 g/dL. Name the apparatus, say if she is anaemic, and give two effects.",
+        "answer": "Haemoglobinometer. Yes, anaemic. Less oxygen reaches tissues, causing tiredness; the heart beats faster.",
+        "questionImages": [
+          "image-098.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 2,
+        "type": "timed-station",
+        "question": "RBC pipette. What dilution do you get with blood to 0.5 and fluid to 101?",
+        "answer": "1 in 200.",
+        "questionImages": [
+          "image-049.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 3,
+        "type": "timed-station",
+        "question": "Neubauer chamber. Which area is used to count red cells?",
+        "answer": "Five medium squares in the central large square (4 corners and the centre).",
+        "questionImages": [
+          "image-050.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 4,
+        "type": "timed-station",
+        "question": "A neutrophil is shown. Name it and give two functions.",
+        "answer": "Neutrophil. It engulfs bacteria (phagocytosis) and kills them with enzymes.",
+        "questionImages": [
+          "image-059.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 5,
+        "type": "timed-station",
+        "question": "Clumping with anti-A and anti-D only. What is the group and which antibody is in the plasma?",
+        "answer": "A positive. Anti-B.",
+        "questionImages": [],
+        "answerImages": [
+          "image-155.jpg"
+        ]
+      },
+      {
+        "number": 6,
+        "type": "timed-station",
+        "question": "ESR apparatus. Name two causes of a high result.",
+        "answer": "Infection such as tuberculosis, and inflammation such as rheumatoid arthritis.",
+        "questionImages": [
+          "image-056.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 7,
+        "type": "timed-station",
+        "question": "Microhaematocrit centrifuge. Define anaemia and polycythaemia.",
+        "answer": "Anaemia: low haemoglobin or red cells. Polycythaemia: too many red cells.",
+        "questionImages": [
+          "image-096.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 8,
+        "type": "timed-station",
+        "question": "Name two red cell diluting fluids. What does acetic acid do in white cell fluid?",
+        "answer": "Hayem's and Gower's. Acetic acid bursts the red cells.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 9,
+        "type": "timed-station",
+        "question": "Name the sphygmomanometer and give normal adult blood pressure.",
+        "answer": "Mercury sphygmomanometer. About 120/80 mmHg.",
+        "questionImages": [
+          "image-140.jpg"
+        ],
+        "answerImages": [
+          "image-156.jpg"
+        ]
+      },
+      {
+        "number": 10,
+        "type": "timed-station",
+        "question": "Blood pressure 160/100. Interpret it and give the pulse pressure.",
+        "answer": "Hypertension. 60 mmHg.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 11,
+        "type": "timed-station",
+        "question": "A normal ECG is shown. How do you find the rate and interpret it?",
+        "answer": "1,500 divided by small squares between R waves. 60 to 100 with regular P waves is normal sinus rhythm.",
+        "questionImages": [
+          "image-154.jpg"
+        ],
+        "answerImages": [
+          "image-145.jpg",
+          "image-158.jpg"
+        ]
+      },
+      {
+        "number": 12,
+        "type": "timed-station",
+        "question": "Name two pulse points above the neck, and the normal adult rate.",
+        "answer": "Superficial temporal and facial (carotid is in the neck). 60 to 100 per minute.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 13,
+        "type": "timed-station",
+        "question": "Why is ECG gel used, and what is an arrhythmia?",
+        "answer": "To improve electrical contact. An abnormal heart rhythm.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 14,
+        "type": "timed-station",
+        "question": "Einthoven's triangle: which limbs form lead II, and what is the normal axis?",
+        "answer": "Right arm and left leg. About minus 30 to plus 90 degrees.",
+        "questionImages": [],
+        "answerImages": [
+          "image-150.jpg"
+        ]
+      },
+      {
+        "number": 15,
+        "type": "timed-station",
+        "question": "A stethoscope is shown. Name two things that affect pulse rate.",
+        "answer": "Stethoscope. Exercise and emotion.",
+        "questionImages": [
+          "image-143.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 16,
+        "type": "timed-station",
+        "question": "A spirometer is shown. Name two volumes it measures.",
+        "answer": "Spirometer. Tidal volume and inspiratory reserve volume.",
+        "questionImages": [
+          "image-142.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 17,
+        "type": "timed-station",
+        "question": "Draw and label a spirogram.",
+        "answer": "Show quiet tidal breathing, a full breath in (inspiratory reserve), a full breath out (expiratory reserve), and residual volume below, which the spirometer does not record.",
+        "questionImages": [],
+        "answerImages": [
+          "image-152.jpg",
+          "image-153.jpg",
+          "image-157.jpg"
+        ]
+      },
+      {
+        "number": 18,
+        "type": "timed-station",
+        "question": "FEV1/FVC is 55%. Interpret and name two diseases.",
+        "answer": "Obstructive. Asthma and COPD.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 19,
+        "type": "timed-station",
+        "question": "A peak flow meter is shown. Name two things that affect the result.",
+        "answer": "Effort and height.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 20,
+        "type": "timed-station",
+        "question": "The oxygen-haemoglobin curve shifts right. What does it mean, and give two causes.",
+        "answer": "Haemoglobin releases oxygen more easily. More carbon dioxide or acid, higher temperature, more 2,3-BPG.",
+        "questionImages": [],
+        "answerImages": [
+          "image-151.jpg"
+        ]
+      },
+      {
+        "number": 21,
+        "type": "timed-station",
+        "question": "Interpret a visual acuity of 6/18.",
+        "answer": "Reduced: reads at 6 m what a normal eye reads at 18 m.",
+        "questionImages": [
+          "image-149.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 22,
+        "type": "timed-station",
+        "question": "An Ishihara chart is shown. What is tested, and what is the commonest inherited defect?",
+        "answer": "Colour vision. Red-green colour blindness.",
+        "questionImages": [
+          "image-144.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 23,
+        "type": "timed-station",
+        "question": "State two uses of a visual field chart.",
+        "answer": "To detect field loss and to locate damage in the visual pathway.",
+        "questionImages": [
+          "image-148.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 24,
+        "type": "timed-station",
+        "question": "A tuning fork is shown. Which hearing tests use it, and what does Rinne's test assess?",
+        "answer": "Rinne and Weber. It compares air conduction with bone conduction.",
+        "questionImages": [
+          "image-141.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 25,
+        "type": "timed-station",
+        "question": "Interpret an audiogram.",
+        "answer": "Look at thresholds: up to 20 decibels is normal. A gap between air and bone means conductive loss; both reduced with no gap means nerve loss.",
+        "questionImages": [
+          "image-147.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 26,
+        "type": "timed-station",
+        "question": "A reflex hammer is shown. Which segments control the knee jerk?",
+        "answer": "Reflex hammer. L2 to L4.",
+        "questionImages": [
+          "image-146.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 27,
+        "type": "timed-station",
+        "question": "Contrast conductive and sensorineural hearing loss.",
+        "answer": "Conductive: outer or middle ear problem. Sensorineural: inner ear or nerve problem.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 28,
+        "type": "timed-station",
+        "question": "Describe a positive Babinski sign and its meaning in an adult.",
+        "answer": "Big toe up and toes fan. Upper motor neurone lesion.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 29,
+        "type": "timed-station",
+        "question": "A simple muscle twitch is shown. Name it and give two causes of the latent period.",
+        "answer": "Simple muscle twitch. Transmission at the nerve-muscle junction and calcium release.",
+        "questionImages": [
+          "image-120.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 30,
+        "type": "timed-station",
+        "question": "State the all-or-none law and how skeletal and cardiac muscle differ.",
+        "answer": "Full response or none. Skeletal: each motor unit or fibre. Cardiac: the whole muscle mass.",
+        "questionImages": [],
+        "answerImages": []
+      }
+    ],
+    "appliedQuestions": [
+      {
+        "number": 31,
+        "type": "applied-question",
+        "question": "A student cannot tell red from green, and so does his father. Give the diagnosis, cells affected, test and inheritance.",
+        "answer": "Red-green colour blindness; cones; Ishihara; X-linked recessive. Note: a son gets this gene from his mother, so the father's condition does not explain it. She must carry it.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 32,
+        "type": "applied-question",
+        "question": "A smoker has low FEV1 and low FEV1/FVC. Name the pattern, define both terms and explain the ratio.",
+        "answer": "Obstructive. FEV1 is air forced out in one second; FVC is all the air forced out. Narrow airways slow the first second more than the total.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 33,
+        "type": "applied-question",
+        "question": "A woman in labour: which uterine muscle type, and why do contractions get stronger?",
+        "answer": "Single-unit smooth muscle. Oxytocin and gap junctions, with stretch causing more oxytocin release; calcium binds calmodulin to cause contraction.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 34,
+        "type": "applied-question",
+        "question": "PR interval above 0.20 s and every P wave followed by a QRS. Name it, the site and two causes.",
+        "answer": "First-degree heart block, at the AV node. Beta-blockers or digoxin, and ischaemic heart disease.",
+        "questionImages": [],
+        "answerImages": []
+      }
+    ],
+    "sourceNote": "Question and answer text is preserved from MK. Image associations follow mpics() and the original P, PG, MO, MQ, MA and MI lookup order."
+  },
+  "pastPaperVisuals": [
+    {
+      "name": "University of Jos 2025: name cells A to D",
+      "image": "image-084.jpg",
+      "prompt": "Identify cells A to D in the blood film.",
+      "answer": "A: basophil (large dark granules, bent nucleus). B: lymphocyte (large round nucleus, little cytoplasm). C: red blood cells (small discs, no nucleus). D: eosinophil (two-lobed nucleus, orange-pink granules)."
+    }
+  ]
+}

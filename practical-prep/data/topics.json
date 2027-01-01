@@ -1,0 +1,1502 @@
+{
+  "schemaVersion": 1,
+  "source": "practical-prep-final (2).html",
+  "note": "Verbatim structured topic records extracted for migration; lesson image indices still need their image manifest.",
+  "topics": [
+    {
+      "n": "Blood",
+      "i": "Ten practicals, each in the same order. Open one, cover it, then say it back.",
+      "q": [
+        [
+          "Give two precautions to take when measuring bleeding time and clotting time.",
+          "Use a sterile lancet and let the blood flow freely without squeezing. Start timing as soon as the blood appears."
+        ],
+        [
+          "Name two things that can change how long a person bleeds.",
+          "The number of platelets or how well they work, and the health of the blood vessel wall. Aspirin makes bleeding last longer because it stops platelets working properly."
+        ],
+        [
+          "What is packed cell volume, and what are the normal values?",
+          "It is the percentage of the blood volume taken up by red blood cells. Normal is 40 to 54% in men and 37 to 47% in women who are not pregnant."
+        ],
+        [
+          "What is diffusion, and what two things affect how fast it happens?",
+          "It is the movement of particles from where there are many of them to where there are few. Two things that affect it are the difference in concentration and the temperature. Surface area, distance and particle size also matter."
+        ],
+        [
+          "Name two conditions in which red cells burst more easily than normal in weak salt water.",
+          "Hereditary spherocytosis (an inherited condition with ball-shaped red cells) and autoimmune haemolytic anaemia (the body's own antibodies destroy red cells)."
+        ],
+        [
+          "What happens to red cells placed in a hypotonic solution and in a hypertonic solution?",
+          "In a hypotonic (weaker) solution, water enters the cells, so they swell and may burst. In a hypertonic (stronger) solution, water leaves the cells, so they shrink and become crinkled (crenation)."
+        ],
+        [
+          "Give a cause of a high red cell count and a cause of a low one.",
+          "A high count can be caused by living at high altitude or by polycythaemia vera (the bone marrow makes too many cells). A low count can be caused by heavy bleeding or by haemolysis (red cells being destroyed)."
+        ],
+        [
+          "Which microscope lens do you use to count white cells, and why?",
+          "The 10x lens. It shows a wide area, so it covers the large corner squares, and white blood cells are still easy to see. Your slides say 40x, so confirm with your lecturer."
+        ],
+        [
+          "Name two methods of measuring haemoglobin. What does 9 grams per decilitre mean in a pregnant woman?",
+          "Sahli's method and the cyanmethaemoglobin method. A level of 9 grams per decilitre means she has anaemia, because it is below 11."
+        ],
+        [
+          "For the sedimentation rate test: which anticoagulant, in what ratio, and which two methods?",
+          "Westergren method: 3.8% sodium citrate, 4 parts blood to 1 part citrate. The other method is Wintrobe's, which uses blood that is not diluted, with a dry anticoagulant."
+        ],
+        [
+          "Which fluids dilute blood for a red cell count, by how much, and why do men have more red cells?",
+          "Hayem's fluid or Gower's fluid, diluting the blood 200 times. Men have more red cells because the hormone testosterone increases red cell production, and women lose blood during menstruation."
+        ],
+        [
+          "Red cells clump with anti-A and anti-Rh, but not with anti-B. What is the blood group?",
+          "A positive. Clumping shows that an antigen is present: the A antigen and the Rhesus antigen are there, and the B antigen is not."
+        ],
+        [
+          "State Landsteiner's law. What antigens and antibodies are in blood group AB?",
+          "The law: if an antigen is on the red cells, the matching antibody is absent from the plasma, and if the antigen is absent, the antibody is present. The second part is true for the ABO system. Group AB has both A and B antigens, and no anti-A or anti-B antibodies."
+        ],
+        [
+          "What is Leishman stain made of?",
+          "Two dyes, methylene blue and eosin, dissolved in methyl alcohol (methanol) that is free of acetone. The alcohol fixes the cells."
+        ],
+        [
+          "Why do sphere-shaped red cells burst easily, and at what salt strength does bursting start and finish?",
+          "A ball shape has little spare surface, so the cell has little room to swell before it bursts. Bursting starts at about 0.48% salt and is complete at about 0.33% salt."
+        ],
+        [
+          "What is the normal specific gravity (density compared with water) of blood, and how does serum differ from plasma?",
+          "Blood has a specific gravity of 1.050 to 1.060. Serum is plasma without fibrinogen and the other clotting factors that are used up when blood clots."
+        ],
+        [
+          "Why do you throw away the first drops from a cell-counting pipette?",
+          "The first drops come from the stem of the pipette, which holds only diluting fluid and no blood. Counting them would give a wrong result."
+        ],
+        [
+          "Why is the packed cell volume of blood from a vein higher than that of blood from an artery?",
+          "Red cells in venous blood are slightly swollen. Carbon dioxide enters them, chloride moves in (the chloride shift), and water follows."
+        ],
+        [
+          "How do you calculate the three red cell indices: mean cell volume, mean cell haemoglobin and mean cell haemoglobin concentration?",
+          "Mean cell volume (average size of a red cell, in femtolitres) = packed cell volume x 10, divided by red cell count in millions.\n\nMean cell haemoglobin (average haemoglobin in one cell, in picograms) = haemoglobin x 10, divided by red cell count in millions.\n\nMean cell haemoglobin concentration (how concentrated haemoglobin is in the cells, in grams per decilitre) = haemoglobin x 100, divided by packed cell volume."
+        ],
+        [
+          "Why is mean cell haemoglobin concentration the most reliable red cell index?",
+          "Because it is calculated from haemoglobin and packed cell volume only. It does not use the red cell count, which often has a large error."
+        ]
+      ],
+      "l": [
+        [
+          "Red blood cell count",
+          "What it is for\nTo find out whether a person has too few red blood cells (anaemia) or too many (polycythaemia).\n\nWhat you need\nA red cell pipette (it has a red bead inside), Hayem's diluting fluid, a Neubauer counting chamber (a special glass slide with squares ruled on it), a lancet to prick the finger, and a microscope.\n\nSteps\n1. Suck blood up to the 0.5 mark on the pipette.\n2. Suck Hayem's fluid up to the 101 mark.\n3. Shake gently to mix, then throw away the first few drops.\n4. Let a drop run into the counting chamber and wait about 5 minutes for the cells to settle.\n5. Using the 40x lens, find the large middle square. Count the cells in 5 of its medium squares: the four corners and the centre one.\n\nReading the result\nMultiply the number you counted by 10,000. This gives red cells per microlitre of blood.\nNormal for men: 4.5 to 6.0 million.\nNormal for women: 4.0 to 5.5 million.\n\nWhy it works\nThere are too many red cells to count in undiluted blood, so the pipette dilutes the blood 200 times. Hayem's fluid keeps the cells whole and stops them sticking together.\n\nMistakes to avoid\nDo not let air bubbles into the pipette. Always throw away the first drops, because they are only fluid from the stem, with no blood in it.",
+          0
+        ],
+        [
+          "Total white blood cell count",
+          "What it is for\nTo check for infection or a disease of the white blood cells.\n\nWhat you need\nA white cell pipette (it has a white bead inside), Turk's diluting fluid, a Neubauer counting chamber and a microscope.\n\nSteps\n1. Suck blood up to the 0.5 mark on the pipette.\n2. Suck Turk's fluid up to the 11 mark.\n3. Mix, throw away the first few drops, then fill the counting chamber.\n4. Using the 10x lens, count the white cells in the 4 large corner squares.\n\nReading the result\nMultiply the number you counted by 50. This gives white cells per microlitre of blood.\nNormal: 4,000 to 11,000.\n\nWhy it works\nTurk's fluid contains a weak acid that bursts the red cells, so they are out of the way. It also contains a violet dye that colours the white cells so you can see them.\n\nMistakes to avoid\nDo not overfill the counting chamber.\nYour slides say to use the 40x lens here, but your synopsis says 10x. 10x is the usual choice, so confirm what your lecturer expects.",
+          2
+        ],
+        [
+          "Platelet count",
+          "What it is for\nTo check why someone bruises or bleeds easily. Platelets are tiny cell pieces that help to stop bleeding.\n\nWhat you need\nA red cell pipette, Rees-Ecker fluid (or 1% ammonium oxalate), a Neubauer counting chamber and a microscope.\n\nSteps\n1. Dilute the blood 200 times in the red cell pipette.\n2. Fill the counting chamber.\n3. Wait 10 to 15 minutes so the platelets can settle.\n4. Using the 40x lens, count the platelets in the whole large middle square.\n\nReading the result\nMultiply the number you counted by 2,000. This gives platelets per microlitre of blood.\nNormal: 150,000 to 400,000.\n\nWhy it works\nPlatelets are very small and easy to miss. Diluting the blood spreads them out, and counting a large square gives you enough of them for a fair count.\n\nMistakes to avoid\nWork quickly and use clean glassware. If not, the platelets clump together and your count will be too low.",
+          1
+        ],
+        [
+          "Differential white blood cell count",
+          "What it is for\nTo find which type of white blood cell has gone up or down. This gives a clue to the cause of an illness.\n\nWhat you need\nGlass slides, a spreader slide, Leishman stain, buffered or distilled water, immersion oil and a microscope.\n\nSteps\n1. Spread a thin film of blood on a slide and let it dry.\n2. Cover it with Leishman stain for about 2 minutes. This fixes the cells.\n3. Add water and leave for about 8 minutes. This colours the cells.\n4. Rinse and let the slide dry.\n5. Add a drop of immersion oil, use the 100x lens, and count 100 white cells, noting the type of each one.\n\nReading the result\nBecause you count 100 cells, each number is already a percentage.\nNeutrophils: 50 to 70%.\nLymphocytes: 20 to 40%.\nMonocytes: 2 to 8%.\nEosinophils: 1 to 4%.\nBasophils: less than 1%.\n\nWhy it works\nThe alcohol in the stain first fixes the cells, which means it holds them in place and preserves their shape. Adding water then lets the dyes colour them.\n\nMistakes to avoid\nDo not make the film thick, or the cells overlap and their shapes are hidden. A good film gets thinner towards a soft, feathery end.",
+          3
+        ],
+        [
+          "Packed cell volume, also called haematocrit",
+          "What it is for\nTo find what percentage of the blood is made up of red blood cells.\n\nWhat you need\nA capillary tube (a very thin glass tube) coated with heparin, which stops clotting, some sealant, a centrifuge (a machine that spins tubes very fast) and a reader.\n\nSteps\n1. Fill the tube about three quarters full with blood.\n2. Seal one end.\n3. Place it in the centrifuge with another tube opposite to balance it, then spin.\n4. Use the reader to find where the red cells end.\n\nReading the result\nNormal for men: 40 to 54%.\nNormal for women: 37 to 47%.\nHigh in dehydration, because there is less plasma (the liquid part), so red cells take up a bigger share.\nLow in anaemia, because there are fewer red cells.\nAlso low in overhydration, because extra water dilutes the blood.\n\nWhy it works\nSpinning pushes the heavy red cells to the bottom and leaves the plasma on top.\n\nMistakes to avoid\nBetween the red cells and the plasma is a thin whitish layer called the buffy coat. It is made of white cells and platelets. Do not include it when you measure the red cells.",
+          5
+        ],
+        [
+          "Haemoglobin estimation (Sahli's method)",
+          "What it is for\nTo measure the amount of haemoglobin, the protein in red cells that carries oxygen.\n\nWhat you need\nA haemoglobinometer (a box with a brown comparison colour and a marked tube), decinormal (N/10) hydrochloric acid, a haemoglobin pipette, a stirring rod and distilled water.\n\nSteps\n1. Put the acid into the marked tube up to the 20 mark.\n2. Draw 20 microlitres of blood, wipe the outside of the pipette tip, and add the blood to the acid.\n3. Mix and wait 10 minutes.\n4. Add distilled water a drop at a time, stirring, until the colour matches the standard.\n5. Read the level on the tube.\n\nReading the result\nThe result is in grams per decilitre (g/dL).\nNormal for men: 13.5 to 17.\nNormal for women: 11.5 to 15.5.\n\nWhy it works\nThe acid turns haemoglobin into a brown substance called acid haematin. The more haemoglobin there is, the darker the brown, so the more water you need to add to match the colour.\n\nMistakes to avoid\nWait the full 10 minutes. If you do not, the brown colour is not fully formed and your reading will be falsely low.",
+          null
+        ],
+        [
+          "Erythrocyte sedimentation rate (Westergren method)",
+          "What it is for\nTo show that there is inflammation somewhere in the body. It does not tell you which disease. Erythrocyte means red blood cell, and sedimentation means settling.\n\nWhat you need\nA Westergren tube and stand, 3.8% sodium citrate (stops the blood clotting) and a timer.\n\nSteps\n1. Mix 1.6 millilitres of blood with 0.4 millilitres of sodium citrate. That is 4 parts blood to 1 part citrate.\n2. Fill the tube up to the 0 mark.\n3. Stand it upright and leave it for 1 hour.\n4. Measure the height of the clear plasma at the top.\n\nReading the result\nThe result is in millimetres in the first hour.\nNormal for men: 0 to 15.\nNormal for women: 0 to 20.\n\nWhy it works\nRed cells can stack together like a pile of coins, and a heavy stack sinks faster than a single cell. Proteins made during inflammation cause more stacking, so the cells sink faster.\n\nMistakes to avoid\nKeep the tube exactly upright. A tilted tube gives a falsely high result.",
+          8
+        ],
+        [
+          "Osmotic fragility test",
+          "What it is for\nTo test how easily red cells burst. They burst more easily than normal in hereditary spherocytosis, an inherited condition where red cells are ball-shaped.\n\nWhat you need\nA row of tubes with salt water (saline) of different strengths from 0.1% to 0.9%, blood mixed with heparin, and a centrifuge.\n\nSteps\n1. Add the same number of blood drops to each tube.\n2. Leave the tubes to stand, then spin them.\n3. Look at the liquid above the cells for a red colour, which means cells have burst.\n\nReading the result\nHaemolysis means the bursting of red cells.\nIt starts at about 0.45 to 0.5% salt.\nIt is complete at about 0.3 to 0.35% salt.\n\nWhy it works\nWhen the salt water is weaker than the inside of the cell, water moves into the cell. It swells until it bursts and releases its red haemoglobin.\n\nMistakes to avoid\nPut the same amount of blood in every tube, so you can compare the colours fairly.",
+          9
+        ],
+        [
+          "Blood grouping",
+          "What it is for\nTo match blood before a transfusion, and to check the Rhesus (Rh) type in pregnancy.\n\nWhat you need\nA white tile or slide, three antisera (anti-A, anti-B and anti-D, each a liquid containing one antibody) and separate stirrers.\n\nSteps\n1. Put three separate drops of blood on the tile.\n2. Add one antiserum to each drop.\n3. Mix each with its own stirrer and look for clumps.\n\nReading the result\nClumping with anti-A means the A antigen is present.\nClumping with anti-B means the B antigen is present.\nClumping with both means group AB.\nNo clumping with anti-A or anti-B means group O.\nClumping with anti-D means Rhesus positive; no clumping means Rhesus negative.\n\nWhy it works\nAn antigen is a marker on the surface of the red cell. An antibody that matches it sticks the cells together. So clumping shows which markers are there.\n\nMistakes to avoid\nNever use one stirrer for two drops. It carries antiserum across and can cause false clumping.",
+          null
+        ],
+        [
+          "Bleeding time and clotting time",
+          "What it is for\nBleeding time checks the platelets and blood vessels. Clotting time checks the clotting proteins in the blood.\n\nWhat you need\nA sterile lancet, filter paper, capillary tubes and a stopwatch.\n\nSteps\n1. For bleeding time (Duke method): prick the ear lobe and start timing.\n2. Every 30 seconds, touch the drop with filter paper until the bleeding stops.\n3. For clotting time: prick, start timing and fill a capillary tube with blood.\n4. Every 30 seconds, break off a small piece of the tube until you see a thin thread joining the pieces.\n\nReading the result\nNormal bleeding time: about 1 to 5 minutes.\nNormal clotting time: your slides give 5 to 11 minutes.\n\nWhy it works\nA small wound stops bleeding when platelets form a plug. The thin thread in the tube is fibrin, and it shows that the blood has clotted.\n\nMistakes to avoid\nDo not squeeze or rub the wound.\nIn haemophilia (an inherited clotting disorder) clotting time is long, but bleeding time is normal.",
+          null
+        ]
+      ],
+      "g": "Physiology"
+    },
+    {
+      "n": "Heart, lungs and urine",
+      "i": "Systolic is Korotkoff I, diastolic V. FEV1/FVC separates obstruction (low) from restriction (normal or high).",
+      "q": [
+        [
+          "How do you check an electrocardiogram machine before use, and what do the PR and R-R intervals tell you?",
+          "1 mV = 10 mm, speed 25 mm/s. PR 0.12-0.20 s. R-R gives heart rate and regularity."
+        ],
+        [
+          "When measuring blood pressure, which sounds mark the systolic and diastolic readings?",
+          "Systolic: phase I (first tapping). Diastolic: phase V (disappearance)."
+        ],
+        [
+          "Why is lead II used to study the heart's rhythm?",
+          "It lies near the heart's axis, so P waves and QRS are clearest."
+        ],
+        [
+          "Name five places where you can feel a pulse.",
+          "Radial, carotid, brachial, femoral, dorsalis pedis."
+        ],
+        [
+          "Where on the chest do you listen to each heart valve?",
+          "Aortic: right 2nd space. Pulmonary: left 2nd. Tricuspid: left lower sternal edge. Mitral: left 5th space, midclavicular line."
+        ],
+        [
+          "Name three things you can see in unstained saliva under a light microscope.",
+          "Epithelial cells, salivary corpuscles (leucocytes), bacteria."
+        ],
+        [
+          "What six features of a pulse should you describe?",
+          "Rate, rhythm, volume, character, vessel wall, radio-radial or radio-femoral delay."
+        ],
+        [
+          "What affects peak expiratory flow rate? A patient blows 250 L/min when 500 is expected: how severe is this?",
+          "Age, sex, height. 50%: moderate by the 50-79% zone; British guidance counts 33-50% as acute severe. State your scheme."
+        ],
+        [
+          "What precautions do you take when using a peak flow meter?",
+          "Stand, zero the pointer, tight lip seal, keep fingers off the scale; best of three."
+        ],
+        [
+          "Which lung volume can a simple spirometer not measure, and what is the FEV1/FVC ratio in obstructive and restrictive disease?",
+          "Residual volume. Obstructive: below 70%. Restrictive: 70% or above (normal or raised)."
+        ],
+        [
+          "Which chart tests distance vision, and what does a result of 6/18 mean?",
+          "Snellen. Reads at 6 m what a normal eye reads at 18 m."
+        ],
+        [
+          "How can you measure the specific gravity (density compared with water) of urine, and what is normal?",
+          "Urinometer, refractometer (also dipstick). 1.003-1.030."
+        ],
+        [
+          "What physical features of urine do you examine, and what does protein in urine suggest?",
+          "Colour, clarity, odour, volume, specific gravity (SG). Protein suggests kidney (glomerular) disease."
+        ],
+        [
+          "What is the formula for the specific gravity of urine?",
+          "Weight of urine / weight of an equal volume of water."
+        ]
+      ],
+      "l": [
+        [
+          "Blood pressure",
+          "The cuff closes the artery. As it deflates, turbulent flow makes sounds: first sound is systolic, disappearance is diastolic. Mean pressure = diastolic + one third of pulse pressure."
+        ],
+        [
+          "Reading an ECG",
+          "P is atrial depolarisation, QRS ventricular depolarisation, T ventricular recovery."
+        ],
+        [
+          "Obstruction or restriction",
+          "Obstructed airways slow the air out, so FEV1 falls more than FVC. Stiff or small lungs reduce both, so the ratio stays normal."
+        ]
+      ],
+      "g": "Physiology"
+    },
+    {
+      "n": "Muscle and drugs",
+      "i": "Vagal (acetylcholine) effects slow the heart but contract the gut; adrenaline does the opposite.",
+      "q": [
+        [
+          "State the all-or-none law, and describe a labelled simple muscle twitch.",
+          "A single fibre or motor unit contracts maximally or not at all. Draw: stimulus, latent period, contraction, relaxation."
+        ],
+        [
+          "What happens when you stimulate the white crescent-shaped line of a frog's heart, and which chemical causes it?",
+          "Slowing or arrest (inhibition), from acetylcholine released by vagal fibres."
+        ],
+        [
+          "What do the two nerve networks in the gut wall do when the intestine pushes food along?",
+          "Myenteric (Auerbach) drives contraction above and relaxation below the bolus; Meissner senses and controls secretion."
+        ],
+        [
+          "What do acetylcholine and adrenaline do to the smooth muscle of the gut, and through which receptors?",
+          "acetylcholine (ACh): muscarinic M3, contraction. Adrenaline: alpha and beta, relaxation."
+        ],
+        [
+          "Do acetylcholine, adrenaline, calcium chloride and histamine strengthen or weaken the heartbeat?",
+          "Negative, positive, positive, positive."
+        ]
+      ],
+      "l": [
+        [
+          "Twitch",
+          "One stimulus gives a latent period, then contraction, then relaxation."
+        ],
+        [
+          "Summation and tetanus",
+          "Stimuli arriving before relaxation add up. Very frequent ones fuse into tetanus. Long stimulation causes fatigue."
+        ],
+        [
+          "Receptors",
+          "The same chemical can act differently by tissue: acetylcholine slows the heart but contracts the gut."
+        ]
+      ],
+      "g": "Physiology"
+    },
+    {
+      "n": "Nervous system and senses",
+      "i": "Dorsal columns carry fine touch, vibration and position. The spinothalamic tract carries pain and temperature.",
+      "q": [
+        [
+          "Which spinal cord segments control the knee-jerk reflex?",
+          "L2-L4."
+        ],
+        [
+          "At what distance is the colour blindness (Ishihara) chart read, and what does failing only the red-green plates mean?",
+          "75 cm. Red-green colour deficiency, usually X-linked."
+        ],
+        [
+          "Why can the fingertips tell two points apart better than the back, and which tract is damaged if pain is lost but touch remains?",
+          "Fingertips have dense receptors, small fields, large cortical area. Lesion: lateral spinothalamic tract."
+        ],
+        [
+          "A person stands steadily with eyes open but sways with eyes closed. Which test is this, and what does it check?",
+          "Romberg test: dorsal column proprioception."
+        ],
+        [
+          "A light shone into the right eye makes both pupils shrink. Which two reflexes are these?",
+          "Direct (right) and consensual (left) light reflexes."
+        ],
+        [
+          "What is Babinski's sign, and what does it indicate?",
+          "Big toe up, others fan: upper motor neurone lesion (normal in infants)."
+        ],
+        [
+          "Why are the eyes closed when testing light touch, and which pathway carries it?",
+          "Removes visual cues. Dorsal column-medial lemniscus."
+        ],
+        [
+          "When is the Jendrassik manoeuvre (distracting the patient to strengthen a reflex) used, and why does it work?",
+          "Used when a tendon reflex is weak; distraction and raised gamma drive or less descending inhibition enhance it."
+        ],
+        [
+          "Name two skin (superficial) reflexes and their spinal cord segments.",
+          "Abdominal T7-T12; cremasteric L1-L2 (plantar L5-S2)."
+        ],
+        [
+          "What is the difference between anosmia and hyposmia, and when is smell tested?",
+          "Loss vs reduction of smell. Head injury."
+        ],
+        [
+          "In right-sided conductive deafness, what do the Rinne and Weber tuning fork tests show?",
+          "Rinne negative on right (bone beats air). Weber lateralises to the right."
+        ],
+        [
+          "Define ageusia, hypogeusia and dysgeusia, and name four tastes that are tested.",
+          "Absent, reduced, distorted taste. Sweet, sour, salt, bitter."
+        ]
+      ],
+      "l": [
+        [
+          "Where pathways cross",
+          "Dorsal columns cross in the medulla. Spinothalamic fibres cross near where they enter the cord. So one-sided cord damage affects the two on opposite sides."
+        ],
+        [
+          "Reflex arc",
+          "Receptor, sensory nerve, spinal cord, motor nerve, muscle. Upper motor neurone damage exaggerates reflexes; lower motor neurone damage reduces them."
+        ],
+        [
+          "Rinne and Weber",
+          "Normally air conduction beats bone. A blocked ear hears bone better, and Weber goes to that ear."
+        ]
+      ],
+      "g": "Physiology"
+    },
+    {
+      "n": "Biochemistry",
+      "i": "Beer-Lambert: absorbance is proportional to concentration, so Ctest = (ODtest / ODstd) x Cstd.",
+      "q": [
+        [
+          "A glucose test reads 0.011 and the 1 mg/ml standard reads 0.031. What is the glucose concentration in mg/ml, mg/dL, mg/L and mmol/L?",
+          "0.355 mg/ml = 35.5 mg/dL (= per 100 ml) = 355 mg/L = 1.97 mmol/L."
+        ],
+        [
+          "Why does Biuret reagent turn purple with protein but not with a single amino acid?",
+          "It needs at least two peptide bonds; a free amino acid has none."
+        ],
+        [
+          "What is the Henderson-Hasselbalch equation?",
+          "pH = pKa + log([base]/[acid])."
+        ],
+        [
+          "How do you work out that glucose concentration, step by step?",
+          "Ctest = 0.011/0.031 x 1 = 0.355 mg/ml. Multiply by 100 for mg/dL, by 1000 for mg/L; divide mg/L by 180 for mmol/L."
+        ],
+        [
+          "What is pH, and which instrument measures it?",
+          "Negative log of hydrogen ion concentration. pH meter."
+        ],
+        [
+          "Why does pH matter in biochemical reactions?",
+          "Enzymes work best at set pH; protein charge and shape depend on it."
+        ],
+        [
+          "Name two buffers, with the acid and base in each.",
+          "Bicarbonate: H2CO3 / HCO3-. Phosphate: H2PO4- / HPO4 2-."
+        ],
+        [
+          "Name five carbohydrate tests and what each one identifies.",
+          "General: Molisch. Monosaccharide: Barfoed. Ketose: Seliwanoff. Pentose: Bial. Polysaccharide (starch): iodine. Set it out as a table."
+        ],
+        [
+          "What is a functional group? Give two examples.",
+          "Atoms that decide a compound's reactions: hydroxyl, carboxyl."
+        ],
+        [
+          "Which chemicals tell saturated compounds from unsaturated ones?",
+          "Bromine water and cold alkaline KMnO4; unsaturated compounds decolorise them."
+        ],
+        [
+          "What is protein denaturation, and what two things can cause it?",
+          "Loss of 3D shape and function, peptide bonds intact. Heat, strong acid."
+        ],
+        [
+          "What is normal saline, and how do you prepare 500 mL of it?",
+          "0.9% NaCl. Dissolve 4.5 g in some distilled water, then make up to 500 mL."
+        ],
+        [
+          "Which chemicals would push a neutral solution (pH 7) to be very acidic or very alkaline?",
+          "Acids: HCl, H2SO4, HNO3. Bases: NaOH, KOH, Ca(OH)2."
+        ],
+        [
+          "What do hypoglycaemia and hyperglycaemia mean?",
+          "Blood glucose below normal (under 70 mg/dL) or above it (fasting 126 or more suggests diabetes)."
+        ],
+        [
+          "How can you tell whether a solid or a liquid is pure?",
+          "Sharp melting point for a solid; constant boiling point for a liquid."
+        ]
+      ],
+      "l": [
+        [
+          "Colorimetry",
+          "Zero with the blank, read standard and test. More colour means more absorbance and more substance."
+        ],
+        [
+          "Glucose oxidase method",
+          "Glucose oxidase makes hydrogen peroxide; peroxidase uses it to form a pink dye read near 505 nm."
+        ],
+        [
+          "Biuret",
+          "Copper in alkali binds peptide bonds and turns violet."
+        ]
+      ],
+      "g": "Biochemistry"
+    },
+    {
+      "n": "Examination skills",
+      "i": "Explain, compare both sides, and close the eyes when vision could give away the answer.",
+      "q": [
+        [
+          "How do you test position sense?",
+          "Eyes closed, move a finger or toe up or down; subject names the direction."
+        ],
+        [
+          "How do you test vibration?",
+          "128 Hz tuning fork on a bony point; subject says when it stops."
+        ],
+        [
+          "Pain and temperature testing",
+          "Pin (not needle); warm and cold test tubes, in random order, both sides."
+        ],
+        [
+          "Tests of coordination",
+          "Finger-nose, heel-shin, rapid alternating movements, walking in a straight line."
+        ],
+        [
+          "What is dysdiadochokinesia?",
+          "Inability to make rapid alternating movements; a cerebellar sign."
+        ]
+      ],
+      "l": [
+        [
+          "Why both pathways matter",
+          "Position and vibration test the dorsal columns; pain and temperature test the spinothalamic tract."
+        ],
+        [
+          "Cerebellum",
+          "It compares intended and actual movement. Damage causes overshoot, intention tremor and unsteady gait."
+        ]
+      ],
+      "g": "Physiology"
+    },
+    {
+      "n": "Nerve, muscle and frog heart",
+      "g": "Physiology",
+      "i": "From your class notes, with two points corrected.",
+      "l": [
+        [
+          "The preparation",
+          "Frog sciatic nerve with gastrocnemius, recorded on a kymograph. Frog tissue survives at room temperature with little oxygen; gastrocnemius is large, fast and easy to isolate."
+        ],
+        [
+          "Stimulus strength",
+          "Subminimal gives nothing, minimal just a response. Stronger stimuli recruit more fibres up to maximal; supramaximal gives no more."
+        ],
+        [
+          "Correction: the twitch curve",
+          "A twitch records shortening, so it has no hyperpolarisation dip. Hyperpolarisation belongs to the action potential and is due to slowly closing potassium channels."
+        ],
+        [
+          "Correction: afterload",
+          "Preload raises force up to an optimum length, then lowers it. More afterload steadily reduces shortening and speed; it does not later increase them."
+        ]
+      ],
+      "q": [
+        [
+          "Five causes of the latent period",
+          "Nerve conduction, neuromuscular transmission, spread of the muscle action potential, calcium release and coupling, stretching elastic parts and lever inertia."
+        ],
+        [
+          "Durations in a frog twitch",
+          "Latent about 0.01 s, contraction 0.04 s, relaxation 0.05 s (longest)."
+        ],
+        [
+          "Does skeletal muscle have a refractory period?",
+          "Yes, very short (a few ms), so twitches can sum and tetanise."
+        ],
+        [
+          "Tetanus and how it arises",
+          "Sustained contraction from rapid repeated stimuli; calcium stays high before relaxation can occur."
+        ],
+        [
+          "Causes of fatigue",
+          "Acetylcholine depletion at the junction, fall in ATP and glycogen, build-up of metabolites. It recovers with rest."
+        ],
+        [
+          "Effect of warmth and cold",
+          "Warm: shorter latent period, faster and stronger twitch. Cold: the reverse. Above about 40-42 C: heat rigor."
+        ],
+        [
+          "All-or-none: skeletal vs cardiac",
+          "Skeletal: each fibre or motor unit. Cardiac: the whole connected muscle mass."
+        ],
+        [
+          "Curare and myasthenia gravis",
+          "Curare blocks nicotinic receptors. Myasthenia: antibodies against those receptors, causing fatigable weakness."
+        ],
+        [
+          "Hypotonic, isotonic, hypertonic",
+          "Lower, equal or higher effective osmolality than cells."
+        ],
+        [
+          "Salt solutions for frog, mammalian heart and gut",
+          "Frog Ringer; Ringer-Locke for mammalian heart; Tyrode for mammalian smooth muscle."
+        ],
+        [
+          "Components of frog Ringer",
+          "NaCl about 0.65%, KCl, CaCl2, NaHCO3, water."
+        ],
+        [
+          "Frog heart chambers and pacemaker",
+          "Two atria, one ventricle, plus sinus venosus, which is the pacemaker."
+        ],
+        [
+          "First Stannius ligature",
+          "Between sinus and atrium: sinus beats on; atria and ventricle stop, then may resume more slowly."
+        ],
+        [
+          "Second Stannius ligature",
+          "At the atrioventricular groove: ventricle stops or beats slowly, mimicking AV block."
+        ],
+        [
+          "Absolute vs relative refractory period",
+          "Absolute: no second stimulus works. Relative: a strong one can."
+        ],
+        [
+          "ACh, adrenaline, atropine, Ca and K on the heart",
+          "acetylcholine (ACh) slows; adrenaline speeds and strengthens; atropine blocks ACh; excess Ca arrests in systole; excess K arrests in diastole."
+        ]
+      ]
+    },
+    {
+      "n": "Qualitative tests",
+      "g": "Biochemistry",
+      "i": "What each test detects and the positive result.",
+      "l": [
+        [
+          "Order of work for an unknown sugar",
+          "Molisch (is it a carbohydrate?), iodine (polysaccharide?), Benedict (reducing?), Barfoed (monosaccharide?), then Seliwanoff (ketose?) and Bial (pentose?)."
+        ]
+      ],
+      "q": [
+        [
+          "What does the Molisch test detect, and what does a positive result look like?",
+          "All carbohydrates: purple ring."
+        ],
+        [
+          "What does the Iodine test detect, and what does a positive result look like?",
+          "Starch blue-black; glycogen red-brown."
+        ],
+        [
+          "What does the Benedict test detect, and what does a positive result look like?",
+          "Reducing sugars: green to brick-red precipitate on heating."
+        ],
+        [
+          "What does the Barfoed test detect, and what does a positive result look like?",
+          "Monosaccharides: quick red precipitate."
+        ],
+        [
+          "What does the Seliwanoff test detect, and what does a positive result look like?",
+          "Ketoses: cherry red."
+        ],
+        [
+          "What does the Bial test detect, and what does a positive result look like?",
+          "Pentoses: blue-green."
+        ],
+        [
+          "What does the Biuret test detect, and what does a positive result look like?",
+          "Two or more peptide bonds: violet."
+        ],
+        [
+          "What does the Ninhydrin test detect, and what does a positive result look like?",
+          "Amino acids: purple (proline yellow)."
+        ],
+        [
+          "What does the Millon test detect, and what does a positive result look like?",
+          "Tyrosine: red."
+        ],
+        [
+          "What does the Xanthoproteic test detect, and what does a positive result look like?",
+          "Aromatic rings: yellow, orange with alkali."
+        ],
+        [
+          "What does the Hopkins-Cole test detect, and what does a positive result look like?",
+          "Tryptophan: violet ring."
+        ],
+        [
+          "What does the Sakaguchi test detect, and what does a positive result look like?",
+          "Arginine: red."
+        ],
+        [
+          "What does the Sudan III test detect, and what does a positive result look like?",
+          "Fat: stains red."
+        ],
+        [
+          "What does the Acrolein test detect, and what does a positive result look like?",
+          "Glycerol: pungent smell."
+        ],
+        [
+          "Liebermann-Burchard and Salkowski",
+          "Cholesterol: green; and red chloroform layer."
+        ],
+        [
+          "Rf value in chromatography",
+          "Distance moved by substance / distance moved by solvent."
+        ]
+      ]
+    },
+    {
+      "n": "Blood and urine chemistry",
+      "g": "Biochemistry",
+      "i": "Quantitative tests. Check reference ranges against your manual, shown in the Library.",
+      "l": [
+        [
+          "One formula for most tests",
+          "Test concentration = (optical density (the colour reading) (OD) test - OD blank) / (OD standard - OD blank) x standard concentration."
+        ],
+        [
+          "Clearance",
+          "The plasma volume cleared per minute: urine concentration x urine flow / plasma concentration."
+        ]
+      ],
+      "q": [
+        [
+          "Which method measures creatinine, and what is the normal level?",
+          "Jaffe alkaline picrate, orange; about 0.6-1.2 mg/dL."
+        ],
+        [
+          "Which methods measure urea, and what is the normal level?",
+          "Diacetyl monoxime or urease; about 15-40 mg/dL."
+        ],
+        [
+          "What is the normal uric acid level, and in which disease is it high?",
+          "Men 3.4-7.0, women 2.4-6.0 mg/dL; high in gout."
+        ],
+        [
+          "What are the normal total protein, albumin and albumin-to-globulin ratio?",
+          "6-8 g/dL; 3.5-5 g/dL; about 1.2-2."
+        ],
+        [
+          "What total cholesterol level is desirable?",
+          "Below 200 mg/dL."
+        ],
+        [
+          "What is the normal level of phosphate in serum?",
+          "About 2.5-4.5 mg/dL in adults."
+        ],
+        [
+          "In which conditions is the enzyme amylase raised in the blood?",
+          "Acute pancreatitis, mumps."
+        ]
+      ]
+    },
+    {
+      "n": "Blood glucose estimation",
+      "g": "Biochemistry",
+      "i": "Experiment 3: the O-toluidine method.",
+      "l": [
+        [
+          "What the test does",
+          "Aim\nTo measure how much glucose is in blood.\n\nThe idea behind it\nGlucose is heated with O-toluidine in acid and forms a green compound. The more glucose there is, the darker the green. A colorimeter measures the darkness at 630 nanometres.\n\nExtra reagents\nTrichloroacetic acid removes blood proteins. Thiourea keeps the O-toluidine reaction stable.",
+          null
+        ],
+        [
+          "How to do it",
+          "What you need\nWater bath, test tubes, pipettes, colorimeter, glucose standard (100 mg/dL), O-toluidine reagent. Collect the blood in a fluoride tube.\n\nSteps\n1. Label three tubes: Blank, Standard and Test.\n2. Put 5 mL of O-toluidine reagent in each.\n3. Add 0.1 mL serum or plasma to Test, 0.1 mL glucose standard to Standard, and 0.1 mL distilled water to Blank.\n4. Mix and heat at 100°C for exactly 12 minutes.\n5. Cool in cold water for 5 minutes.\n6. Read at 630 nanometres.",
+          null
+        ],
+        [
+          "Calculating the result",
+          "Formula\nGlucose (mg/dL) = optical density of Test ÷ optical density of Standard × 100\n\nWatch out\nYour sheet also allows 0.5 mL of protein-free filtrate (0.1 mL blood in 0.9 mL acid). That holds only half as much blood as the Standard, so the formula above would give about half the true value. Ask your lecturer how to correct it.\n\nSafety\nO-toluidine can cause cancer. Wear gloves and never pipette it by mouth.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What is the principle of the O-toluidine method?",
+          "Glucose reacts with O-toluidine in hot acid to form a green compound. The strength of the colour is proportional to the glucose concentration."
+        ],
+        [
+          "At what wavelength is the colour read?",
+          "630 nanometres."
+        ],
+        [
+          "What is trichloroacetic acid used for?",
+          "To precipitate (remove) blood proteins, giving a protein-free filtrate."
+        ],
+        [
+          "What does thiourea do in this test?",
+          "It stabilises the O-toluidine reaction."
+        ],
+        [
+          "How long and at what temperature are the tubes heated?",
+          "12 minutes at 100°C."
+        ],
+        [
+          "What goes into the Blank tube?",
+          "5 mL of O-toluidine reagent and 0.1 mL of distilled water."
+        ],
+        [
+          "What type of blood tube is used, and why?",
+          "A fluoride tube, because fluoride stops the blood cells using up the glucose."
+        ],
+        [
+          "What is the normal fasting blood glucose?",
+          "About 70 to 100 mg/dL."
+        ]
+      ]
+    },
+    {
+      "n": "Absorption spectrum and Beer-Lambert law",
+      "g": "Biochemistry",
+      "i": "Experiment 3: how much light coloured solutions take in.",
+      "l": [
+        [
+          "The ideas",
+          "Absorption spectrum\nA graph of how much light a substance absorbs at each wavelength (colour of light). The peak is the wavelength of maximum absorption.\n\nBeer-Lambert law\nThe light absorbed goes up in step with the concentration of the solution and the distance the light travels through it.",
+          null
+        ],
+        [
+          "Finding the peak wavelength",
+          "Steps\n1. Set the machine to zero with water.\n2. Measure the absorbance of the dye.\n3. Change the wavelength, zero with water again, and measure again.\n4. Plot absorbance against wavelength. The highest point is the answer.",
+          null
+        ],
+        [
+          "Checking the law",
+          "Steps\n1. Put 0, 2, 4, 6, 8 and 10 mL of dye into six tubes.\n2. Add water to make each up to 10 mL.\n3. Read each at the dye's peak wavelength.\n4. Plot absorbance against amount of dye.\n\nReading the result\nA straight line through zero shows the law is obeyed. You can then read an unknown concentration off the line.\n\nWatch out\nYour sheet names bromothymol blue in one place and bromophenol blue in another, and gives two different strengths. Check which your lecturer uses.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What is an absorption spectrum?",
+          "A graph of absorbance against wavelength for a substance."
+        ],
+        [
+          "State the Beer-Lambert law.",
+          "Absorbance is directly proportional to the concentration of the solution and to the length of the light path."
+        ],
+        [
+          "Why do you work at the wavelength of maximum absorption?",
+          "It gives the biggest reading for a given amount, so the test is most sensitive."
+        ],
+        [
+          "What is the blank used for?",
+          "To set the machine to zero, so that only the dye's absorbance is measured."
+        ],
+        [
+          "What shape is the graph if the law is obeyed?",
+          "A straight line through zero."
+        ],
+        [
+          "How can you measure two coloured substances in one mixture?",
+          "Measure each at its own wavelength of maximum absorption."
+        ]
+      ]
+    },
+    {
+      "n": "Amino acid and protein colour tests",
+      "g": "Biochemistry",
+      "i": "Experiment 4: the Biuret and Ninhydrin tests.",
+      "l": [
+        [
+          "Biuret test (for proteins)",
+          "Aim\nTo detect proteins.\n\nThe idea behind it\nCopper in an alkaline solution reacts with peptide bonds (the links between amino acids) to give a violet colour. At least two peptide bonds are needed.\n\nSteps\n1. Put 2 mL of sample in a tube.\n2. Add 2 mL of 10% sodium hydroxide and mix.\n3. Add 5 to 10 drops of 0.5% copper sulphate.\n\nReading the result\nViolet or purple means protein is present.",
+          null
+        ],
+        [
+          "Ninhydrin test (for amino acids)",
+          "Aim\nTo detect amino acids.\n\nThe idea behind it\nNinhydrin reacts with alpha amino acids, releasing carbon dioxide and forming a blue-violet compound.\n\nSteps\n1. Put 2 mL of sample in a tube.\n2. Add 5 drops of 1% ninhydrin.\n3. Heat in a boiling water bath for 1 minute.\n\nReading the result\nPurple means an amino acid is present. Proline gives yellow, because its nitrogen is locked in a ring.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What does the Biuret test detect?",
+          "Proteins and peptides with at least two peptide bonds."
+        ],
+        [
+          "Which metal ion gives the Biuret colour?",
+          "Copper (from copper sulphate), in an alkaline solution."
+        ],
+        [
+          "Does a single amino acid give a positive Biuret test?",
+          "No. It has no peptide bond."
+        ],
+        [
+          "What colour does ninhydrin give with most amino acids?",
+          "Blue-violet (purple)."
+        ],
+        [
+          "Which amino acid gives a yellow colour with ninhydrin, and why?",
+          "Proline, because its nitrogen is part of a ring."
+        ]
+      ]
+    },
+    {
+      "n": "Heart, pulse and blood pressure",
+      "g": "Physiology",
+      "i": "ECG, pulse, heart sounds and blood pressure.",
+      "l": [
+        [
+          "Electrocardiogram (ECG)",
+          "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS complex: the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR interval: time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.",
+          null
+        ],
+        [
+          "ECG leads",
+          "## Limb leads (two electrodes)\nLead I: left arm compared with right arm.\nLead II: left leg compared with right arm.\nLead III: left leg compared with left arm.\nThese three form Einthoven's triangle.\n## Augmented leads\naVR (right arm), aVL (left arm), aVF (left leg). Each compares one limb with the other two.\n## Chest leads\nV1: 4th space between the ribs, right edge of breastbone.\nV2: 4th space, left edge.\nV3: halfway between V2 and V4.\nV4: 5th space, middle of the collarbone line.\nV5: front fold of the armpit, level with V4.\nV6: middle of the armpit, level with V4.",
+          null
+        ],
+        [
+          "Pulse and heart sounds",
+          "## Where to feel a pulse\nNeck (carotid), wrist (radial), elbow (brachial), groin (femoral), top of foot (dorsalis pedis). Above the neck: carotid, facial or superficial temporal.\n## Normal rate\n60 to 100 beats per minute in a resting adult.\n## Describe it\nRate, rhythm, volume, character, state of the vessel wall, and any delay between the two sides.\n## Where to listen\nAortic valve: right of breastbone, 2nd space.\nPulmonary valve: left of breastbone, 2nd space.\nTricuspid valve: lower left edge of breastbone.\nMitral valve: 5th space, middle of collarbone line.",
+          null
+        ],
+        [
+          "Blood pressure",
+          "## What you need\nA sphygmomanometer (cuff and pressure gauge) and a stethoscope.\n## Reading\nThe first tapping sound is the systolic pressure. The point where sounds disappear is the diastolic pressure.\nNormal is about 120/80 mmHg.\n## Calculations\nPulse pressure = systolic minus diastolic.\nMean arterial pressure = diastolic plus one third of the pulse pressure.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What does the PR interval represent, and what is its normal length?",
+          "The time taken for the signal to pass from the atria to the ventricles. Normal is 0.12 to 0.20 seconds."
+        ],
+        [
+          "There are 23 small squares between two R waves. What is the heart rate?",
+          "1,500 divided by 23, which is about 65 beats per minute."
+        ],
+        [
+          "Which limbs form lead II?",
+          "Right arm and left leg."
+        ],
+        [
+          "Why is gel used during an ECG?",
+          "It lowers the resistance between skin and electrode, giving a clear tracing."
+        ],
+        [
+          "A blood pressure is 160/100 mmHg. What does it mean, and what are the pulse pressure and mean arterial pressure?",
+          "It is high (hypertension). Pulse pressure is 60 mmHg. Mean arterial pressure is 100 + 20 = 120 mmHg."
+        ],
+        [
+          "Which sounds mark systolic and diastolic pressure?",
+          "Systolic: the first tapping sound. Diastolic: when the sounds disappear."
+        ],
+        [
+          "What is an arrhythmia?",
+          "An abnormal heart rhythm: too fast, too slow or irregular."
+        ],
+        [
+          "Cardiac output is 5,250 mL per minute and heart rate is 75. What is the stroke volume?",
+          "Stroke volume = cardiac output divided by heart rate = 70 mL."
+        ],
+        [
+          "Name two things that affect pulse rate.",
+          "Any two of: exercise, age, emotion, fever, posture, drugs."
+        ]
+      ]
+    },
+    {
+      "n": "Lungs and breathing tests",
+      "g": "Physiology",
+      "i": "Spirometry and peak flow.",
+      "l": [
+        [
+          "Lung volumes",
+          "## What spirometry is\nA test that measures how much air you breathe in and out, and how fast.\n## Volumes\nTidal volume: a normal quiet breath, about 500 mL.\nInspiratory reserve volume: extra air you can breathe in, 2,500 to 3,000 mL.\nExpiratory reserve volume: extra air you can breathe out, 900 to 1,300 mL.\nResidual volume: air left after breathing out as hard as you can. A spirometer cannot measure it.\n## Capacities (two or more volumes added)\nVital capacity = tidal + inspiratory reserve + expiratory reserve.\nInspiratory capacity = tidal + inspiratory reserve.\nFunctional residual capacity = expiratory reserve + residual.\nTotal lung capacity = all four volumes.",
+          null
+        ],
+        [
+          "Forced breathing",
+          "## Terms\nFEV1: the volume forced out in the first second.\nFVC: the total volume forced out after a full breath in.\n## Reading the ratio (FEV1 divided by FVC)\nObstructive disease (asthma, COPD): the ratio is low, below about 70 to 75%. Air has trouble getting out.\nRestrictive disease (lung fibrosis, kyphoscoliosis): FVC is small but the ratio is normal or high. The lungs cannot expand fully.",
+          null
+        ],
+        [
+          "Peak flow meter",
+          "## What it measures\nPeak expiratory flow rate: how fast you can blow out, in litres per minute.\n## Steps\n1. Loosen tight clothing and stand up.\n2. Set the pointer to zero and hold the meter level.\n3. Breathe in fully and seal your lips round the mouthpiece.\n4. Blow out as hard and fast as you can.\n5. Repeat for three readings and take the best.\n## What affects it\nAge, sex, height and effort.\n## Severity, as a percentage of predicted (your synopsis)\nAbove 85%: normal. 65 to 85%: mild. 50 to 65%: moderate. Below 50%: severe.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "Name two lung volumes that a spirometer can measure.",
+          "Tidal volume and inspiratory reserve volume (expiratory reserve volume is also correct)."
+        ],
+        [
+          "Which lung volume cannot be measured by a simple spirometer?",
+          "Residual volume."
+        ],
+        [
+          "What makes up vital capacity?",
+          "Tidal volume plus inspiratory reserve volume plus expiratory reserve volume."
+        ],
+        [
+          "Tidal volume is 500 mL and inspiratory reserve volume is 3,300 mL. What is the inspiratory capacity?",
+          "3,800 mL."
+        ],
+        [
+          "An FEV1/FVC ratio is 55%. What does it show? Name two causes.",
+          "An obstructive defect. Asthma and COPD."
+        ],
+        [
+          "How does the ratio look in restrictive disease?",
+          "Normal or high, because both FEV1 and FVC are reduced."
+        ],
+        [
+          "Name two things that affect a peak flow result.",
+          "Effort and height (age, sex and technique are also correct)."
+        ]
+      ]
+    },
+    {
+      "n": "Urine and body fluids",
+      "g": "Physiology",
+      "i": "Specific gravity and urine volume.",
+      "l": [
+        [
+          "Specific gravity of urine",
+          "## What it means\nHow heavy urine is compared with the same volume of water. It shows how concentrated the urine is. Normal is about 1.003 to 1.030.\n## Method\nFloat a urinometer in the urine and read the scale.\n## Temperature correction\nAdd 0.001 for every 3 degrees above the temperature the urinometer was made for. Subtract 0.001 for every 3 degrees below.\nExample: made for 20 degrees, urine at 35 degrees. The difference is 15, so add 0.005.\n## Small samples\nIf there is too little urine to float the urinometer, add a known amount of distilled water.\nDilution factor = final volume divided by original urine volume. Multiply the figures after the decimal point by this factor.",
+          null
+        ],
+        [
+          "Urine volume",
+          "## Words to know\nNormal daily output is about 1 to 2 litres.\nOliguria: very little urine. Anuria: almost none. Polyuria: too much.\n## How urine is formed\nFiltration, reabsorption and secretion.\nNormal filtration rate of the kidneys (GFR) is about 125 mL per minute.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What is the normal specific gravity of urine?",
+          "About 1.003 to 1.030."
+        ],
+        [
+          "A urinometer made for 20 degrees reads urine at 35 degrees. What correction do you make?",
+          "Add 0.005."
+        ],
+        [
+          "What are oliguria, anuria and polyuria?",
+          "Too little urine, almost no urine, and too much urine."
+        ],
+        [
+          "What are the three processes of urine formation?",
+          "Filtration, reabsorption and secretion."
+        ],
+        [
+          "What is the normal glomerular filtration rate?",
+          "About 125 mL per minute."
+        ]
+      ]
+    },
+    {
+      "n": "Muscle, nerve and frog heart",
+      "g": "Physiology",
+      "i": "Muscle twitch, frog heart and gut muscle.",
+      "l": [
+        [
+          "The simple muscle twitch",
+          "## Three parts\nLatent period: from the stimulus until contraction starts (about 0.01 seconds).\nContraction period: the muscle shortens (about 0.04 seconds).\nRelaxation period: it returns to length (about 0.05 seconds).\n## Why there is a latent period\nThe signal travels down the nerve, crosses the nerve-muscle junction, spreads over the muscle and releases calcium.\n## Temperature\nWarmth makes the twitch faster and stronger. Cold slows it.",
+          null
+        ],
+        [
+          "Stimuli, tetanus and fatigue",
+          "## Strength of stimulus\nSubthreshold: too weak to respond. Threshold: the weakest that works. Maximal: gives the biggest response. Supramaximal: stronger still, with no bigger response.\n## Terms\nMotor unit: one nerve cell and all the muscle fibres it supplies.\nAll-or-none law: a fibre contracts fully or not at all.\nSummation: a second stimulus adds to the first contraction.\nTetanus: one smooth, sustained contraction from rapid stimuli.\nFatigue: weaker response after long use.\nBeneficial effect: the first few contractions get stronger.",
+          null
+        ],
+        [
+          "Frog heart",
+          "## Set-up\nPithing destroys the brain and spinal cord so the animal feels nothing and does not move. Frog Ringer solution keeps the tissue alive.\n## Key points\nThe sinus venosus is the pacemaker.\nStimulating the white crescent line stimulates vagal fibres, so the heart slows or stops.\nCardiac muscle has a long refractory period (a time when it cannot respond), so it cannot be tetanised.\nStannius ligature 1, between sinus and atria: atria and ventricle stop.\nStannius ligature 2, between atria and ventricle: the ventricle stops, like heart block.\n## Drugs\nAcetylcholine slows and weakens. Adrenaline speeds and strengthens. Atropine blocks acetylcholine. Extra calcium strengthens, and in excess stops the heart contracted. Extra potassium stops it relaxed.",
+          null
+        ],
+        [
+          "Intestinal smooth muscle",
+          "## Set-up\nA piece of rabbit intestine in Tyrode solution at 37 degrees (body temperature), with air bubbled through for oxygen. The rabbit is fasted so the gut is empty.\n## Drugs\nAcetylcholine, histamine and barium chloride cause contraction. Adrenaline causes relaxation. Atropine blocks acetylcholine.\n## Features\nIt contracts on its own, contracts slowly, can hold tension using little energy (latch mechanism), and cells pass signals through gap junctions.\n## Law of the intestine\nWhen food stretches the gut, the muscle behind it contracts and the muscle ahead relaxes.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "Name the three parts of a simple muscle twitch.",
+          "Latent period, contraction period and relaxation period."
+        ],
+        [
+          "Give two causes of the latent period.",
+          "Time for the signal to cross the nerve-muscle junction, and time to release calcium."
+        ],
+        [
+          "State the all-or-none law. How does it differ in skeletal and cardiac muscle?",
+          "A response is full or not at all. In skeletal muscle it applies to each fibre or motor unit; in cardiac muscle to the whole connected muscle mass."
+        ],
+        [
+          "Why can skeletal muscle be tetanised but cardiac muscle cannot?",
+          "Cardiac muscle has a long refractory period, so contractions cannot fuse."
+        ],
+        [
+          "What happens when the white crescent line of the frog heart is stimulated?",
+          "The heart slows or stops, because vagal fibres release acetylcholine."
+        ],
+        [
+          "What is pithing?",
+          "Destroying the brain and spinal cord so the frog feels nothing and does not move."
+        ],
+        [
+          "Which solution is used for intestinal smooth muscle, and at what temperature?",
+          "Tyrode solution at 37 degrees."
+        ],
+        [
+          "What effect do acetylcholine and adrenaline have on gut muscle?",
+          "Acetylcholine contracts it and adrenaline relaxes it."
+        ]
+      ]
+    },
+    {
+      "n": "Reflexes, sensation and coordination",
+      "g": "Physiology",
+      "i": "The nervous system examination.",
+      "l": [
+        [
+          "Reflexes",
+          "## What a reflex is\nAn automatic response. Its path is: receptor, sensory nerve, centre, motor nerve, effector (muscle or gland).\n## Deep (tendon) reflexes\nKnee: L2, L3, L4 (femoral nerve). Ankle: S1, S2. Biceps: musculocutaneous nerve. Triceps: radial nerve. Jaw: 5th cranial nerve.\n## Superficial reflexes\nAbdominal: T6 to T12. Cremasteric: L1, L2. Plantar: L5, S1. Anal: S3, S4.\nCorneal: in through cranial nerve 5, out through cranial nerve 7.\n## Babinski sign\nStroke the outer sole. The big toe goes up and the other toes fan out. In adults it means damage to the upper motor neurone (the pathway from the brain). It is normal in infants.\n## Reinforcement\nJendrassik manoeuvre: the person hooks the fingers together and pulls while you test a leg reflex. It makes a weak reflex easier to see.",
+          null
+        ],
+        [
+          "Sensation",
+          "## Touch, position and vibration\nCarried in the dorsal column. Test with eyes closed so the person cannot guess by looking.\nVibration: use a 128 Hz tuning fork on a bony point.\n## Pain and temperature\nCarried in the lateral spinothalamic tract. Use a pin, not a needle, and tubes of warm and cold water. Compare both sides.\n## Romberg test\nThe person stands with feet together, eyes open then closed. Steady with eyes open but swaying with them closed is positive: position sense is faulty.",
+          null
+        ],
+        [
+          "Coordination and gait",
+          "## Tests\nFinger to nose, heel down the shin, drawing circles, rapid turning of the hand, walking in a straight line.\n## What it means\nThese mainly test the cerebellum. Missing the target is past pointing. Failing at rapid alternating movements is dysdiadochokinesia.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "Which spinal segments control the knee jerk?",
+          "L2, L3 and L4."
+        ],
+        [
+          "What is a positive Babinski sign and what does it mean in an adult?",
+          "The big toe goes up and the others fan out. It means an upper motor neurone lesion."
+        ],
+        [
+          "A person sways only when the eyes are closed. Which test is this and what is faulty?",
+          "Romberg test. Position sense (dorsal column) is faulty."
+        ],
+        [
+          "Which pathway carries pain and temperature?",
+          "Lateral spinothalamic tract."
+        ],
+        [
+          "Which pathway carries vibration and position sense?",
+          "Dorsal column and medial lemniscus."
+        ],
+        [
+          "What is dysdiadochokinesia?",
+          "Inability to make rapid alternating movements, seen in cerebellar disease."
+        ],
+        [
+          "What is the Jendrassik manoeuvre?",
+          "Pulling hooked fingers apart to make a weak leg reflex stronger."
+        ]
+      ]
+    },
+    {
+      "n": "Eyes, ears and taste",
+      "g": "Physiology",
+      "i": "Vision, hearing and taste tests.",
+      "l": [
+        [
+          "Vision",
+          "## Distance vision\nUse Snellen's chart at 6 metres, one eye at a time. 6/18 means the person reads at 6 metres what a normal eye reads at 18 metres.\n## Near vision\nUse Jaeger's chart.\n## Colour vision\nUse Ishihara plates in good light. Red-green colour blindness is inherited as X-linked recessive, so it is commoner in males.\nProtan means red, deutan means green, tritan means blue. \"Anomaly\" is weakness; \"anopia\" is absence.\n## Visual field\nTest by confrontation or with a perimeter. Bitemporal hemianopia means loss of the outer half on both sides.\n## Pupil reflexes\nLight in one eye shrinks that pupil (direct) and the other one (consensual). In is cranial nerve 2, out is cranial nerve 3.\nLooking at a near object also shrinks the pupils (accommodation).\n## Lenses\nShort sight is corrected with a concave lens. Long sight with a convex lens.",
+          null
+        ],
+        [
+          "Hearing",
+          "## Rinne test\nPut a vibrating fork on the bone behind the ear, then near the ear canal. Normally air conduction is better than bone (called positive). Bone better than air (negative) means conductive deafness.\n## Weber test\nPut the fork in the middle of the forehead. Normally both sides hear equally. In conductive deafness it is louder in the bad ear. In nerve (sensorineural) deafness it is louder in the good ear.\n## Audiometry\nA graph of the quietest sound heard at each pitch. Normal is between minus 10 and 20 decibels. Right ear is marked with a red O, left with a blue X.",
+          null
+        ],
+        [
+          "Taste",
+          "## Method\nDry the tongue, apply sweet (sucrose), sour (acetic acid), salty (sodium chloride) and bitter (quinine) solutions. Use bitter last because it lingers.\n## Facts\nThe five tastes include umami. Cranial nerves 7, 9 and 10 carry taste. The old \"tongue map\" is doubted by newer research, but your synopsis still uses it: sweet at the tip, sour at the sides, bitter at the back.\nAgeusia: no taste. Hypogeusia: less taste. Dysgeusia: distorted taste.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What does a visual acuity of 6/18 mean?",
+          "The person reads at 6 metres what a normal eye reads at 18 metres."
+        ],
+        [
+          "Which test detects colour blindness, and how is the commonest type inherited?",
+          "Ishihara plates. Red-green colour blindness is X-linked recessive."
+        ],
+        [
+          "A person has conductive deafness in the right ear. What do Rinne and Weber show?",
+          "Rinne is negative on the right. Weber is louder in the right ear."
+        ],
+        [
+          "In nerve deafness on one side, where is the Weber sound heard?",
+          "In the good ear."
+        ],
+        [
+          "State two uses of a visual field chart.",
+          "To find loss of part of the field, and to locate or follow damage along the visual pathway, for example in glaucoma or pituitary tumour."
+        ],
+        [
+          "Which cranial nerves carry taste?",
+          "The 7th, 9th and 10th."
+        ],
+        [
+          "Name the two light reflexes.",
+          "Direct (same eye) and consensual (other eye)."
+        ]
+      ]
+    },
+    {
+      "n": "Total protein and lab basics",
+      "g": "Biochemistry",
+      "i": "Your protein and glucose lecture.",
+      "l": [
+        [
+          "Biuret method for total protein",
+          "## The idea\nIn alkaline solution, copper joins peptide bonds and turns purple. More protein gives a deeper colour.\n## Reagent\nCopper sulphate in alkali. Sodium potassium tartrate keeps the copper dissolved. Potassium iodide stops the copper being reduced by itself.\n## Reading\nAbout 540 to 546 nanometres.\n## What results mean\nLow protein: blood loss, nephrotic syndrome, severe burns, kwashiorkor.\nHigh protein: dehydration, multiple myeloma.\nThe albumin to globulin ratio changes in liver cirrhosis and kidney disease.",
+          null
+        ],
+        [
+          "Blank, standard and test",
+          "## Meaning\nBlank: no sample, used to set zero. Standard: known concentration. Test: the unknown.\n## Formula\nConcentration of test = optical density of test divided by optical density of standard, times concentration of standard.\n## Standard curve\nA graph of absorbance against several known concentrations. Read the unknown from the line.\n## Instruments\nA colorimeter uses filters and reads visible light. A spectrophotometer uses a prism and also reads ultraviolet light.",
+          null
+        ],
+        [
+          "Other ways to measure glucose",
+          "## Enzyme methods\nGlucose oxidase-peroxidase (read at 505 nanometres), hexokinase and glucose dehydrogenase (read at 340 nanometres).\n## Benedict's test\nReducing sugars turn blue copper into a brick-red solid when heated.\n## Fasting values\nNormal: 70 to 100 mg/dL. Pre-diabetes: 100 to 125. Diabetes: 126 or more.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What colour and wavelength are used in the Biuret method?",
+          "Purple, read at about 540 to 546 nanometres."
+        ],
+        [
+          "Why is sodium potassium tartrate in Biuret reagent?",
+          "It stops the copper from settling out as copper hydroxide."
+        ],
+        [
+          "Name two causes of low blood protein.",
+          "Nephrotic syndrome and severe burns (blood loss or kwashiorkor are also correct)."
+        ],
+        [
+          "What is the blank for?",
+          "To set the instrument to zero and remove the effect of the reagent colour."
+        ],
+        [
+          "How does a spectrophotometer differ from a colorimeter?",
+          "It uses a prism instead of filters and can also read ultraviolet light."
+        ],
+        [
+          "Name an enzyme method for measuring blood glucose.",
+          "Glucose oxidase-peroxidase (hexokinase and glucose dehydrogenase are also correct)."
+        ]
+      ]
+    },
+    {
+      "n": "Breathing movements and exercise",
+      "g": "Physiology",
+      "i": "Stethography, breath holding and exercise.",
+      "l": [
+        [
+          "Stethography",
+          "## What it is\nRecording the movements of breathing. The instrument is a stethograph; the recording is a stethogram.\n## Where and how\nTie it at the 4th space between the ribs, where the chest moves most, with the person sitting upright. Record normal breathing before and after each activity.",
+          null
+        ],
+        [
+          "Breath holding and hyperventilation",
+          "## Breaking point\nThe moment you can no longer hold your breath. Mainly because carbon dioxide builds up; low oxygen also helps.\n## Holding longer\nBreathe deeply and fast first (this lowers carbon dioxide), or breathe pure oxygen.\n## After hyperventilating\nBreathing stops briefly because carbon dioxide has been washed out, then starts again as it rises.\n## Deglutition apnoea\nBreathing stops for a moment during swallowing, so food does not enter the airway.\n## Valsalva manoeuvre\nBreathing out hard against a closed voice box, as in straining.",
+          null
+        ],
+        [
+          "Words and exercise",
+          "## Breathing words\nEupnoea: normal. Apnoea: stopped. Tachypnoea: fast. Bradypnoea: slow. Hyperpnoea: more air moved. Hypoxia: too little oxygen in tissues.\n## Exercise\nBreathing gets deeper and faster. It stays raised afterwards to repay the oxygen debt and clear lactic acid.\n## Cheyne-Stokes breathing\nBreaths grow deeper, then shallower, then stop, in a repeating cycle. It is a sign of illness such as heart failure or brain damage.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What is stethography?",
+          "Recording of breathing movements."
+        ],
+        [
+          "Why is the stethograph tied at the 4th intercostal space?",
+          "Chest movement is greatest there."
+        ],
+        [
+          "What is the breaking point in breath holding?",
+          "The point where you must breathe, mainly because carbon dioxide has built up."
+        ],
+        [
+          "Name two ways to hold the breath longer.",
+          "Hyperventilate first, or breathe pure oxygen first."
+        ],
+        [
+          "What is deglutition apnoea and why does it matter?",
+          "A pause in breathing during swallowing. It stops food entering the airway."
+        ],
+        [
+          "What is the Valsalva manoeuvre?",
+          "Forced breathing out against a closed glottis."
+        ],
+        [
+          "Why does breathing stay fast after exercise?",
+          "To repay the oxygen debt and deal with lactic acid."
+        ]
+      ]
+    },
+    {
+      "n": "Pregnancy test and semen analysis",
+      "g": "Physiology",
+      "i": "From your question compendium.",
+      "l": [
+        [
+          "Pregnancy test",
+          "## The idea\nThe test detects human chorionic gonadotrophin (hCG), a hormone from the placenta, in urine or blood using antibodies.\n## Why antibody tests replaced animal tests\nThey are faster, cheaper, more sensitive and need no animals.\n## What hCG does\nIt keeps the corpus luteum alive so that progesterone continues to be made.",
+          null
+        ],
+        [
+          "Semen analysis",
+          "## Collection\nAfter 2 to 7 days without ejaculation (your compendium says 48 hours).\n## Timing\nLet the semen turn liquid (about 20 to 30 minutes), then examine it soon, ideally within an hour. Sperm lose movement with time.\n## What is checked\nVolume, sperm count, movement and shape.\n## Normal count\nYour compendium gives 15 to 200 million per millilitre. A low count is oligospermia.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "Which hormone does a pregnancy test detect?",
+          "Human chorionic gonadotrophin (hCG)."
+        ],
+        [
+          "What is the main function of hCG?",
+          "It keeps the corpus luteum alive to go on making progesterone."
+        ],
+        [
+          "Why are immunological tests preferred to animal tests?",
+          "They are quicker, more sensitive, cheaper and need no animals."
+        ],
+        [
+          "Why is semen examined soon after collection?",
+          "Sperm lose movement and viability with time."
+        ],
+        [
+          "What is oligospermia?",
+          "A low sperm count."
+        ],
+        [
+          "When is a couple considered infertile?",
+          "No pregnancy after 12 months of regular unprotected intercourse."
+        ]
+      ]
+    },
+    {
+      "n": "Past paper questions",
+      "g": "Physiology",
+      "i": "From your scanned past papers. Answers are mine; some handwritten ones on the scans are wrong.",
+      "l": [
+        [
+          "University of Jos 2025: name cells A to D",
+          "A: basophil (large dark granules, bent nucleus).\nB: lymphocyte (large round nucleus, little cytoplasm).\nC: red blood cells (small discs, no nucleus).\nD: eosinophil (two-lobed nucleus, orange-pink granules).",
+          14
+        ],
+        [
+          "Jos 2025: physiological solutions",
+          "## Turk's fluid\nGlacial acetic acid bursts red cells, gentian violet stains white cells, distilled water.\n## Hayem's fluid\nSodium chloride, sodium sulphate, mercuric chloride, distilled water.\n## Frog Ringer\nSodium chloride, potassium chloride, calcium chloride, sodium bicarbonate, water.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "Haemoglobin is 8 g/100 mL and packed cell volume is 30%. What is the mean cell haemoglobin concentration?",
+          "8 divided by 30, times 100 = 26.7 g/dL."
+        ],
+        [
+          "Which agglutinogen (antigen) is found in blood group A?",
+          "The A antigen. (Anti-A is wrong: that is an antibody.)"
+        ],
+        [
+          "Which agglutinins (antibodies) are found in blood group O?",
+          "Anti-A and anti-B."
+        ],
+        [
+          "Calculate the mean arterial pressure for 130/80 mmHg.",
+          "80 + one third of 50 = about 97 mmHg."
+        ],
+        [
+          "What is vital capacity?",
+          "The most air you can breathe out after breathing in fully, about 4 to 5 litres."
+        ],
+        [
+          "What is haematuria?",
+          "Blood in the urine."
+        ],
+        [
+          "Name three procoagulants (things that help clotting).",
+          "Thrombin, thromboplastin and calcium (vitamin K helps the liver make clotting factors)."
+        ],
+        [
+          "What is the main function of eosinophils?",
+          "Fighting parasitic worms and taking part in allergic reactions."
+        ],
+        [
+          "Name four anticoagulants.",
+          "Heparin, EDTA, sodium citrate and oxalate."
+        ],
+        [
+          "How do granulocytes differ from agranulocytes?",
+          "Granulocytes (neutrophils, eosinophils, basophils) have visible granules and lobed nuclei. Agranulocytes (lymphocytes, monocytes) have no obvious granules and an unlobed nucleus."
+        ],
+        [
+          "Which saline strengths are normal for mammals and for amphibians?",
+          "Mammals 0.9%. Amphibians about 0.6 to 0.7%."
+        ],
+        [
+          "What are haemolysins? Give two examples.",
+          "Substances that burst red cells, such as snake venom and saponin."
+        ],
+        [
+          "Which reagents are used for prothrombin time?",
+          "Citrated plasma, thromboplastin and calcium chloride, warmed in a water bath."
+        ],
+        [
+          "Differentiate tetanus from fatigue.",
+          "Tetanus: a sustained contraction from rapid stimuli. Fatigue: weaker contraction after long stimulation; it recovers with rest."
+        ],
+        [
+          "Compare short sight and long sight.",
+          "Short sight (myopia): image falls in front of the retina, corrected with a concave lens. Long sight (hypermetropia): image falls behind it, corrected with a convex lens."
+        ]
+      ]
+    },
+    {
+      "n": "More blood tests and questions",
+      "g": "Physiology",
+      "i": "Extra tests from your compendium and older question sheets.",
+      "l": [
+        [
+          "Reticulocyte count",
+          "## What it is\nReticulocytes are young red cells. Counting them shows how actively the bone marrow is making blood.\n## Method\nMix blood with a living-cell stain such as brilliant cresyl blue, wait, make a thin film and count reticulocytes among red cells.\n## Normal\nAbout 0.5 to 2% in adults. It rises after bleeding, or when treatment for anaemia starts working.",
+          null
+        ],
+        [
+          "Sickling test",
+          "## What it is\nA test for sickle haemoglobin.\n## Method\nMix a drop of blood with fresh 2% sodium metabisulphite, cover, seal and look under the microscope.\n## Result\nSickle-shaped cells mean sickle haemoglobin is present. It cannot tell a carrier from a person with sickle cell disease; electrophoresis does that.",
+          null
+        ],
+        [
+          "Arneth count",
+          "## What it is\nNeutrophils are grouped by the number of lobes in the nucleus, from one to five or more.\n## Meaning\nMore young cells with few lobes is a shift to the left, as in infection. More cells with many lobes is a shift to the right, as in vitamin B12 or folate deficiency.",
+          null
+        ],
+        [
+          "Red cell formation and anaemia",
+          "## Where red cells are made\nBefore birth: yolk sac, then liver and spleen, then bone marrow. After birth: red bone marrow.\n## Main controller\nThe hormone erythropoietin, released mainly by the kidneys when oxygen is low.\n## Causes of anaemia\nBlood loss, red cells being destroyed, or too few being made (for example low iron).",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What is a haemolysin? Give examples.",
+          "A substance that bursts red cells. Examples are saponin, chloroform, ether and urea."
+        ],
+        [
+          "Name some substances that stop blood clotting.",
+          "Heparin, EDTA, sodium citrate and oxalates work in a tube. Warfarin works only inside the body."
+        ],
+        [
+          "Name three substances that help blood to clot (procoagulants).",
+          "Thrombin, thromboplastin and some snake venoms."
+        ],
+        [
+          "What is added to plasma to measure the prothrombin time?",
+          "Thromboplastin and calcium, added to citrated plasma kept at 37 degrees Celsius."
+        ],
+        [
+          "What do eosinophils do?",
+          "They fight parasitic worms and take part in allergic reactions."
+        ],
+        [
+          "What is haematuria?",
+          "Blood in the urine."
+        ],
+        [
+          "What is the glomerular filtration rate, and what is normal?",
+          "The volume of fluid the kidneys filter each minute. Normal is about 125 mL per minute."
+        ],
+        [
+          "What is the colour index of blood?",
+          "The haemoglobin percentage divided by the red cell count percentage. Normal is about 0.85 to 1.15."
+        ]
+      ]
+    },
+    {
+      "n": "Muscle laboratory equipment",
+      "g": "Physiology",
+      "i": "The recording equipment used in the frog experiments.",
+      "l": [
+        [
+          "Equipment",
+          "## Kymograph\nA rotating drum that records muscle movement as a trace.\n## Stimulator\nGives electric shocks of chosen strength and frequency.\n## Beneficial effect (staircase)\nWhen equal stimuli follow one another, the first few contractions get steadily taller, because warmth and extra calcium help the muscle.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What is a kymograph used for?",
+          "To record muscle contraction on a rotating drum."
+        ],
+        [
+          "What is the beneficial effect in muscle?",
+          "A step-by-step rise in the height of the first few contractions when equal stimuli are repeated."
+        ]
+      ]
+    },
+    {
+      "n": "More biochemistry experiments",
+      "g": "Biochemistry",
+      "i": "Experiments from your manual that were missing.",
+      "l": [
+        [
+          "Precipitating proteins",
+          "## The idea\nProteins come out of solution when their water covering or charge is removed.\n## Ways to do it\nStrong salt (ammonium sulphate), heavy metals, strong acids, alcohol or heat.\n## Isoelectric point\nThe pH at which a protein has no overall charge. It is least soluble there, so it settles out most easily.",
+          null
+        ],
+        [
+          "Osazone test",
+          "## What it is\nSugars heated with phenylhydrazine form yellow crystals.\n## Why it helps\nCrystal shape identifies the sugar: glucose gives needles in bundles, maltose a sunflower shape, and lactose a powder-puff shape.",
+          null
+        ],
+        [
+          "Making a buffer",
+          "## Method\nMix a weak acid with its salt in a chosen ratio, then check with a pH meter.\n## Formula\npH = pKa + log (salt ÷ acid). Equal amounts give a pH equal to the pKa.",
+          null
+        ],
+        [
+          "Titratable acidity of urine",
+          "## What it is\nThe amount of alkali needed to bring urine back to pH 7.4.\n## Method\nTitrate urine with 0.1 normal sodium hydroxide, using phenolphthalein, until a faint lasting pink appears.",
+          null
+        ],
+        [
+          "Fats: soap formation and acid value",
+          "## Saponification\nHeating fat with alkali gives soap and glycerol.\n## Acid value\nThe milligrams of potassium hydroxide needed to neutralise the free fatty acids in 1 gram of fat. A high value suggests spoiled fat.\n## Iodine number\nThe grams of iodine taken up by 100 grams of fat. A higher number means more unsaturated fat.",
+          null
+        ],
+        [
+          "Kidney clearance tests",
+          "## Formula\nClearance = urine concentration × urine volume per minute ÷ plasma concentration.\n## Creatinine clearance\nEstimates the filtration rate of the kidneys. Normal is roughly 90 to 130 mL per minute.\n## Urea clearance\nNormal is about 75 mL per minute when urine flow is above 2 mL per minute.",
+          null
+        ]
+      ],
+      "q": [
+        [
+          "What is the isoelectric point of a protein?",
+          "The pH where it has no overall charge and is least soluble."
+        ],
+        [
+          "Name three things that precipitate proteins.",
+          "Strong salt, heavy metals and strong acids. Alcohol and heat also do."
+        ],
+        [
+          "What does the osazone test show?",
+          "The shape of the yellow crystals helps identify the sugar."
+        ],
+        [
+          "What is saponification?",
+          "Breaking down fat with alkali to give soap and glycerol."
+        ],
+        [
+          "What does a high acid value of a fat mean?",
+          "There are many free fatty acids, so the fat is likely spoiled."
+        ],
+        [
+          "What does the iodine number measure?",
+          "How unsaturated a fat is."
+        ],
+        [
+          "What is the titratable acidity of urine?",
+          "The alkali needed to bring urine back to pH 7.4."
+        ],
+        [
+          "Why is creatinine clearance measured?",
+          "To estimate how well the kidneys filter."
+        ]
+      ]
+    }
+  ]
+}

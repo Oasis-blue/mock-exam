@@ -1,0 +1,955 @@
+{
+  "schemaVersion": 1,
+  "source": "practical-prep-final (2).html",
+  "description": "Exact original JPEG payloads extracted from embedded JavaScript arrays. Source traceability is retained; verify visual labels against source arrays before changing references.",
+  "images": [
+    {
+      "file": "image-001.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3794,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-002.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 103614,
+      "followingSource": ", \"Hyaline cartilage\", \"Cell nests in lacunae, glassy matrix\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Oz"
+    },
+    {
+      "file": "image-003.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 140153,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-004.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 246593,
+      "followingSource": ", \"Lymph node\", \"Cortical nodules, subcapsular sinus, medullary cords\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoO"
+    },
+    {
+      "file": "image-005.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 279609,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-006.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 372057,
+      "followingSource": ", \"Cardiac muscle\", \"Branching, central nucleus, intercalated discs\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs"
+    },
+    {
+      "file": "image-007.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 403679,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-008.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 519051,
+      "followingSource": ", \"Spleen\", \"White pulp with central artery, red pulp\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7O"
+    },
+    {
+      "file": "image-009.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 556947,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-010.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 661471,
+      "followingSource": ", \"Liver\", \"Hepatocyte cords, sinusoids, central vein\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7O"
+    },
+    {
+      "file": "image-011.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 704495,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-012.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 807375,
+      "followingSource": ", \"Optic nerve\", \"Meninges and central retinal vessels\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7"
+    },
+    {
+      "file": "image-013.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 861940,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-014.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 977116,
+      "followingSource": ", \"Thyroid gland\", \"Follicles filled with colloid\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7O"
+    },
+    {
+      "file": "image-015.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1019332,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-016.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1125116,
+      "followingSource": ", \"Smooth muscle\", \"Spindle cells, no striations\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7Oz"
+    },
+    {
+      "file": "image-017.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1154639,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-018.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1272063,
+      "followingSource": ", \"Elastic artery\", \"Thick media full of elastic fibres\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs"
+    },
+    {
+      "file": "image-019.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1302017,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-020.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1396517,
+      "followingSource": ", \"Trachea\", \"Ciliated pseudostratified lining, C cartilage\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs"
+    },
+    {
+      "file": "image-021.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1434543,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-022.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1531399,
+      "followingSource": ", \"Thin skin\", \"Hair follicles and sebaceous glands\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs"
+    },
+    {
+      "file": "image-023.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1562373,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-024.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1666273,
+      "followingSource": ", \"Lung\", \"Alveoli, bronchioles, cartilage plates\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7O"
+    },
+    {
+      "file": "image-025.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1708033,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-026.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1780313,
+      "followingSource": ", \"Thick skin\", \"Very thick corneum, no hair\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7Ozs7Oz"
+    },
+    {
+      "file": "image-027.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1804072,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-028.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1880516,
+      "followingSource": ", \"Oesophagus\", \"Stratified squamous lining, submucosal glands\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7"
+    },
+    {
+      "file": "image-029.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 1911445,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-030.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2016921,
+      "followingSource": ", \"Renal medulla\", \"Tubules and collecting ducts, no glomeruli\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7"
+    },
+    {
+      "file": "image-031.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2055334,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-032.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2153422,
+      "followingSource": ", \"Renal cortex\", \"Glomerulus with Bowman capsule\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7O"
+    },
+    {
+      "file": "image-033.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2186558,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-034.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2308746,
+      "followingSource": ", \"Stomach fundus\", \"Gastric pits, parietal and chief cells\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs"
+    },
+    {
+      "file": "image-035.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2360888,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-036.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2483912,
+      "followingSource": ", \"Colon\", \"No villi, many goblet cells, taenia coli\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Oz"
+    },
+    {
+      "file": "image-037.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2524459,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-038.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2618803,
+      "followingSource": ", \"Duodenum\", \"Brunner glands in submucosa\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7"
+    },
+    {
+      "file": "image-039.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2658880,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-040.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2767968,
+      "followingSource": ", \"Jejunum\", \"Tall slender villi, no Brunner glands or Peyer patches\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOz"
+    },
+    {
+      "file": "image-041.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2813419,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-042.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2899643,
+      "followingSource": ", \"Ileum\", \"Peyer patches\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7O"
+    },
+    {
+      "file": "image-043.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 2932655,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-044.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3066087,
+      "followingSource": ", \"Ovary\", \"Follicles in cortex, vascular medulla\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7O"
+    },
+    {
+      "file": "image-045.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3098535,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-046.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3218067,
+      "followingSource": ", \"Uterus, proliferative\", \"Straight tubular glands\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs"
+    },
+    {
+      "file": "image-047.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3251417,
+      "followingSource": ", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARC"
+    },
+    {
+      "file": "image-048.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3347545,
+      "followingSource": ", \"Uterus, secretory\", \"Tortuous saw-tooth glands\"]],K=[],D=[{\"n\": \"Blood\", \"i\": \"Ten practicals, each in the same order. Open one, cover it, then say it back.\", \"q\": [[\"Give two precautions to take when measuring bleedi"
+    },
+    {
+      "file": "image-049.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3414351,
+      "followingSource": ", \"Red cell pipette\", \"Dilutes blood 1 in 200 for red cell count\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nz"
+    },
+    {
+      "file": "image-050.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3443590,
+      "followingSource": ", \"Haemocytometer\", \"Counts blood cells\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc"
+    },
+    {
+      "file": "image-051.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3461912,
+      "followingSource": ", \"White cell pipette\", \"Dilutes blood 1 in 20\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3"
+    },
+    {
+      "file": "image-052.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3473309,
+      "followingSource": ", \"Staining rack\", \"Holds slides while staining\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc"
+    },
+    {
+      "file": "image-053.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3506171,
+      "followingSource": ", \"Immersion oil\", \"Improves resolution with the 100x lens\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3"
+    },
+    {
+      "file": "image-054.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3512804,
+      "followingSource": ", \"Microhaematocrit reader\", \"Reads PCV\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc"
+    },
+    {
+      "file": "image-055.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3555022,
+      "followingSource": ", \"Spirit lamp\", \"Heat source, e.g. sealing capillary tubes\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc"
+    },
+    {
+      "file": "image-056.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3576032,
+      "followingSource": ", \"Westergren stand\", \"Holds ESR tubes upright\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3"
+    },
+    {
+      "file": "image-057.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3595389,
+      "followingSource": ", \"Westergren tube\", \"Measures ESR\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3"
+    },
+    {
+      "file": "image-058.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3666642,
+      "followingSource": ", \"Bench centrifuge\", \"Separates cells from plasma\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3"
+    },
+    {
+      "file": "image-059.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3697311,
+      "followingSource": ", \"Neutrophil\", \"Multilobed nucleus, fine granules; fights bacteria\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc"
+    },
+    {
+      "file": "image-060.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3700929,
+      "followingSource": ", \"Eosinophil\", \"Two lobes, orange-red granules; allergy and parasites\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8l"
+    },
+    {
+      "file": "image-061.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3705894,
+      "followingSource": ", \"Basophil\", \"Dark blue granules hide the nucleus; releases histamine\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8l"
+    },
+    {
+      "file": "image-062.jpg",
+      "sourceDeclaration": "H",
+      "sourceOffset": 3710543,
+      "followingSource": ", \"Monocyte\", \"Large, kidney-shaped nucleus; phagocyte\"]],m=document.getElementById('m');let S={};try{S=JSON.parse(localStorage.pp||'{}')}catch(e){} const I=['M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z','M3 12h4l2-6 4"
+    },
+    {
+      "file": "image-063.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 3727239,
+      "followingSource": ", \"Which joint surface is numbered 3?\", \"Glenoid cavity of the scapula.\", \"Which bone joins with it?\", \"Humerus (its head).\", \"The glenoid is the shallow, pear-shaped socket on the outer corner of the scapula.\"], [\"/9j/4"
+    },
+    {
+      "file": "image-064.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 3749611,
+      "followingSource": ", \"What is the ring shown by the arrow?\", \"Glenoid labrum.\", \"Give one function of it.\", \"It deepens the socket, which makes the shoulder more stable.\", \"It is a rim of fibrocartilage around the edge of the glenoid cavit"
+    },
+    {
+      "file": "image-065.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 3783356,
+      "followingSource": ", \"Which group of muscles is coloured red?\", \"Dorsal interossei of the hand.\", \"Apart from bending, what do they mainly do at the knuckle joints?\", \"Abduction: they spread the fingers apart.\", \"Memory aid: DAB means Dors"
+    },
+    {
+      "file": "image-066.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 3819334,
+      "followingSource": ", \"Which clinical test is shown?\", \"Froment's test.\", \"Which nerve is being tested?\", \"Ulnar nerve.\", \"The ulnar nerve supplies adductor pollicis. If it is weak, the patient bends the tip of the thumb to grip the paper.\""
+    },
+    {
+      "file": "image-067.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 3857936,
+      "followingSource": ", \"Which muscle is shown by the arrow?\", \"Gluteus medius.\", \"Which nerve moves it?\", \"Superior gluteal nerve.\", \"It runs from the outer surface of the ilium to the greater trochanter. It keeps the pelvis level when you s"
+    },
+    {
+      "file": "image-068.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 3895643,
+      "followingSource": ", \"In which quarter of the buttock is the needle?\", \"Upper outer (superolateral) quadrant.\", \"Which large nerve can be injured lower down and towards the middle?\", \"Sciatic nerve.\", \"The upper outer quarter is well away"
+    },
+    {
+      "file": "image-069.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 3938613,
+      "followingSource": ", \"Which heart chamber is shown by the arrow?\", \"Right ventricle.\", \"Name one special feature inside it.\", \"Moderator band (septomarginal trabecula).\", \"The right ventricle forms most of the front of the heart. It also h"
+    },
+    {
+      "file": "image-070.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 3978677,
+      "followingSource": ", \"What is the dome-shaped structure on this chest X-ray?\", \"Diaphragm (the right dome).\", \"Which nerve supplies its muscle?\", \"Phrenic nerve (C3, C4 and C5).\", \"The right dome sits higher than the left because the liver"
+    },
+    {
+      "file": "image-071.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4023629,
+      "followingSource": ", \"Which blue vessel at the root of the lung is shown?\", \"Pulmonary artery.\", \"Does it carry blood rich or poor in oxygen in an adult?\", \"Poor in oxygen (deoxygenated).\", \"An artery carries blood away from the heart. Thi"
+    },
+    {
+      "file": "image-072.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4104765,
+      "followingSource": ", \"What is the pale blue sac?\", \"Gallbladder.\", \"Which duct leaves its neck?\", \"Cystic duct.\", \"The cystic duct joins the common hepatic duct to form the bile duct.\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBw"
+    },
+    {
+      "file": "image-073.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4120204,
+      "followingSource": ", \"Which deep fissure in the middle is shown?\", \"Longitudinal cerebral fissure.\", \"Which fold of dura mater sits inside it?\", \"Falx cerebri.\", \"The fissure separates the two cerebral hemispheres.\"], [\"/9j/4AAQSkZJRgABAQA"
+    },
+    {
+      "file": "image-074.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4198366,
+      "followingSource": ", \"Which cavity is shown by the arrow?\", \"Anterior (frontal) horn of the lateral ventricle.\", \"Through which opening does it join the third ventricle?\", \"Interventricular foramen (foramen of Monro).\", \"The lateral ventri"
+    },
+    {
+      "file": "image-075.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4234883,
+      "followingSource": ", \"Which whole brain structure is shown?\", \"Cerebellum.\", \"What joins its two halves in the middle?\", \"Vermis.\", \"Its many narrow, parallel folds (folia) identify it.\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYI"
+    },
+    {
+      "file": "image-076.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4303804,
+      "followingSource": ", \"Which tissue is shown?\", \"Cerebellum (cerebellar cortex).\", \"What is the dark layer shown by the arrow?\", \"Granular cell layer.\", \"From outside to inside the layers are: molecular (pale), Purkinje cells, then granular"
+    },
+    {
+      "file": "image-077.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4416143,
+      "followingSource": ", \"Which part of the gut is this?\", \"Duodenum.\", \"Which feature under the mucosa shows this?\", \"Brunner's glands in the submucosa.\", \"Brunner's glands release alkaline mucus that protects against stomach acid.\"], [\"/9j/4"
+    },
+    {
+      "file": "image-078.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4504847,
+      "followingSource": ", \"Which part of the gut is this?\", \"Ileum.\", \"What are the grouped lymph tissues in the wall called?\", \"Peyer's patches.\", \"Peyer's patches are the clearest sign of the ileum.\"], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQ"
+    },
+    {
+      "file": "image-079.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4585022,
+      "followingSource": ", \"Which organ is cut across here?\", \"Appendix.\", \"Give one feature that tells it apart from colon.\", \"A ring of many lymphoid follicles all around the wall.\", \"The appendix also has a complete outer lengthwise muscle la"
+    },
+    {
+      "file": "image-080.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4651773,
+      "followingSource": ", \"Which bone is coloured green?\", \"Temporal bone.\", \"Name one of its processes.\", \"Mastoid process (styloid and zygomatic processes are also correct).\", \"It lies at the side and base of the skull, around the ear.\"], [\"/"
+    },
+    {
+      "file": "image-081.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4683189,
+      "followingSource": ", \"Which yellow nerve is shown by the arrow?\", \"Left recurrent laryngeal nerve.\", \"Which muscle of the voice box does it NOT supply?\", \"Cricothyroid.\", \"Cricothyroid is supplied by the external branch of the superior lar"
+    },
+    {
+      "file": "image-082.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4709029,
+      "followingSource": ", \"Which small gland on the back of the thyroid is shown? Be exact.\", \"Inferior parathyroid gland.\", \"From which pharyngeal pouch does it develop?\", \"Third pouch.\", \"The superior parathyroids come from the fourth pouch."
+    },
+    {
+      "file": "image-083.jpg",
+      "sourceDeclaration": "AN",
+      "sourceOffset": 4733851,
+      "followingSource": ", \"Which nerve supplies the skin of the red area shown by the arrow?\", \"Superficial branch of the radial nerve.\", \"Which nerves supply the yellow and purple areas?\", \"Yellow: median nerve. Purple: ulnar nerve.\", \"On the"
+    },
+    {
+      "file": "image-084.jpg",
+      "sourceDeclaration": "PQ",
+      "sourceOffset": 4828195,
+      "followingSource": ",'Cells A to D','A basophil, B lymphocyte, C red cells, D eosinophil'])-1;D.push(PQ)} home() {const P={\"Biochemistry\": {\"i\": \"Past paper questions on solutions, pH, sugars and calculations.\", \"l\": [[\"Working out a concen"
+    },
+    {
+      "file": "image-085.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 4885560,
+      "followingSource": ", \"Red cell pipette\", \"Red bead, marks 0.5 and 101. Dilutes blood 1 in 200.\", null, 0], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg"
+    },
+    {
+      "file": "image-086.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 4935151,
+      "followingSource": ", \"White cell pipette\", \"White bead, marks 0.5 and 11. Dilutes blood 1 in 20.\", null, 3], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoK"
+    },
+    {
+      "file": "image-087.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 4957144,
+      "followingSource": ", \"Counting chamber (Neubauer)\", \"Ruled glass slide used to count blood cells.\", null, 1], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQo"
+    },
+    {
+      "file": "image-088.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 4988518,
+      "followingSource": ", \"Red cell diluting fluid (Hayem)\", \"Keeps red cells whole and apart.\", null, 2], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRo"
+    },
+    {
+      "file": "image-089.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5026048,
+      "followingSource": ", \"White cell diluting fluid (Turk)\", \"Bursts red cells and stains white cell nuclei.\", null, 4], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/"
+    },
+    {
+      "file": "image-090.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5064465,
+      "followingSource": ", \"Staining rack\", \"Holds slides level over a sink while they are stained.\", null, 5], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0"
+    },
+    {
+      "file": "image-091.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5121291,
+      "followingSource": ", \"Leishman stain\", \"Stains a blood film to show the white cells.\", null, 6], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3"
+    },
+    {
+      "file": "image-092.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5169268,
+      "followingSource": ", \"Immersion oil\", \"Used with the 100 times lens for a clearer view.\", null, 7], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPD"
+    },
+    {
+      "file": "image-093.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5204140,
+      "followingSource": ", \"Immersion oil, dropper bottle\", \"Used with the 100 times lens for a clearer view.\", null, 8], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2"
+    },
+    {
+      "file": "image-094.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5210860,
+      "followingSource": ", \"Microhaematocrit reader\", \"Reads the packed cell volume.\", null, 18], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lN"
+    },
+    {
+      "file": "image-095.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5292032,
+      "followingSource": ", \"Heparinised capillary tube\", \"Holds blood for packed cell volume; heparin stops clotting.\", null, 19], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84"
+    },
+    {
+      "file": "image-096.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5328729,
+      "followingSource": ", \"Microhaematocrit centrifuge\", \"Spins capillary tubes to pack the red cells.\", null, 20], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQ"
+    },
+    {
+      "file": "image-097.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5388004,
+      "followingSource": ", \"Spirit lamp\", \"A small flame, for example to seal tubes.\", null, 21], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lN"
+    },
+    {
+      "file": "image-098.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5425812,
+      "followingSource": ", \"Haemoglobin meter (haemoglobinometer)\", \"Measures the haemoglobin concentration.\", null, 22], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2"
+    },
+    {
+      "file": "image-099.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5470836,
+      "followingSource": ", \"Haemolysing rod\", \"Stirs blood to burst the red cells before measuring haemoglobin.\", null, 23], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Oj"
+    },
+    {
+      "file": "image-100.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5488251,
+      "followingSource": ", \"Westergren stand\", \"Holds the sedimentation rate tubes upright.\", null, 24], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDx"
+    },
+    {
+      "file": "image-101.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5523454,
+      "followingSource": ", \"Westergren tube\", \"Long narrow tube for the sedimentation rate.\", null, 25], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDx"
+    },
+    {
+      "file": "image-102.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5668893,
+      "followingSource": ", \"Bench centrifuge\", \"Separates cells from plasma or serum.\", null, 26], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8l"
+    },
+    {
+      "file": "image-103.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5721414,
+      "followingSource": ", \"Adam's slide\", \"A marked slide; your practical slides list it for blood testing.\", null, 27], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2"
+    },
+    {
+      "file": "image-104.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5834698,
+      "followingSource": ", \"White tile\", \"Where drops are mixed for blood grouping.\", null, 28], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNz"
+    },
+    {
+      "file": "image-105.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5895737,
+      "followingSource": ", \"Anti-A serum (blue)\", \"Clumps cells that carry the A antigen.\", null, 29], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3"
+    },
+    {
+      "file": "image-106.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 5955298,
+      "followingSource": ", \"Anti-B serum (yellow)\", \"Clumps cells that carry the B antigen.\", null, 30], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDx"
+    },
+    {
+      "file": "image-107.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6043441,
+      "followingSource": ", \"Anti-D serum (colourless)\", \"Clumps Rhesus positive cells.\", null, 31], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8"
+    },
+    {
+      "file": "image-108.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6116855,
+      "followingSource": ", \"Spun capillary tube\", \"Top: plasma. Thin middle layer: white cells and platelets. Bottom: red cells.\", null, 46]]], [\"Blood cells\", [[\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKD"
+    },
+    {
+      "file": "image-109.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6124814,
+      "followingSource": ", \"Neutrophil\", \"Nucleus of several lobes, fine pale granules. Fights bacteria.\", null, 9], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQ"
+    },
+    {
+      "file": "image-110.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6144029,
+      "followingSource": ", \"Neutrophils, lower power\", \"Lobed nuclei. Fight bacteria.\", null, 10], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8l"
+    },
+    {
+      "file": "image-111.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6147706,
+      "followingSource": ", \"Eosinophil (with a neutrophil)\", \"Large orange-red granules, two lobes. Allergy and worms.\", null, 11], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD8"
+    },
+    {
+      "file": "image-112.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6169552,
+      "followingSource": ", \"Eosinophil, lower power\", \"Orange-red granules.\", null, 12], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nz"
+    },
+    {
+      "file": "image-113.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6174643,
+      "followingSource": ", \"Basophil\", \"Large dark purple granules hiding the nucleus. Releases histamine.\", null, 13], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wB"
+    },
+    {
+      "file": "image-114.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6192425,
+      "followingSource": ", \"Basophil, lower power\", \"Very dark granules.\", null, 14], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3N"
+    },
+    {
+      "file": "image-115.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6197185,
+      "followingSource": ", \"Monocyte\", \"Largest white cell, kidney-shaped nucleus. Eats microbes and debris.\", null, 15], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2"
+    },
+    {
+      "file": "image-116.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6218925,
+      "followingSource": ", \"Monocyte, lower power\", \"Curved nucleus, grey-blue cytoplasm.\", null, 16], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3"
+    },
+    {
+      "file": "image-117.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6223690,
+      "followingSource": ", \"Lymphocyte\", \"Large round nucleus, thin rim of cytoplasm. Immunity.\", null, 17]]], [\"Muscle and heart equipment and tracings\", [[\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCY"
+    },
+    {
+      "file": "image-118.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6240340,
+      "followingSource": ", \"Smooth muscle experiment set-up\", \"Keeps a piece of gut alive in a warm bath and records its contractions.\", null, 32], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0"
+    },
+    {
+      "file": "image-119.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6262110,
+      "followingSource": ", \"Kymograph\", \"Rotating drum that records muscle movement.\", null, 33], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lN"
+    },
+    {
+      "file": "image-120.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6319306,
+      "followingSource": ", \"Simple muscle twitch\", \"One stimulus: latent period, contraction, relaxation.\", null, 35], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBD"
+    },
+    {
+      "file": "image-121.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6399059,
+      "followingSource": ", \"Fatigue\", \"Repeated stimuli: responses become smaller and slower.\", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3"
+    },
+    {
+      "file": "image-122.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6471744,
+      "followingSource": ", 36], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf"
+    },
+    {
+      "file": "image-123.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6548554,
+      "followingSource": ", \"Summation\", \"A second stimulus arrives before relaxation ends, so the response is bigger.\", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBD"
+    },
+    {
+      "file": "image-124.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6617955,
+      "followingSource": ", 37], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf"
+    },
+    {
+      "file": "image-125.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6697025,
+      "followingSource": ", \"Tetanus\", \"Rapid stimuli fuse into a sustained contraction.\", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nz"
+    },
+    {
+      "file": "image-126.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6747024,
+      "followingSource": ", 38], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf"
+    },
+    {
+      "file": "image-127.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6802386,
+      "followingSource": ", \"Separate twitches (labelled \\\"summation\\\" on the sheet)\", \"The peaks shown do not fuse. Ask your lecturer what this sheet is meant to show.\", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIi"
+    },
+    {
+      "file": "image-128.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6840317,
+      "followingSource": ", 40], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf"
+    },
+    {
+      "file": "image-129.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6881295,
+      "followingSource": ", \"Staircase phenomenon\", \"The first contractions rise step by step.\", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3"
+    },
+    {
+      "file": "image-130.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6928604,
+      "followingSource": ", 41], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf"
+    },
+    {
+      "file": "image-131.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 6980118,
+      "followingSource": ", \"Heart muscle cannot be tetanised\", \"Its long refractory period keeps beats separate.\", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKC"
+    },
+    {
+      "file": "image-132.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 7027186,
+      "followingSource": ", 42], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf"
+    },
+    {
+      "file": "image-133.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 7080616,
+      "followingSource": ", \"First Stannius ligature\", \"Beating stops on the trace after a tie between the sinus venosus and atrium.\", \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD"
+    },
+    {
+      "file": "image-134.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 7106443,
+      "followingSource": ", 43], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf"
+    },
+    {
+      "file": "image-135.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 7140637,
+      "followingSource": ", \"Smooth muscle drug recording\", \"A, B and C mark additions and W marks washing. The sheet does not name the drugs.\", null, 34], [\"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYx"
+    },
+    {
+      "file": "image-136.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 7155298,
+      "followingSource": ", \"Heart or gut drug recording\", \"Several additions change the height or rate. The handwriting is too faint to name them.\", null, 39]]]]; PG.push([\"Blood pressure and breathing equipment\",[[\"/9j/4AAQSkZJRgABAQAAAQABAAD/2"
+    },
+    {
+      "file": "image-137.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 7173266,
+      "followingSource": ", \"Digital blood pressure monitor\", \"An automatic cuff that measures blood pressure and pulse. The screen shows systolic pressure (SYS), diastolic pressure (DIA) and pulse. Here the current reading is 110/73 mmHg with a"
+    },
+    {
+      "file": "image-138.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 7214668,
+      "followingSource": ", \"Incentive spirometer\", \"A breathing exercise device, used for example after surgery to help the lungs expand. The person seals the lips on the mouthpiece and breathes IN slowly and deeply. The piston rises to show the"
+    },
+    {
+      "file": "image-139.jpg",
+      "sourceDeclaration": "PG",
+      "sourceOffset": 7275991,
+      "followingSource": ", \"Peak flow meter\", \"Measures peak expiratory flow rate: the fastest speed at which a person can blow air out, in litres per minute (L/min). Stand, set the red pointer to the start, take a full breath in, seal the lips"
+    },
+    {
+      "file": "image-140.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 7322732,
+      "followingSource": ", \"1\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/"
+    },
+    {
+      "file": "image-141.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 7400785,
+      "followingSource": ", \"2\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/"
+    },
+    {
+      "file": "image-142.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 7454966,
+      "followingSource": ", \"3\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/"
+    },
+    {
+      "file": "image-143.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 7535603,
+      "followingSource": ", \"4\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/"
+    },
+    {
+      "file": "image-144.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 7593496,
+      "followingSource": ", \"5\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/"
+    },
+    {
+      "file": "image-145.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 7813385,
+      "followingSource": ", \"6\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/"
+    },
+    {
+      "file": "image-146.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 7860178,
+      "followingSource": ", \"7\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/"
+    },
+    {
+      "file": "image-147.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 7909299,
+      "followingSource": ", \"8\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/"
+    },
+    {
+      "file": "image-148.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8010876,
+      "followingSource": ", \"9\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/"
+    },
+    {
+      "file": "image-149.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8112733,
+      "followingSource": ", \"10\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7"
+    },
+    {
+      "file": "image-150.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8191135,
+      "followingSource": ", \"12\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7"
+    },
+    {
+      "file": "image-151.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8242741,
+      "followingSource": ", \"13\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7"
+    },
+    {
+      "file": "image-152.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8325647,
+      "followingSource": ", \"14\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7"
+    },
+    {
+      "file": "image-153.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8397453,
+      "followingSource": ", \"15\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7"
+    },
+    {
+      "file": "image-154.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8491071,
+      "followingSource": ", \"16\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7"
+    },
+    {
+      "file": "image-155.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8567713,
+      "followingSource": ", \"17\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7"
+    },
+    {
+      "file": "image-156.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8659235,
+      "followingSource": ", \"18\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7"
+    },
+    {
+      "file": "image-157.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8763873,
+      "followingSource": ", \"11\": \"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7"
+    },
+    {
+      "file": "image-158.jpg",
+      "sourceDeclaration": "MI",
+      "sourceOffset": 8831691,
+      "followingSource": "},MQ={\"8\": [0], \"10\": [14], \"14\": [3], \"15\": [2], \"20\": [9], \"21\": [4], \"22\": [8], \"23\": [1], \"24\": [7], \"25\": [6]},MA={\"4\": [15], \"8\": [16], \"10\": [5, 18], \"13\": [10], \"16\": [12, 13, 17], \"19\": [11]},MO={\"0\": \"Haemoglob"
+    }
+  ]
+}

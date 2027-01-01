@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "timedStationCount": 30,
+  "appliedQuestionCount": 4,
+  "stationDurationSeconds": 60,
+  "entries": [
+    {
+      "index": 1,
+      "type": "timed-station",
+      "prompt": "Sahli's haemoglobinometer is shown. A woman has 8 g/dL. Name the apparatus, say if she is anaemic, and give two effects.",
+      "answer": "Haemoglobinometer. Yes, anaemic. Less oxygen reaches tissues, causing tiredness; the heart beats faster.",
+      "visualLabel": "Haemoglobin meter (haemoglobinometer)",
+      "apparatusImage": "image-098.jpg",
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 2,
+      "type": "timed-station",
+      "prompt": "RBC pipette. What dilution do you get with blood to 0.5 and fluid to 101?",
+      "answer": "1 in 200.",
+      "visualLabel": "Red cell pipette",
+      "apparatusImage": "image-049.jpg",
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 3,
+      "type": "timed-station",
+      "prompt": "Neubauer chamber. Which area is used to count red cells?",
+      "answer": "Five medium squares in the central large square (4 corners and the centre).",
+      "visualLabel": "Haemocytometer",
+      "apparatusImage": "image-050.jpg",
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 4,
+      "type": "timed-station",
+      "prompt": "A neutrophil is shown. Name it and give two functions.",
+      "answer": "Neutrophil. It engulfs bacteria (phagocytosis) and kills them with enzymes.",
+      "visualLabel": "Neutrophil",
+      "apparatusImage": "image-059.jpg",
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 5,
+      "type": "timed-station",
+      "prompt": "Clumping with anti-A and anti-D only. What is the group and which antibody is in the plasma?",
+      "answer": "A positive. Anti-B.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": [
+        "image-155.jpg"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "timed-station",
+      "prompt": "ESR apparatus. Name two causes of a high result.",
+      "answer": "Infection such as tuberculosis, and inflammation such as rheumatoid arthritis.",
+      "visualLabel": "Westergren stand",
+      "apparatusImage": "image-056.jpg",
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 7,
+      "type": "timed-station",
+      "prompt": "Microhaematocrit centrifuge. Define anaemia and polycythaemia.",
+      "answer": "Anaemia: low haemoglobin or red cells. Polycythaemia: too many red cells.",
+      "visualLabel": "Microhaematocrit centrifuge",
+      "apparatusImage": "image-096.jpg",
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 8,
+      "type": "timed-station",
+      "prompt": "Name two red cell diluting fluids. What does acetic acid do in white cell fluid?",
+      "answer": "Hayem's and Gower's. Acetic acid bursts the red cells.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 9,
+      "type": "timed-station",
+      "prompt": "Name the sphygmomanometer and give normal adult blood pressure.",
+      "answer": "Mercury sphygmomanometer. About 120/80 mmHg.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [
+        "image-140.jpg"
+      ],
+      "answerImages": [
+        "image-156.jpg"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "timed-station",
+      "prompt": "Blood pressure 160/100. Interpret it and give the pulse pressure.",
+      "answer": "Hypertension. 60 mmHg.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 11,
+      "type": "timed-station",
+      "prompt": "A normal ECG is shown. How do you find the rate and interpret it?",
+      "answer": "1,500 divided by small squares between R waves. 60 to 100 with regular P waves is normal sinus rhythm.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [
+        "image-154.jpg"
+      ],
+      "answerImages": [
+        "image-145.jpg",
+        "image-158.jpg"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "timed-station",
+      "prompt": "Name two pulse points above the neck, and the normal adult rate.",
+      "answer": "Superficial temporal and facial (carotid is in the neck). 60 to 100 per minute.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 13,
+      "type": "timed-station",
+      "prompt": "Why is ECG gel used, and what is an arrhythmia?",
+      "answer": "To improve electrical contact. An abnormal heart rhythm.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 14,
+      "type": "timed-station",
+      "prompt": "Einthoven's triangle: which limbs form lead II, and what is the normal axis?",
+      "answer": "Right arm and left leg. About minus 30 to plus 90 degrees.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": [
+        "image-150.jpg"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "timed-station",
+      "prompt": "A stethoscope is shown. Name two things that affect pulse rate.",
+      "answer": "Stethoscope. Exercise and emotion.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [
+        "image-143.jpg"
+      ],
+      "answerImages": []
+    },
+    {
+      "index": 16,
+      "type": "timed-station",
+      "prompt": "A spirometer is shown. Name two volumes it measures.",
+      "answer": "Spirometer. Tidal volume and inspiratory reserve volume.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [
+        "image-142.jpg"
+      ],
+      "answerImages": []
+    },
+    {
+      "index": 17,
+      "type": "timed-station",
+      "prompt": "Draw and label a spirogram.",
+      "answer": "Show quiet tidal breathing, a full breath in (inspiratory reserve), a full breath out (expiratory reserve), and residual volume below, which the spirometer does not record.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": [
+        "image-152.jpg",
+        "image-153.jpg",
+        "image-157.jpg"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "timed-station",
+      "prompt": "FEV1/FVC is 55%. Interpret and name two diseases.",
+      "answer": "Obstructive. Asthma and COPD.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 19,
+      "type": "timed-station",
+      "prompt": "A peak flow meter is shown. Name two things that affect the result.",
+      "answer": "Effort and height.",
+      "visualLabel": "Peak flow meter",
+      "apparatusImage": "image-139.jpg",
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 20,
+      "type": "timed-station",
+      "prompt": "The oxygen-haemoglobin curve shifts right. What does it mean, and give two causes.",
+      "answer": "Haemoglobin releases oxygen more easily. More carbon dioxide or acid, higher temperature, more 2,3-BPG. Note on the picture: the normal P50 is about 27 mmHg, and venous blood (40 mmHg) is about 75% saturated on the middle (normal) curve.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": [
+        "image-151.jpg"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "timed-station",
+      "prompt": "Interpret a visual acuity of 6/18.",
+      "answer": "Reduced: reads at 6 m what a normal eye reads at 18 m. The chart shown is marked in feet: 20/20 is the same as 6/6.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [
+        "image-149.jpg"
+      ],
+      "answerImages": []
+    },
+    {
+      "index": 22,
+      "type": "timed-station",
+      "prompt": "An Ishihara chart is shown. What is tested, and what is the commonest inherited defect?",
+      "answer": "Colour vision. Red-green colour blindness.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [
+        "image-144.jpg"
+      ],
+      "answerImages": []
+    },
+    {
+      "index": 23,
+      "type": "timed-station",
+      "prompt": "State two uses of a visual field chart.",
+      "answer": "To detect field loss and to locate damage in the visual pathway.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [
+        "image-148.jpg"
+      ],
+      "answerImages": []
+    },
+    {
+      "index": 24,
+      "type": "timed-station",
+      "prompt": "A tuning fork is shown. Which hearing tests use it, and what does Rinne's test assess?",
+      "answer": "Rinne and Weber. It compares air conduction with bone conduction.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [
+        "image-141.jpg"
+      ],
+      "answerImages": []
+    },
+    {
+      "index": 25,
+      "type": "timed-station",
+      "prompt": "Interpret an audiogram.",
+      "answer": "Look at thresholds: up to 20 decibels is normal. A gap between air and bone means conductive loss; both reduced with no gap means nerve loss. The one shown is normal: every point is within 20 decibels. O is the right ear and X is the left.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [
+        "image-147.jpg"
+      ],
+      "answerImages": []
+    },
+    {
+      "index": 26,
+      "type": "timed-station",
+      "prompt": "A reflex hammer is shown. Which segments control the knee jerk?",
+      "answer": "Reflex hammer. L2 to L4.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [
+        "image-146.jpg"
+      ],
+      "answerImages": []
+    },
+    {
+      "index": 27,
+      "type": "timed-station",
+      "prompt": "Contrast conductive and sensorineural hearing loss.",
+      "answer": "Conductive: outer or middle ear problem. Sensorineural: inner ear or nerve problem.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 28,
+      "type": "timed-station",
+      "prompt": "Describe a positive Babinski sign and its meaning in an adult.",
+      "answer": "Big toe up and toes fan. Upper motor neurone lesion.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 29,
+      "type": "timed-station",
+      "prompt": "A simple muscle twitch is shown. Name it and give two causes of the latent period.",
+      "answer": "Simple muscle twitch. Transmission at the nerve-muscle junction and calcium release.",
+      "visualLabel": "Simple muscle twitch",
+      "apparatusImage": "image-120.jpg",
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 30,
+      "type": "timed-station",
+      "prompt": "State the all-or-none law and how skeletal and cardiac muscle differ.",
+      "answer": "Full response or none. Skeletal: each motor unit or fibre. Cardiac: the whole muscle mass.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 31,
+      "type": "applied-question",
+      "prompt": "A student cannot tell red from green, and so does his father. Give the diagnosis, cells affected, test and inheritance.",
+      "answer": "Red-green colour blindness; cones; Ishihara; X-linked recessive. Note: a son gets this gene from his mother, so the father's condition does not explain it. She must carry it.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 32,
+      "type": "applied-question",
+      "prompt": "A smoker has low FEV1 and low FEV1/FVC. Name the pattern, define both terms and explain the ratio.",
+      "answer": "Obstructive. FEV1 is air forced out in one second; FVC is all the air forced out. Narrow airways slow the first second more than the total.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 33,
+      "type": "applied-question",
+      "prompt": "A woman in labour: which uterine muscle type, and why do contractions get stronger?",
+      "answer": "Single-unit smooth muscle. Oxytocin and gap junctions, with stretch causing more oxytocin release; calcium binds calmodulin to cause contraction.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    },
+    {
+      "index": 34,
+      "type": "applied-question",
+      "prompt": "PR interval above 0.20 s and every P wave followed by a QRS. Name it, the site and two causes.",
+      "answer": "First-degree heart block, at the AV node. Beta-blockers or digoxin, and ischaemic heart disease.",
+      "visualLabel": null,
+      "apparatusImage": null,
+      "promptImages": [],
+      "answerImages": []
+    }
+  ]
+}
