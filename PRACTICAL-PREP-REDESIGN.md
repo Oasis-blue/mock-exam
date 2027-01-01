@@ -90,7 +90,8 @@ Before replacing the current page, document how progress, remembered flashcards,
 
 - A detailed source inventory is recorded in `PRACTICAL-PREP-DETAILED-INVENTORY.md`.
 - The 25 Physiology/Biochemistry topic records have been extracted without rewriting their lesson or question text into `practical-prep/data/topics.json` (79 lesson sections and 224 question/answer pairs).
-- A first interactive, static preview exists at `practical-prep-preview/index.html`. It provides Study and Practise views over the extracted topic data, links to the current visual library and existing standalone physiology tools, and keeps the existing flashcard/theme storage keys. The visual atlas, anatomy stations, spotters and mock exam are still linked to the original page; they have not yet been migrated into the preview.
+- All 158 embedded JPEG payloads have been extracted into `practical-prep/assets/images/`. A source-traceable manifest and structured visual-content map connect 157 images to the histology atlas, anatomy stations, apparatus/cell bank, visual galleries and mock-exam image bank; one PQ image remains explicitly unassigned for follow-up.
+- A first interactive, static preview exists at `practical-prep-preview/index.html`. It provides Study and Practise views over the extracted topic data, and Learn now renders the extracted histology atlas, anatomy stations, apparatus bank and four visual galleries using separate image files. The six standalone physiology tools remain contextual links. The timed mock examination and remaining spotter flows still link to the original page. Existing flashcard/theme storage keys are preserved.
 - The preview is not the production Practical Prep page and has not been published to the live GitHub Pages site.
 
 ## Safety boundary
