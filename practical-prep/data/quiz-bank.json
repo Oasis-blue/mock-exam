@@ -1566,11 +1566,11 @@
       "id": "PPQ131",
       "topicIndex": 2,
       "question": "A patient taking a drug develops marked skeletal-muscle weakness after the drug blocks nicotinic receptors at the neuromuscular junction. Which transmission step is impaired?",
-      "answer": "Acetylcholine activation of the motor end-plate receptor",
+      "answer": "Motor end-plate nicotinic receptor activation",
       "options": [
-        "Calcium binding to haemoglobin in circulating red cells",
-        "Noradrenaline release from sympathetic ganglia",
-        "Insulin binding to glucose transporters in muscle cells"
+        "Calcium binding to haemoglobin in circulating red blood cells",
+        "Noradrenaline release from sympathetic ganglia and adrenal tissue",
+        "Insulin binding to glucose transporters in skeletal-muscle cells"
       ],
       "explanation": "Nicotinic acetylcholine receptors at the motor end plate generate the end-plate potential. Blocking them impairs neuromuscular transmission."
     },
@@ -1638,11 +1638,11 @@
       "id": "PPQ137",
       "topicIndex": 5,
       "question": "A specimen label is missing when a sample reaches the laboratory. What should happen?",
-      "answer": "Follow the laboratory rejection and recollection policy",
+      "answer": "Reject the sample and request a correctly labelled replacement",
       "options": [
-        "Guess the patient's identity from the request form",
-        "Label it using another patient's available details",
-        "Process it and correct the specimen label later"
+        "Guess the patient's identity using details on the laboratory request form",
+        "Label the tube using identifying details from another available specimen",
+        "Process the sample first and correct its missing label after analysis"
       ],
       "explanation": "An unlabelled specimen cannot be reliably linked to a patient. Follow the identification and rejection policy and request recollection where required."
     },
@@ -1880,9 +1880,9 @@
       "question": "A muscle develops tension but does not shorten because the load is too great. Which contraction is occurring?",
       "answer": "Isometric contraction",
       "options": [
-        "Isotonic shortening",
-        "Concentric movement",
-        "Passive relaxation"
+        "Isotonic shortening with a measurable change in muscle length",
+        "Concentric movement produced by active muscle shortening",
+        "Passive relaxation after removal of the stimulating load"
       ],
       "explanation": "In an isometric contraction, muscle length stays approximately constant while tension develops. In isotonic contraction, length changes."
     },
@@ -1902,11 +1902,11 @@
       "id": "PPQ159",
       "topicIndex": 16,
       "question": "A tendon reflex is absent, but the opposite limb responds normally. What is the best next step during examination?",
-      "answer": "Compare related reflexes and assess the relevant sensory and motor pathways",
+      "answer": "Assess related reflexes, sensation and motor function",
       "options": [
-        "Diagnose a complete spinal cord lesion immediately",
-        "Ignore the finding because reflexes are always symmetrical",
-        "Repeat only the visual-acuity examination"
+        "Diagnose a complete spinal cord lesion immediately without further examination",
+        "Ignore the finding because tendon reflexes are always perfectly symmetrical",
+        "Repeat only the visual-acuity examination and do not assess the limb"
       ],
       "explanation": "An absent reflex may reflect a local peripheral nerve, root, muscle or technical issue. Interpret it alongside strength, sensation and other reflexes."
     },
@@ -2036,9 +2036,9 @@
       "question": "A haemoglobin result is 12 g/dL and packed cell volume is 36%. Calculate MCHC using Hb × 100 ÷ PCV.",
       "answer": "33.3 g/dL",
       "options": [
-        "3.3 g/dL",
-        "30 g/dL",
-        "48 g/dL"
+        "3.3 g/dL as the calculated haemoglobin concentration",
+        "30 g/dL as the calculated haemoglobin concentration",
+        "48 g/dL as the calculated haemoglobin concentration"
       ],
       "explanation": "MCHC = (12 × 100) ÷ 36 = 33.3 g/dL. Use haemoglobin in g/dL and packed cell volume as a percentage."
     },
@@ -2378,11 +2378,11 @@
       "id": "PPQ197",
       "topicIndex": 5,
       "question": "A blood specimen arrives with a leaking container. What is the safest action?",
-      "answer": "Do not process it; follow the spill and recollection procedure",
+      "answer": "Isolate it and follow the spill and rejection procedure",
       "options": [
-        "Wipe the outside and open it on the bench",
-        "Transfer it without protective equipment",
-        "Store it with intact samples for later"
+        "Wipe the outside and open the leaking specimen on the laboratory bench",
+        "Transfer the specimen into a new tube without protective equipment",
+        "Store the leaking container together with intact patient specimens"
       ],
       "explanation": "A leaking specimen presents an exposure risk. Use the laboratory spill and exposure procedure, appropriate protective equipment and recollection policy."
     },
