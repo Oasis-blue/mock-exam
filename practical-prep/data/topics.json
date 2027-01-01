@@ -81,7 +81,7 @@
         ],
         [
           "How do you calculate the three red cell indices: mean cell volume, mean cell haemoglobin and mean cell haemoglobin concentration?",
-          "Mean cell volume (average size of a red cell, in femtolitres) = packed cell volume x 10, divided by red cell count in millions.\n\nMean cell haemoglobin (average haemoglobin in one cell, in picograms) = haemoglobin x 10, divided by red cell count in millions.\n\nMean cell haemoglobin concentration (how concentrated haemoglobin is in the cells, in grams per decilitre) = haemoglobin x 100, divided by packed cell volume."
+          "Mean cell volume (MCV) = (packed cell volume × 10) ÷ red cell count in millions. It estimates the average size of one red blood cell and is reported in femtolitres (fL).\n\nMean cell haemoglobin (MCH) = (haemoglobin × 10) ÷ red cell count in millions. It estimates the mass of haemoglobin in one red blood cell and is reported in picograms (pg).\n\nMean cell haemoglobin concentration (MCHC) = (haemoglobin × 100) ÷ packed cell volume. It estimates how concentrated haemoglobin is inside the red blood cells and is reported in g/dL.\n\nFor each calculation, use haemoglobin in g/dL, packed cell volume as a percentage, and red cell count in millions per microlitre. Keep the units with the answer."
         ],
         [
           "Why is mean cell haemoglobin concentration the most reliable red cell index?",
@@ -176,7 +176,7 @@
         ],
         [
           "What affects peak expiratory flow rate? A patient blows 250 L/min when 500 is expected: how severe is this?",
-          "Age, sex, height. 50%: moderate by the 50-79% zone; British guidance counts 33-50% as acute severe. State your scheme."
+          "Expected peak flow = 500 L/min; measured peak flow = 250 L/min.\n\nPercentage of expected = (measured ÷ expected) × 100\n= (250 ÷ 500) × 100\n= 50%.\n\nThis is 50% of the expected value. Severity categories vary between guidelines, so use the classification specified by your course or clinical protocol rather than assuming one universal scale."
         ],
         [
           "What precautions do you take when using a peak flow meter?",
@@ -214,11 +214,11 @@
         ],
         [
           "Obstruction or restriction",
-          "## What the test shows\\nA peak flow meter measures peak expiratory flow: how fast air can be blown out after taking the deepest breath possible. It is not the same as FEV₁ or FVC.\\n## Steps\\n1. Stand upright and set the pointer to zero.\\n2. Breathe in as deeply as possible.\\n3. Seal your lips around the mouthpiece.\\n4. Blow out once, as hard and fast as possible.\\n5. Repeat three times and record the highest reliable reading.\\n## What affects the reading\\nAge, sex, height, effort, technique and the person's airway narrowing."
+          "## What the test shows\nA peak flow meter measures peak expiratory flow: how fast air can be blown out after taking the deepest breath possible. It is not the same as FEV₁ or FVC.\n## Steps\n1. Stand upright and set the pointer to zero.\n2. Breathe in as deeply as possible.\n3. Seal your lips around the mouthpiece.\n4. Blow out once, as hard and fast as possible.\n5. Repeat three times and record the highest reliable reading.\n## What affects the reading\nAge, sex, height, effort, technique and the person's airway narrowing."
         ],
         [
           "Phases of the cardiac cycle",
-          "## What is one cardiac cycle?\\nOne cardiac cycle is one complete heartbeat: the atria and ventricles contract and relax in a coordinated sequence. At a heart rate of about 75 beats per minute, one cycle lasts roughly 0.8 seconds.\\n## The three main phases\\n1. **Atrial systole (about 0.1 s):** the atria contract and push the remaining blood into the relaxed ventricles. The atrioventricular valves (mitral and tricuspid) are open; the aortic and pulmonary valves are closed.\\n2. **Ventricular systole (about 0.3 s):** the ventricles contract. At first all valves are briefly closed while pressure rises (isovolumetric contraction). When ventricular pressure exceeds the pressure in the aorta and pulmonary artery, the semilunar valves open and blood is ejected. The AV valves remain closed.\\n3. **Complete cardiac diastole (about 0.4 s):** the atria and ventricles relax. At first all valves are briefly closed while the ventricles relax (isovolumetric relaxation). When ventricular pressure falls below atrial pressure, the AV valves open and the ventricles fill.\\n## How to remember it\\nAtria top up the ventricles → ventricles pump blood out → all chambers relax and refill. The phases overlap in a continuous cycle; the durations change when the heart rate changes."
+          "## What is one cardiac cycle?\nOne cardiac cycle is one complete heartbeat: the atria and ventricles contract and relax in a coordinated sequence. At a heart rate of about 75 beats per minute, one cycle lasts roughly 0.8 seconds.\n## The three main phases\n1. **Atrial systole (about 0.1 s):** the atria contract and push the remaining blood into the relaxed ventricles. The atrioventricular valves (mitral and tricuspid) are open; the aortic and pulmonary valves are closed.\n2. **Ventricular systole (about 0.3 s):** the ventricles contract. At first all valves are briefly closed while pressure rises (isovolumetric contraction). When ventricular pressure exceeds the pressure in the aorta and pulmonary artery, the semilunar valves open and blood is ejected. The AV valves remain closed.\n3. **Complete cardiac diastole (about 0.4 s):** the atria and ventricles relax. At first all valves are briefly closed while the ventricles relax (isovolumetric relaxation). When ventricular pressure falls below atrial pressure, the AV valves open and the ventricles fill.\n## How to remember it\nAtria top up the ventricles → ventricles pump blood out → all chambers relax and refill. The phases overlap in a continuous cycle; the durations change when the heart rate changes."
         ]
       ],
       "g": "Physiology"
@@ -339,7 +339,7 @@
       "q": [
         [
           "A glucose test reads 0.011 and the 1 mg/ml standard reads 0.031. What is the glucose concentration in mg/ml, mg/dL, mg/L and mmol/L?",
-          "0.355 mg/ml = 35.5 mg/dL (= per 100 ml) = 355 mg/L = 1.97 mmol/L."
+          "Step 1: Find the concentration in the test sample.\n\nCtest = (ODtest ÷ ODstd) × Cstd\n= (0.011 ÷ 0.031) × 1 mg/mL\n= 0.3548 mg/mL, which rounds to 0.355 mg/mL.\n\nWhat the symbols mean:\n- Ctest = concentration of glucose in the unknown test sample.\n- ODtest = optical density (absorbance) of the test sample. It measures how much light the coloured sample absorbs.\n- ODstd = optical density (absorbance) of the standard sample, whose concentration is known.\n- Cstd = concentration of the standard sample, here 1 mg/mL.\n\nStep 2: Convert to mg/dL.\n1 dL = 100 mL, so 0.3548 mg/mL × 100 = 35.48 mg/dL, or 35.5 mg/dL.\n\nStep 3: Convert to mg/L.\n1 L = 1,000 mL, so 0.3548 mg/mL × 1,000 = 354.8 mg/L, or 355 mg/L.\n\nStep 4: Convert to mmol/L.\nThe molar mass of glucose is about 180.16 mg per mmol. Therefore, 354.8 mg/L ÷ 180.16 mg/mmol = 1.97 mmol/L.\n\nFinal answers: 0.355 mg/mL; 35.5 mg/dL; 355 mg/L; 1.97 mmol/L."
         ],
         [
           "Why does Biuret reagent turn purple with protein but not with a single amino acid?",
@@ -351,7 +351,7 @@
         ],
         [
           "How do you work out that glucose concentration, step by step?",
-          "Ctest = 0.011/0.031 x 1 = 0.355 mg/ml. Multiply by 100 for mg/dL, by 1000 for mg/L; divide mg/L by 180 for mmol/L."
+          "Use the same glucose example and show every step:\n\n1. Concentration = (test optical density ÷ standard optical density) × standard concentration.\n2. = (0.011 ÷ 0.031) × 1 mg/mL = 0.355 mg/mL.\n3. To convert mg/mL to mg/dL, multiply by 100: 0.355 × 100 = 35.5 mg/dL.\n4. To convert mg/mL to mg/L, multiply by 1,000: 0.355 × 1,000 = 355 mg/L.\n5. To convert mg/L to mmol/L for glucose, divide by its molar mass (180.16 mg/mmol): 355 ÷ 180.16 = 1.97 mmol/L.\n\nRemember: mg/mL, mg/dL and mg/L are different ways of expressing mass per volume. mmol/L expresses the amount of substance per litre."
         ],
         [
           "What is pH, and which instrument measures it?",
@@ -838,7 +838,7 @@
         ],
         [
           "There are 23 small squares between two R waves. What is the heart rate?",
-          "1,500 divided by 23, which is about 65 beats per minute."
+          "There are 23 small squares between the R waves. At the standard ECG paper speed of 25 mm/second, use:\n\nHeart rate = 1,500 ÷ number of small squares between R waves\n= 1,500 ÷ 23\n= 65.2 beats per minute.\n\nSo the heart rate is approximately 65 beats per minute. The R–R interval is the time between two successive R waves; comparing several intervals also helps you decide whether the rhythm is regular."
         ],
         [
           "Which limbs form lead II?",
@@ -850,7 +850,7 @@
         ],
         [
           "A blood pressure is 160/100 mmHg. What does it mean, and what are the pulse pressure and mean arterial pressure?",
-          "It is high (hypertension). Pulse pressure is 60 mmHg. Mean arterial pressure is 100 + 20 = 120 mmHg."
+          "Blood pressure = 160/100 mmHg (systolic/diastolic).\n\n1. Pulse pressure = systolic pressure − diastolic pressure = 160 − 100 = 60 mmHg.\n2. Mean arterial pressure (MAP) ≈ diastolic pressure + one third of pulse pressure = 100 + (60 ÷ 3) = 120 mmHg.\n\nThe reading is high and needs clinical assessment. MAP is an estimate of the average pressure driving blood through the circulation during one heartbeat."
         ],
         [
           "Which sounds mark systolic and diastolic pressure?",
@@ -862,7 +862,7 @@
         ],
         [
           "Cardiac output is 5,250 mL per minute and heart rate is 75. What is the stroke volume?",
-          "Stroke volume = cardiac output divided by heart rate = 70 mL."
+          "Stroke volume = cardiac output ÷ heart rate.\n= 5,250 mL/min ÷ 75 beats/min\n= 70 mL per beat.\n\nCardiac output is the volume of blood pumped by the heart each minute. Heart rate is the number of beats each minute. Dividing one by the other gives the volume pumped with each beat (stroke volume)."
         ],
         [
           "Name two things that affect pulse rate.",
@@ -906,7 +906,7 @@
         ],
         [
           "Tidal volume is 500 mL and inspiratory reserve volume is 3,300 mL. What is the inspiratory capacity?",
-          "3,800 mL."
+          "Inspiratory capacity = tidal volume + inspiratory reserve volume.\n= 500 mL + 3,300 mL\n= 3,800 mL (or 3.8 L).\n\nTidal volume is the air moved in a normal quiet breath. Inspiratory reserve volume is the extra air you can breathe in after that normal breath."
         ],
         [
           "An FEV1/FVC ratio is 55%. What does it show? Name two causes.",
@@ -934,7 +934,7 @@
         ],
         [
           "Urine volume",
-          "## How urine is formed: three processes\\n1. **Filtration:** blood pressure pushes water and small dissolved substances from the glomerular capillaries into Bowman's capsule. Blood cells and most large proteins stay in the blood.\\n2. **Selective reabsorption:** useful substances such as all the glucose (normally), amino acids, needed salts and much of the water move from the kidney tubules back into the blood.\\n3. **Tubular secretion:** the tubules move additional substances, such as hydrogen ions, potassium and some drugs, from the blood into the tubular fluid. This helps regulate pH and remove substances.\\nThe fluid left in the tubule becomes urine and passes through collecting ducts, renal pelvis, ureter and bladder. Normal GFR in a healthy adult is roughly 125 mL/min; actual values vary with age and body size.\n\nIn plain language\nThe kidneys make urine by filtering plasma at the glomerulus, taking useful substances and much of the water back into the blood, and adding selected wastes or ions into the tubule. The amount of urine finally passed depends on how much water and solute the tubules reabsorb, which is influenced by hormones such as ADH.",
+          "## How urine is formed: three processes\n1. **Filtration:** blood pressure pushes water and small dissolved substances from the glomerular capillaries into Bowman's capsule. Blood cells and most large proteins stay in the blood.\n2. **Selective reabsorption:** useful substances such as all the glucose (normally), amino acids, needed salts and much of the water move from the kidney tubules back into the blood.\n3. **Tubular secretion:** the tubules move additional substances, such as hydrogen ions, potassium and some drugs, from the blood into the tubular fluid. This helps regulate pH and remove substances.\nThe fluid left in the tubule becomes urine and passes through collecting ducts, renal pelvis, ureter and bladder. Normal GFR in a healthy adult is roughly 125 mL/min; actual values vary with age and body size.\n\nIn plain language\nThe kidneys make urine by filtering plasma at the glomerulus, taking useful substances and much of the water back into the blood, and adding selected wastes or ions into the tubule. The amount of urine finally passed depends on how much water and solute the tubules reabsorb, which is influenced by hormones such as ADH.",
           null
         ]
       ],
@@ -945,7 +945,7 @@
         ],
         [
           "A urinometer made for 20 degrees reads urine at 35 degrees. What correction do you make?",
-          "Add 0.005."
+          "The urinometer is calibrated at 20°C, but the urine is at 35°C.\n\n1. Temperature difference = 35 − 20 = 15°C.\n2. Correction = 0.001 for every 3°C difference.\n3. Number of 3°C steps = 15 ÷ 3 = 5.\n4. Total correction = 5 × 0.001 = 0.005.\n\nBecause the urine is warmer than the calibration temperature, add 0.005 to the urinometer reading. If it were colder, subtract the correction."
         ],
         [
           "What are oliguria, anuria and polyuria?",
@@ -1288,7 +1288,7 @@
       "q": [
         [
           "Haemoglobin is 8 g/100 mL and packed cell volume is 30%. What is the mean cell haemoglobin concentration?",
-          "8 divided by 30, times 100 = 26.7 g/dL."
+          "Mean cell haemoglobin concentration (MCHC) = haemoglobin ÷ packed cell volume × 100.\n= 8 g/dL ÷ 30% × 100\n= 26.7 g/dL.\n\nHaemoglobin is the amount of oxygen-carrying protein in the blood. Packed cell volume (PCV, also called haematocrit) is the percentage of blood volume occupied by red blood cells. MCHC estimates how concentrated haemoglobin is inside those cells."
         ],
         [
           "Which agglutinogen (antigen) is found in blood group A?",
@@ -1300,7 +1300,7 @@
         ],
         [
           "Calculate the mean arterial pressure for 130/80 mmHg.",
-          "80 + one third of 50 = about 97 mmHg."
+          "Mean arterial pressure (MAP) ≈ diastolic pressure + one third of pulse pressure.\n\n1. Pulse pressure = 130 − 80 = 50 mmHg.\n2. MAP = 80 + (50 ÷ 3) = 96.7 mmHg.\n\nRounded answer: approximately 97 mmHg."
         ],
         [
           "What is vital capacity?",
