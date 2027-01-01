@@ -2440,7 +2440,7 @@
       "question": "A blood film shows target cells in a patient with chronic liver disease. Which change can contribute to this appearance?",
       "answer": "Altered red-cell membrane lipid composition",
       "options": [
-        "Loss of all haemoglobin from the cell",
+        "Loss of all haemoglobin from the red cell after severe intravascular haemolysis",
         "Excess platelet granules inside red cells",
         "Failure of white-cell maturation"
       ],
@@ -2500,7 +2500,7 @@
       "question": "A patient detects pinprick but cannot identify its location accurately on the body. Which sensory function is most affected?",
       "answer": "Discriminative localisation",
       "options": [
-        "Visual accommodation",
+        "Visual accommodation by changing the curvature of the eye's lens",
         "Auditory localisation",
         "Vestibular balance"
       ],
@@ -2512,7 +2512,7 @@
       "question": "A patient has a positive Babinski response as an adult. Which pathway may be affected?",
       "answer": "Corticospinal tract",
       "options": [
-        "Optic radiation",
+        "Optic radiation carrying visual information from the thalamus to the cortex",
         "Dorsal column only",
         "Auditory pathway"
       ],
@@ -2528,7 +2528,7 @@
         "0.2 g/L",
         "200 g/L"
       ],
-      "explanation": "100 mL is 0.1 L. Concentration = 2 g ÷ 0.1 L = 20 g/L."
+      "explanation": "Convert 100 mL to 0.1 L, then divide the glucose mass by volume: 2 g ÷ 0.1 L = 20 g/L."
     },
     {
       "id": "PPQ210",
@@ -2560,7 +2560,7 @@
       "question": "A blood specimen arrives with a leaking container. What is the safest laboratory response?",
       "answer": "Manage it as a biohazard and follow the specimen-rejection procedure",
       "options": [
-        "Wipe the outside and process it without documentation",
+        "Opening the leaking container at the bench to identify the specimen contents",
         "Open it beside other specimens to identify the contents",
         "Transfer it into a new tube without checking identity"
       ],
@@ -2588,7 +2588,7 @@
         "60 seconds",
         "120 seconds"
       ],
-      "explanation": "Time = distance ÷ speed = 30 mm ÷ 2 mm/s = 15 seconds."
+      "explanation": "Use time = distance ÷ speed. Divide the 30 mm trace length by 2 mm/s to obtain 15 seconds."
     },
     {
       "id": "PPQ215",
@@ -2608,7 +2608,7 @@
       "question": "A sample gives a brick-red precipitate with Benedict's reagent after heating. What does this indicate?",
       "answer": "A substantial amount of reducing sugar",
       "options": [
-        "A positive test for peptide bonds",
+        "A positive peptide-bond reaction caused by copper ions in alkaline solution",
         "The presence of starch only",
         "A high concentration of chloride"
       ],
@@ -2620,7 +2620,7 @@
       "question": "A urine dipstick is positive for blood, but microscopy shows no red cells. Which explanation should be considered?",
       "answer": "Free haemoglobin or myoglobin in urine",
       "options": [
-        "A confirmed urinary tract infection",
+        "A confirmed urinary tract infection based on dipstick blood alone",
         "Excess urinary albumin only",
         "A false result is impossible"
       ],
@@ -2680,7 +2680,7 @@
       "question": "Two solutions have the same concentration and path length. Solution A has twice the molar absorptivity of solution B. What is true in the linear range?",
       "answer": "A has twice the absorbance of B",
       "options": [
-        "A has half the absorbance of B",
+        "A has half the absorbance of B under the same wavelength and path length",
         "Both have identical absorbance",
         "B has zero absorbance"
       ],
@@ -2692,7 +2692,7 @@
       "question": "A protein sample gives a positive Millon's test. Which amino acid residue is the test classically associated with?",
       "answer": "Tyrosine",
       "options": [
-        "Glycine",
+        "Glycine, a non-aromatic amino acid with no phenolic side chain",
         "Alanine",
         "Valine"
       ],
@@ -2720,7 +2720,7 @@
         "86 mmHg",
         "44 mmHg"
       ],
-      "explanation": "Pulse pressure = systolic − diastolic = 138 − 86 = 52 mmHg."
+      "explanation": "Pulse pressure is the difference between systolic and diastolic pressure: 138 − 86 = 52 mmHg."
     },
     {
       "id": "PPQ226",
@@ -2764,7 +2764,7 @@
       "question": "A urine sample contains significant protein on dipstick. Which structure is most directly implicated when albumin leaks into urine?",
       "answer": "Glomerular filtration barrier",
       "options": [
-        "Ureteric smooth muscle",
+        "Ureteric smooth muscle responsible for propelling urine towards the bladder",
         "Urinary bladder detrusor",
         "External urethral sphincter"
       ],
@@ -2812,7 +2812,7 @@
       "question": "A patient can feel vibration at the ankle but cannot detect joint position with the eyes closed. Which pathway is most relevant?",
       "answer": "Dorsal column–medial lemniscus pathway",
       "options": [
-        "Spinothalamic pain pathway only",
+        "Spinothalamic pathway carrying pain and temperature information from the body",
         "Corticobulbar pathway",
         "Optic tract"
       ],
@@ -2872,7 +2872,7 @@
       "question": "A laboratory control result is outside its acceptable range. What should happen before patient results are released?",
       "answer": "Investigate and resolve the quality-control failure",
       "options": [
-        "Release results and review the control tomorrow",
+        "Release all patient results and review the control result on the following day",
         "Change the patient's result to the control value",
         "Repeat only the samples with abnormal results"
       ],
@@ -2932,7 +2932,7 @@
       "question": "A practical examination asks a candidate to identify a specimen before explaining its function. What is the best first step?",
       "answer": "Describe visible identifying features before naming it",
       "options": [
-        "Guess the diagnosis from the station number",
+        "Guess the specimen's identity from the station number before examining it",
         "Give a function without identifying the specimen",
         "Wait for the examiner to supply the answer"
       ],
@@ -2968,7 +2968,7 @@
       "question": "A blood film shows neutrophils with six or more nuclear lobes. Which description is appropriate?",
       "answer": "Hypersegmented neutrophils",
       "options": [
-        "Band neutrophils",
+        "Band neutrophils with an unsegmented or horseshoe-shaped nucleus",
         "Toxic granulation only",
         "Atypical lymphocytes"
       ],
@@ -3016,7 +3016,7 @@
       "question": "A standard curve is linear over 0–10 mmol/L. A test absorbance lies above the highest standard. What is the best analytical response?",
       "answer": "Dilute the sample appropriately and repeat within the validated range",
       "options": [
-        "Extrapolate far beyond the curve without qualification",
+        "Extrapolate well beyond the calibration curve and report the estimate as exact",
         "Report the highest standard concentration as the exact result",
         "Change the wavelength until the absorbance falls"
       ],
