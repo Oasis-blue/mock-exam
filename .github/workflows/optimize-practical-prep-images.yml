@@ -46,5 +46,6 @@ jobs:
             echo "No optimized image changes to commit."
           else
             git commit -m "Add optimized WebP derivatives for Practical Prep"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
