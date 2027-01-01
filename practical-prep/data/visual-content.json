@@ -541,7 +541,8 @@
           "name": "Haemoglobin meter (haemoglobinometer)",
           "description": "Measures the haemoglobin concentration.",
           "images": [
-            "image-098.jpg"
+            "image-098.jpg",
+            "IMG-20260615-WA0015.jpg"
           ]
         },
         {
@@ -612,6 +613,20 @@
           "description": "Top: plasma. Thin middle layer: white cells and platelets. Bottom: red cells.",
           "images": [
             "image-108.jpg"
+          ]
+        },
+        {
+          "name": "Pipette filler",
+          "description": "Hand-operated filler used to draw liquid safely into a pipette.",
+          "images": [
+            "IMG-20260615-WA0013.jpg"
+          ]
+        },
+        {
+          "name": "Blood grouping result patterns",
+          "description": "Illustrates agglutination patterns used to interpret ABO and Rhesus blood grouping. Read the labels carefully alongside the practical method.",
+          "images": [
+            "Screenshot_20270101_094546_ChatGPT.jpg"
           ]
         }
       ]
@@ -794,7 +809,8 @@
           "name": "Incentive spirometer",
           "description": "Breathing exercise device used to encourage slow, deep inspiration.",
           "images": [
-            "image-138.jpg"
+            "image-138.jpg",
+            "Screenshot_20270101_094438_ChatGPT.jpg"
           ]
         },
         {
@@ -802,6 +818,147 @@
           "description": "Measures peak expiratory flow rate.",
           "images": [
             "image-139.jpg"
+          ]
+        },
+        {
+          "name": "Manual sphygmomanometer",
+          "description": "An aneroid blood-pressure apparatus used with a cuff and stethoscope to measure blood pressure.",
+          "images": [
+            "Screenshot_20270101_094423_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Wright respirometer",
+          "description": "A mechanical respirometer used to measure expired air volume per unit time (minute ventilation).",
+          "images": [
+            "Screenshot_20270101_094637_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Spirogram and lung volumes",
+          "description": "Illustrates tidal volume, inspiratory and expiratory reserve volumes, vital capacity and other lung volumes. Compare the different labelled diagrams.",
+          "images": [
+            "Screenshot_20270101_094529_ChatGPT.jpg",
+            "Screenshot_20270101_094626_ChatGPT.jpg",
+            "Screenshot_20270101_094634_ChatGPT.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Clinical examination equipment",
+      "items": [
+        {
+          "name": "Stethoscope",
+          "description": "Used for auscultation: listening to heart, lung and other body sounds.",
+          "images": [
+            "Screenshot_20270101_094432_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Tuning forks",
+          "description": "Different-frequency tuning forks used in bedside hearing tests, including Rinne and Weber tests.",
+          "images": [
+            "Screenshot_20270101_094446_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Reflex hammer set",
+          "description": "Taylor, Buck and Queen Square patterns used to elicit deep tendon reflexes.",
+          "images": [
+            "Screenshot_20270101_094451_ChatGPT.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vision and hearing tests",
+      "items": [
+        {
+          "name": "Ishihara colour vision plate",
+          "description": "A pseudoisochromatic plate used to screen for red-green colour vision deficiency.",
+          "images": [
+            "Screenshot_20270101_094506_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Snellen visual acuity chart",
+          "description": "Used to measure distance visual acuity; record the smallest line read correctly.",
+          "images": [
+            "Screenshot_20270101_094511_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Visual field chart",
+          "description": "Shows the visual field, including nasal and temporal fields and the blind spot.",
+          "images": [
+            "Screenshot_20270101_094518_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Normal audiogram",
+          "description": "A graph of hearing thresholds across sound frequencies; hearing level is plotted in decibels.",
+          "images": [
+            "Screenshot_20270101_094524_ChatGPT.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ECG and physiology diagrams",
+      "items": [
+        {
+          "name": "ECG intervals and segments",
+          "description": "Shows the P wave, QRS complex, T wave and important intervals such as the PR and QT intervals.",
+          "images": [
+            "Screenshot_20270101_094500_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Limb lead placement",
+          "description": "Illustrates the standard limb electrode positions used to record the bipolar limb leads.",
+          "images": [
+            "Screenshot_20270101_094542_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Normal sinus rhythm ECG",
+          "description": "Example ECG tracing showing a regular sinus rhythm and its main measurements.",
+          "images": [
+            "Screenshot_20270101_094602_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "ECG waveform components",
+          "description": "Labels the P wave, QRS complex and T wave, with the main ECG segments and intervals.",
+          "images": [
+            "Screenshot_20270101_094631_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Oxygen–haemoglobin dissociation curve",
+          "description": "Shows how haemoglobin saturation changes with oxygen partial pressure, including right and left shifts.",
+          "images": [
+            "Screenshot_20270101_094534_ChatGPT.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Additional muscle and nerve equipment",
+      "items": [
+        {
+          "name": "Student stimulator",
+          "description": "An electrical stimulator with controls for pulse frequency, voltage, pulse width and stimulation mode.",
+          "images": [
+            "IMG-20261207-WA0037.jpg"
+          ]
+        },
+        {
+          "name": "Digital kymograph",
+          "description": "A digital recording instrument used to display and record physiological responses.",
+          "images": [
+            "IMG-20261207-WA0038.jpg"
           ]
         }
       ]
