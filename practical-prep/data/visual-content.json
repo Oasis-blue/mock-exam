@@ -923,7 +923,7 @@
         "question": "RBC pipette. What dilution do you get with blood to 0.5 and fluid to 101?",
         "answer": "1 in 200.",
         "questionImages": [
-          "image-085.jpg"
+          "image-049.jpg"
         ],
         "answerImages": []
       },
@@ -943,7 +943,7 @@
         "question": "A neutrophil is shown. Name it and give two functions.",
         "answer": "Neutrophil. It engulfs bacteria (phagocytosis) and kills them with enzymes.",
         "questionImages": [
-          "image-109.jpg"
+          "image-059.jpg"
         ],
         "answerImages": []
       },
@@ -963,7 +963,7 @@
         "question": "ESR apparatus. Name two causes of a high result.",
         "answer": "Infection such as tuberculosis, and inflammation such as rheumatoid arthritis.",
         "questionImages": [
-          "image-100.jpg"
+          "image-056.jpg"
         ],
         "answerImages": []
       },
@@ -1231,7 +1231,7 @@
         "answerImages": []
       }
     ],
-    "sourceNote": "Question and answer text is preserved from MK. Image associations follow mpics(), MO, MQ, MA and MI in the original source."
+    "sourceNote": "Question and answer text is preserved from MK. Image associations follow mpics() and the original P, PG, MO, MQ, MA and MI lookup order."
   },
   "pastPaperVisuals": [
     {
