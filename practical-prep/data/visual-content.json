@@ -821,8 +821,8 @@
           ]
         },
         {
-          "name": "Manual sphygmomanometer",
-          "description": "An aneroid blood-pressure apparatus used with a cuff and stethoscope to measure blood pressure.",
+          "name": "Mercury sphygmomanometer",
+          "description": "A manual mercury-column blood-pressure apparatus used with an inflatable cuff and stethoscope.",
           "images": [
             "Screenshot_20270101_094423_ChatGPT.jpg"
           ]
@@ -838,8 +838,20 @@
           "name": "Spirogram and lung volumes",
           "description": "Illustrates tidal volume, inspiratory and expiratory reserve volumes, vital capacity and other lung volumes. Compare the different labelled diagrams.",
           "images": [
-            "Screenshot_20270101_094529_ChatGPT.jpg",
-            "Screenshot_20270101_094626_ChatGPT.jpg",
+            "Screenshot_20270101_094626_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Simple lung volume spirogram",
+          "description": "A basic spirogram showing tidal breathing and the main reserve volumes.",
+          "images": [
+            "Screenshot_20270101_094529_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Lung volume tracing with example values",
+          "description": "An illustrative tracing that labels lung volumes and capacities with example measurements.",
+          "images": [
             "Screenshot_20270101_094634_ChatGPT.jpg"
           ]
         }
