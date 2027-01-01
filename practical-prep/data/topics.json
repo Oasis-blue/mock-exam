@@ -52,7 +52,7 @@
           "Hayem's fluid or Gower's fluid, diluting the blood 200 times. Men have more red cells because the hormone testosterone increases red cell production, and women lose blood during menstruation."
         ],
         [
-          "Red cells clump with anti-A and anti-Rh (Rhesus factor) (Rhesus blood group factor), but not with anti-B. What is the blood group?",
+          "Red cells clump with anti-A and anti-Rh (Rhesus factor), but not with anti-B. What is the blood group?",
           "A positive. Clumping shows that an antigen is present: the A antigen and the Rhesus antigen are there, and the B antigen is not."
         ],
         [
@@ -131,7 +131,7 @@
         ],
         [
           "Blood grouping",
-          "What it is for\nTo match blood before a transfusion, and to check the Rhesus (Rh (Rhesus factor) (Rhesus blood group factor)) type in pregnancy.\n\nWhat you need\nA white tile or slide, three antisera (anti-A, anti-B and anti-D, each a liquid containing one antibody) and separate stirrers.\n\nSteps\n1. Put three separate drops of blood on the tile.\n2. Add one antiserum to each drop.\n3. Mix each with its own stirrer and look for clumps.\n\nReading the result\nClumping with anti-A means the A antigen is present.\nClumping with anti-B means the B antigen is present.\nClumping with both means group AB.\nNo clumping with anti-A or anti-B means group O.\nClumping with anti-D means Rhesus positive; no clumping means Rhesus negative.\n\nWhy it works\nAn antigen is a marker on the surface of the red cell. An antibody that matches it sticks the cells together. So clumping shows which markers are there.\n\nMistakes to avoid\nNever use one stirrer for two drops. It carries antiserum across and can cause false clumping.",
+          "What it is for\nTo match blood before a transfusion, and to check the Rhesus (Rh) type in pregnancy.\n\nWhat you need\nA white tile or slide, three antisera (anti-A, anti-B and anti-D, each a liquid containing one antibody) and separate stirrers.\n\nSteps\n1. Put three separate drops of blood on the tile.\n2. Add one antiserum to each drop.\n3. Mix each with its own stirrer and look for clumps.\n\nReading the result\nClumping with anti-A means the A antigen is present.\nClumping with anti-B means the B antigen is present.\nClumping with both means group AB.\nNo clumping with anti-A or anti-B means group O.\nClumping with anti-D means Rhesus positive; no clumping means Rhesus negative.\n\nWhy it works\nAn antigen is a marker on the surface of the red cell. An antibody that matches it sticks the cells together. So clumping shows which markers are there.\n\nMistakes to avoid\nNever use one stirrer for two drops. It carries antiserum across and can cause false clumping.",
           null
         ],
         [
@@ -148,7 +148,7 @@
       "q": [
         [
           "How do you check an electrocardiogram machine before use, and what do the PR (PR interval (time from the start of the P wave to the start of the QRS complex) (time from the start of the P wave to the start of the QRS complex (electrical activation of the ventricles)), the time from the start of the P wave to the start of the QRS complex) and R-R (interval between successive R waves on an electrocardiogram) intervals tell you?",
-          "1 mV = 10 mm, speed 25 mm/s. PR (PR interval (time from the start of the P wave to the start of the QRS complex) (time from the start of the P wave to the start of the QRS complex (electrical activation of the ventricles)), the time from the start of the P wave to the start of the QRS complex) 0.12-0.20 s. R-R (interval between successive R waves on an electrocardiogram) gives heart rate and regularity."
+          "Check calibration: a 1 millivolt (mV) signal should produce a 10 millimetre (mm) deflection, and the paper speed should be 25 mm per second (mm/s). The PR interval is normally 0.12–0.20 seconds. It measures conduction from the atria towards the ventricles. The R–R interval is the time between successive R waves; it helps assess heart rate and whether the rhythm is regular."
         ],
         [
           "When measuring blood pressure, which sounds mark the systolic and diastolic readings?",
@@ -218,7 +218,7 @@
         ],
         [
           "Phases of the cardiac cycle",
-          "## What is one cardiac cycle?\nOne cardiac cycle is one complete heartbeat: the atria and ventricles contract and relax in a coordinated sequence. At a heart rate of about 75 beats per minute, one cycle lasts roughly 0.8 seconds.\n## The three main phases\n1. **Atrial systole (about 0.1 s):** the atria contract and push the remaining blood into the relaxed ventricles. The atrioventricular valves (mitral and tricuspid) are open; the aortic and pulmonary valves are closed.\n2. **Ventricular systole (about 0.3 s):** the ventricles contract. At first all valves are briefly closed while pressure rises (isovolumetric contraction). When ventricular pressure exceeds the pressure in the aorta and pulmonary artery, the semilunar valves open and blood is ejected. The AV (atrioventricular) (atrioventricular) valves remain closed.\n3. **Complete cardiac diastole (about 0.4 s):** the atria and ventricles relax. At first all valves are briefly closed while the ventricles relax (isovolumetric relaxation). When ventricular pressure falls below atrial pressure, the AV valves open and the ventricles fill.\n## How to remember it\nAtria top up the ventricles → ventricles pump blood out → all chambers relax and refill. The phases overlap in a continuous cycle; the durations change when the heart rate changes."
+          "## What is one cardiac cycle?\nOne cardiac cycle is one complete heartbeat: the atria and ventricles contract and relax in a coordinated sequence. At a heart rate of about 75 beats per minute, one cycle lasts roughly 0.8 seconds.\n## The three main phases\n1. **Atrial systole (about 0.1 s):** the atria contract and push the remaining blood into the relaxed ventricles. The atrioventricular valves (mitral and tricuspid) are open; the aortic and pulmonary valves are closed.\n2. **Ventricular systole (about 0.3 s):** the ventricles contract. At first all valves are briefly closed while pressure rises (isovolumetric contraction). When ventricular pressure exceeds the pressure in the aorta and pulmonary artery, the semilunar valves open and blood is ejected. The atrioventricular (AV) valves remain closed.\n3. **Complete cardiac diastole (about 0.4 s):** the atria and ventricles relax. At first all valves are briefly closed while the ventricles relax (isovolumetric relaxation). When ventricular pressure falls below atrial pressure, the AV valves open and the ventricles fill.\n## How to remember it\nAtria top up the ventricles → ventricles pump blood out → all chambers relax and refill. The phases overlap in a continuous cycle; the durations change when the heart rate changes."
         ]
       ],
       "g": "Physiology"
@@ -387,7 +387,7 @@
         ],
         [
           "Which chemicals would push a neutral solution (pH (measure of how acidic or alkaline a solution is) 7) to be very acidic or very alkaline?",
-          "Acids: HCl (hydrochloric acid), H2SO4 (sulphuric acid), HNO3 (nitric acid). Bases: NaOH (sodium hydroxide), KOH (potassium hydroxide), Ca (calcium)(OH)2."
+          "Acids: HCl (hydrochloric acid), H2SO4 (sulphuric acid), HNO3 (nitric acid). Bases: NaOH (sodium hydroxide), KOH (potassium hydroxide), Ca(OH)2 (calcium hydroxide)."
         ],
         [
           "What do hypoglycaemia and hyperglycaemia mean?",
@@ -528,7 +528,7 @@
         ],
         [
           "Second Stannius ligature",
-          "At the atrioventricular groove: ventricle stops or beats slowly, mimicking AV (atrioventricular) (atrioventricular) block."
+          "At the atrioventricular groove: ventricle stops or beats slowly, mimicking atrioventricular (AV) block."
         ],
         [
           "Absolute vs relative refractory period",
@@ -624,7 +624,7 @@
       "l": [
         [
           "One formula for most tests",
-          "Test concentration = (optical density (the colour reading) (OD (optical density (absorbance))) test - OD blank) / (OD standard - OD blank) x standard concentration.\n\nIn plain language\nThe blank corrects for background colour from the reagents and cuvette. The standard is a sample with a known concentration. Comparing the test absorbance with the standard estimates the unknown concentration, provided the readings are in the method's linear range and the blank has been subtracted consistently."
+          "Test concentration = [(ODtest − ODblank) ÷ (ODstandard − ODblank)] × standard concentration.\n\nWhat the abbreviations mean\n- OD means optical density (also called absorbance): how much light a solution absorbs.\n- ODtest is the optical density of the unknown test sample.\n- ODblank is the optical density of the blank. Subtracting it removes background colour from the reagents and cuvette.\n- ODstandard is the optical density of the standard solution, whose concentration is already known.\n\nIn plain language\nThe blank corrects for background colour from the reagents and cuvette. The standard is a sample with a known concentration. Comparing the test absorbance with the standard estimates the unknown concentration, provided the readings are in the method's linear range and the blank has been subtracted consistently."
         ],
         [
           "Clearance",
@@ -811,7 +811,7 @@
       "i": "ECG (electrocardiogram), pulse, heart sounds and blood pressure.",
       "l": [
         [
-          "electrocardiogram (ECG)",
+          "Electrocardiogram (ECG)",
           "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS complex (electrical activation of the ventricles): the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR interval (time from the start of the P wave to the start of the QRS complex): time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.\n\nIn plain language\nThe ECG (electrocardiogram) does not record the mechanical squeeze directly; it records electrical changes that trigger it. The P wave represents atrial depolarisation, the QRS complex ventricular depolarisation, and the T wave ventricular repolarisation. Atrial repolarisation is usually hidden by the much larger QRS complex.",
           null
         ],
@@ -833,8 +833,8 @@
       ],
       "q": [
         [
-          "What does the PR interval (time from the start of the P wave to the start of the QRS complex) (time from the start of the P wave to the start of the QRS complex (electrical activation of the ventricles)) represent, and what is its normal length?",
-          "The time taken for the signal to pass from the atria to the ventricles. Normal is 0.12 to 0.20 seconds."
+          "What does the PR interval (time from the start of the P wave to the start of the QRS complex) represent, and what is its normal length?",
+          "The PR interval measures the time from the beginning of atrial electrical activation (the P wave) to the beginning of ventricular electrical activation (the QRS complex). It reflects conduction through the atria and atrioventricular node. Normal duration is 0.12–0.20 seconds."
         ],
         [
           "There are 23 small squares between two R waves. What is the heart rate?",
@@ -1143,7 +1143,7 @@
         ],
         [
           "Other ways to measure glucose",
-          "## Enzyme methods\nGlucose oxidase-peroxidase (read at 505 nanometres), hexokinase and glucose dehydrogenase (read at 340 nanometres).\n## Benedict's test\nReducing sugars turn blue copper into a brick-red solid when heated.\n## Fasting values\nNormal: 70 to 100 mg/dL (milligrams per decilitre). Pre-diabetes: 100 to 125. Diabetes: 126 or more.\n\nIn plain language\nDifferent enzyme methods measure glucose through different chemical reactions and wavelengths. Glucose oxidase-peroxidase makes a coloured product; hexokinase measures a reaction linked to NAD (nicotinamide adenine dinucleotide)(P)H change; glucose dehydrogenase uses a different enzyme reaction. Benedict's is a broad reducing-sugar test, not a specific quantitative glucose test.",
+          "## Enzyme methods\nGlucose oxidase-peroxidase (read at 505 nanometres), hexokinase and glucose dehydrogenase (read at 340 nanometres).\n## Benedict's test\nReducing sugars turn blue copper into a brick-red solid when heated.\n## Fasting values\nNormal: 70 to 100 mg/dL (milligrams per decilitre). Pre-diabetes: 100 to 125. Diabetes: 126 or more.\n\nIn plain language\nDifferent enzyme methods measure glucose through different chemical reactions and wavelengths. Glucose oxidase-peroxidase makes a coloured product; hexokinase measures a reaction linked to NAD(P)H (the reduced form of nicotinamide adenine dinucleotide or its phosphate-containing form) change; glucose dehydrogenase uses a different enzyme reaction. Benedict's is a broad reducing-sugar test, not a specific quantitative glucose test.",
           null
         ]
       ],
