@@ -1520,9 +1520,9 @@
       "question": "A chamber count gives 480 red cells in the five counted squares. Using the stated factor of 10,000, what is the red-cell count?",
       "answer": "4.8 million cells/µL",
       "options": [
-        "480,000 cells/µL",
-        "48 million cells/µL",
-        "4,800 cells/µL"
+        "480,000 red cells per microlitre of blood",
+        "48 million red cells per microlitre of blood",
+        "4,800 red cells per microlitre of blood"
       ],
       "explanation": "Multiply 480 by 10,000 = 4,800,000 cells/µL, or 4.8 million cells per microlitre."
     },
@@ -1568,9 +1568,9 @@
       "question": "A patient taking a drug develops marked skeletal-muscle weakness after the drug blocks nicotinic receptors at the neuromuscular junction. Which transmission step is impaired?",
       "answer": "Acetylcholine activation of the motor end-plate receptor",
       "options": [
-        "Calcium binding to haemoglobin",
+        "Calcium binding to haemoglobin in circulating red cells",
         "Noradrenaline release from sympathetic ganglia",
-        "Insulin binding to muscle glucose transporters"
+        "Insulin binding to glucose transporters in muscle cells"
       ],
       "explanation": "Nicotinic acetylcholine receptors at the motor end plate generate the end-plate potential. Blocking them impairs neuromuscular transmission."
     },
@@ -1628,9 +1628,9 @@
       "question": "During examination, a patient asks you to stop an uncomfortable procedure. What is the appropriate response?",
       "answer": "Stop, check their concerns and discuss whether to continue",
       "options": [
-        "Continue because consent was already given",
-        "Ask a relative to decide without the patient",
-        "Finish quickly without explaining"
+        "Continue because consent was already given earlier",
+        "Ask a relative to decide without checking with the patient",
+        "Finish quickly without explaining the next steps"
       ],
       "explanation": "Consent is ongoing. A patient can withdraw it; stop the procedure, address concerns and only continue if valid consent is given."
     },
@@ -1641,8 +1641,8 @@
       "answer": "Follow the laboratory rejection and recollection policy",
       "options": [
         "Guess the patient's identity from the request form",
-        "Label it using the next available patient's details",
-        "Process it and correct the label later"
+        "Label it using another patient's available details",
+        "Process it and correct the specimen label later"
       ],
       "explanation": "An unlabelled specimen cannot be reliably linked to a patient. Follow the identification and rejection policy and request recollection where required."
     },
@@ -1688,9 +1688,9 @@
       "question": "A solution turns violet after Biuret reagent is added. Which control should be used to check the reagent background?",
       "answer": "A reagent blank containing all reagents but no protein",
       "options": [
-        "A concentrated glucose standard",
-        "Distilled water added after the colour develops only",
-        "A sample containing extra protein"
+        "A concentrated glucose standard with known concentration",
+        "Distilled water added only after the colour develops",
+        "A sample containing extra protein for comparison"
       ],
       "explanation": "A reagent blank measures background absorbance from reagents and the instrument, allowing correction of the sample reading."
     },
@@ -1701,8 +1701,8 @@
       "answer": "Filtered glucose exceeds the renal reabsorptive capacity",
       "options": [
         "The kidneys normally secrete large amounts of glucose",
-        "Glucose is produced by the bladder",
-        "Urine glucose proves a urinary tract infection"
+        "Glucose is produced and released by the urinary bladder",
+        "Urine glucose proves that a urinary tract infection is present"
       ],
       "explanation": "When plasma glucose exceeds the renal threshold, filtered glucose can exceed proximal tubular reabsorption and appear in urine."
     },
@@ -1736,9 +1736,9 @@
       "question": "A fasting plasma glucose result is unexpectedly high, but the sample was left unseparated for several hours. What pre-analytical issue is relevant?",
       "answer": "Ongoing glycolysis by blood cells can lower measured glucose",
       "options": [
-        "Evaporation always raises glucose substantially",
-        "Haemolysis converts all glucose to glycogen",
-        "Light exposure converts glucose to protein"
+        "Evaporation always raises the measured glucose substantially",
+        "Haemolysis converts all glucose into stored glycogen",
+        "Light exposure converts dissolved glucose into protein"
       ],
       "explanation": "Blood cells continue consuming glucose after collection. Delayed separation can cause a falsely low result, so prompt processing or an appropriate inhibitor is important."
     },
@@ -1772,9 +1772,9 @@
       "question": "A protein sample gives a yellow colour after treatment with concentrated nitric acid. Which test is positive?",
       "answer": "Xanthoproteic test",
       "options": [
-        "Biuret test",
-        "Benedict test",
-        "Molisch test"
+        "Biuret test for peptide bonds in proteins",
+        "Benedict test for reducing sugars in solution",
+        "Molisch test for general carbohydrate detection"
       ],
       "explanation": "The xanthoproteic reaction nitrates aromatic amino-acid rings, producing a yellow colour that may deepen to orange in alkaline conditions."
     },
@@ -1800,7 +1800,7 @@
         "78 mmHg",
         "52 mmHg"
       ],
-      "explanation": "Pulse pressure = systolic − diastolic = 126 − 78 = 48 mmHg."
+      "explanation": "Pulse pressure = systolic − diastolic = 126 − 78 = 48 mmHg. It represents the difference between peak systolic and end-diastolic arterial pressure."
     },
     {
       "id": "PPQ151",
@@ -1860,7 +1860,7 @@
         "60 mL/hour",
         "240 mL/hour"
       ],
-      "explanation": "Average hourly output = 2,400 mL ÷ 24 hours = 100 mL/hour."
+      "explanation": "Average hourly output = 2,400 mL ÷ 24 hours = 100 mL/hour. This is an average; assess actual output over time and in relation to body weight and clinical state."
     },
     {
       "id": "PPQ156",
@@ -1906,7 +1906,7 @@
       "options": [
         "Diagnose a complete spinal cord lesion immediately",
         "Ignore the finding because reflexes are always symmetrical",
-        "Repeat only the visual-acuity test"
+        "Repeat only the visual-acuity examination"
       ],
       "explanation": "An absent reflex may reflect a local peripheral nerve, root, muscle or technical issue. Interpret it alongside strength, sensation and other reflexes."
     },
@@ -1976,9 +1976,9 @@
       "question": "During moderate exercise, ventilation rises. Which combination usually contributes?",
       "answer": "Increased tidal volume and breathing frequency",
       "options": [
-        "Reduced tidal volume and slower breathing",
-        "Increased residual volume alone",
-        "Complete cessation of expiratory flow"
+        "Reduced tidal volume with a slower breathing frequency",
+        "Increased residual volume without any other change",
+        "Complete cessation of expiratory airflow during exercise"
       ],
       "explanation": "Minute ventilation rises through increases in both tidal volume and respiratory rate, with the relative contribution varying with exercise intensity."
     },
@@ -2000,9 +2000,9 @@
       "question": "A pregnancy test detects human chorionic gonadotrophin. Which tissue produces this hormone after implantation?",
       "answer": "Syncytiotrophoblast",
       "options": [
-        "Corpus albicans",
-        "Endometrial glands",
-        "Anterior pituitary"
+        "Corpus albicans of the regressed ovarian follicle",
+        "Endometrial glands lining the uterine cavity",
+        "Anterior pituitary cells in the maternal brain"
       ],
       "explanation": "The syncytiotrophoblast of the developing placenta produces human chorionic gonadotrophin (hCG), which is detected by pregnancy tests."
     },
@@ -2028,7 +2028,7 @@
         "75%",
         "90%"
       ],
-      "explanation": "Percentage = (36 ÷ 45) × 100 = 80%."
+      "explanation": "Percentage = (36 ÷ 45) × 100 = 80%. Divide the number correct by the total number of questions, then multiply by 100."
     },
     {
       "id": "PPQ170",
@@ -2064,7 +2064,7 @@
         "3 mm",
         "9 mm"
       ],
-      "explanation": "Distance = speed × time = 2 mm/s × 3 s = 6 mm."
+      "explanation": "Distance = speed × time = 2 mm/s × 3 s = 6 mm. The calculation assumes the drum moves at a constant paper speed throughout the contraction."
     },
     {
       "id": "PPQ173",
@@ -2187,9 +2187,9 @@
       "question": "What is the main purpose of the counting chamber shown?",
       "answer": "Manual counting of cells in a known volume",
       "options": [
-        "Measuring haemoglobin absorbance",
-        "Separating serum from cells",
-        "Measuring blood pressure"
+        "Measuring haemoglobin concentration by light absorbance",
+        "Separating serum from blood cells by centrifugation",
+        "Measuring arterial blood pressure with a cuff"
       ],
       "explanation": "A haemocytometer has a ruled grid of known dimensions and depth, allowing cell concentration to be calculated from the number counted."
     },
@@ -2213,9 +2213,9 @@
       "question": "Which chamber of the heart is shown in this anatomical station image?",
       "answer": "Right ventricle",
       "options": [
-        "Left atrium",
-        "Right atrium",
-        "Left ventricle"
+        "Left atrium receiving blood from the pulmonary veins",
+        "Right atrium receiving blood from the venae cavae",
+        "Left ventricle pumping blood into the aorta"
       ],
       "explanation": "The right ventricle forms much of the anterior surface of the heart. Its internal features include trabeculae carneae and a moderator band."
     },
@@ -2278,9 +2278,9 @@
       "question": "The red sensory territory in this hand diagram is supplied by which nerve?",
       "answer": "Superficial branch of the radial nerve",
       "options": [
-        "Median nerve",
-        "Ulnar nerve",
-        "Musculocutaneous nerve"
+        "Median nerve supplying the palmar lateral three-and-a-half fingers",
+        "Ulnar nerve supplying the medial one-and-a-half fingers",
+        "Musculocutaneous nerve supplying the lateral forearm skin"
       ],
       "explanation": "The superficial branch of the radial nerve supplies much of the dorsolateral hand skin. The median and ulnar nerves supply other distinct territories."
     },
@@ -2343,9 +2343,9 @@
       "question": "What is the purpose of the stand shown?",
       "answer": "To hold erythrocyte sedimentation tubes vertically",
       "options": [
-        "To rotate a centrifuge rotor",
-        "To measure haemoglobin absorbance",
-        "To deliver electrical pulses"
+        "To rotate a centrifuge rotor at a set speed",
+        "To measure haemoglobin absorbance in a cuvette",
+        "To deliver electrical pulses to a nerve preparation"
       ],
       "explanation": "The Westergren stand keeps the sedimentation tube upright and undisturbed while the erythrocyte sedimentation rate is measured."
     },
@@ -2361,6 +2361,66 @@
         "Recording muscle contraction"
       ],
       "explanation": "A staining rack holds microscope slides securely while stains and rinses are applied."
+    },
+    {
+      "id": "PPQ196",
+      "topicIndex": 4,
+      "question": "A laboratory prepares 2 mL of a 1:10 dilution. What final volume is required if the sample volume is 2 mL?",
+      "answer": "20 mL",
+      "options": [
+        "10 mL total volume for the diluted sample",
+        "5 mL total volume for the diluted sample",
+        "40 mL total volume for the diluted sample"
+      ],
+      "explanation": "For a 1:10 dilution, the sample is one-tenth of the final volume. Final volume = 2 mL × 10 = 20 mL; add 18 mL diluent."
+    },
+    {
+      "id": "PPQ197",
+      "topicIndex": 5,
+      "question": "A blood specimen arrives with a leaking container. What is the safest action?",
+      "answer": "Do not process it; follow the spill and recollection procedure",
+      "options": [
+        "Wipe the outside and open it on the bench",
+        "Transfer it without protective equipment",
+        "Store it with intact samples for later"
+      ],
+      "explanation": "A leaking specimen presents an exposure risk. Use the laboratory spill and exposure procedure, appropriate protective equipment and recollection policy."
+    },
+    {
+      "id": "PPQ198",
+      "topicIndex": 9,
+      "question": "A glucose assay gives a test absorbance of 0.45 and a standard absorbance of 0.30. The standard is 4 mmol/L. What is the test concentration?",
+      "answer": "6 mmol/L",
+      "options": [
+        "3 mmol/L under the same assay conditions",
+        "4 mmol/L under the same assay conditions",
+        "8 mmol/L under the same assay conditions"
+      ],
+      "explanation": "Ctest = (ODtest ÷ ODstandard) × Cstandard = (0.45 ÷ 0.30) × 4 = 6 mmol/L, assuming a linear assay response."
+    },
+    {
+      "id": "PPQ199",
+      "topicIndex": 10,
+      "question": "A solution has transmittance of 10%. What is its absorbance?",
+      "answer": "1.00",
+      "options": [
+        "0.10 when expressed as absorbance",
+        "0.50 when expressed as absorbance",
+        "2.00 when expressed as absorbance"
+      ],
+      "explanation": "Convert 10% transmittance to T = 0.10. Absorbance = −log10(0.10) = 1.00."
+    },
+    {
+      "id": "PPQ200",
+      "topicIndex": 21,
+      "question": "A student answers 42 of 50 questions correctly. What is the score as a percentage?",
+      "answer": "84%",
+      "options": [
+        "72% of the questions answered correctly",
+        "80% of the questions answered correctly",
+        "92% of the questions answered correctly"
+      ],
+      "explanation": "Percentage = (correct answers ÷ total questions) × 100 = (42 ÷ 50) × 100 = 84%."
     }
   ]
 }
