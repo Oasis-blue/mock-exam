@@ -806,82 +806,103 @@
     {
       "image": "image-084.jpg",
       "reason": "Embedded in the PQ question data; preserve until its specific question association is verified."
+    }
+  ],
+  "mockExamImageBank": [
+    {
+      "sourceKey": "0",
+      "file": "image-140.jpg",
+      "label": "Haemoglobin meter (haemoglobinometer)"
     },
     {
-      "image": "image-140.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "1",
+      "file": "image-141.jpg",
+      "label": "Red cell pipette"
     },
     {
-      "image": "image-141.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "2",
+      "file": "image-142.jpg",
+      "label": "Haemocytometer"
     },
     {
-      "image": "image-142.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "3",
+      "file": "image-143.jpg",
+      "label": "Neutrophil"
     },
     {
-      "image": "image-143.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "4",
+      "file": "image-144.jpg",
+      "label": null
     },
     {
-      "image": "image-144.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "5",
+      "file": "image-145.jpg",
+      "label": "Westergren stand"
     },
     {
-      "image": "image-145.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "6",
+      "file": "image-146.jpg",
+      "label": "Microhaematocrit centrifuge"
     },
     {
-      "image": "image-146.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "7",
+      "file": "image-147.jpg",
+      "label": null
     },
     {
-      "image": "image-147.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "8",
+      "file": "image-148.jpg",
+      "label": null
     },
     {
-      "image": "image-148.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "9",
+      "file": "image-149.jpg",
+      "label": null
     },
     {
-      "image": "image-149.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "10",
+      "file": "image-150.jpg",
+      "label": null
     },
     {
-      "image": "image-150.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "11",
+      "file": "image-151.jpg",
+      "label": null
     },
     {
-      "image": "image-151.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "12",
+      "file": "image-152.jpg",
+      "label": null
     },
     {
-      "image": "image-152.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "13",
+      "file": "image-153.jpg",
+      "label": null
     },
     {
-      "image": "image-153.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "14",
+      "file": "image-154.jpg",
+      "label": null
     },
     {
-      "image": "image-154.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "15",
+      "file": "image-155.jpg",
+      "label": null
     },
     {
-      "image": "image-155.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "16",
+      "file": "image-156.jpg",
+      "label": null
     },
     {
-      "image": "image-156.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "17",
+      "file": "image-157.jpg",
+      "label": null
     },
     {
-      "image": "image-157.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
-    },
-    {
-      "image": "image-158.jpg",
-      "reason": "Embedded in the MI image bank; key-to-question/station mapping needs a dedicated crosswalk."
+      "sourceKey": "18",
+      "file": "image-158.jpg",
+      "label": "Peak flow meter"
     }
   ]
 }
