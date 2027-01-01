@@ -47,7 +47,25 @@ function head(t,p){return '<div class="head"><h2>'+t+'</h2><p>'+p+'</p></div>'}
 function filtered(){return topics.filter(t=>subject==="All"||t.g===subject)}
 function filters(){return '<div class="filters">'+["All","Physiology","Biochemistry"].map(x=>'<button class="chip" data-sub="'+x+'" aria-pressed="'+(subject===x)+'">'+x+'</button>').join("")+'</div>'}
 function cards(){return '<div class="grid">'+filtered().map(t=>'<button class="topic" data-topic="'+topics.indexOf(t)+'"><span class="tag">'+esc(t.g)+'</span><strong>'+esc(t.n)+'</strong><small>'+t.l.length+' guide sections · '+t.q.length+' questions</small></button>').join("")+'</div>'}
-function studyImages(t,lesson){if(!visualData)return "";const title=String(lesson[0]||"").toLowerCase();let picks=[];if(/blood pressure/.test(title))picks=visualData.galleries.flatMap(g=>g.items).filter(x=>/blood pressure monitor/.test(x.name)).slice(0,1);else if(/lung volumes|forced breathing|peak flow/.test(title))picks=visualData.galleries.flatMap(g=>g.items).filter(x=>/peak flow meter|incentive spirometer/.test(x.name)).slice(0,2);else if(/frog heart|cardiac cycle/.test(title))picks=visualData.galleries.flatMap(g=>g.items).filter(x=>/heart muscle cannot be tetanised|first stannius ligature/.test(x.name)).slice(0,2);else if(/urine/.test(title))picks=[];return picks.length?'<div class="study-visuals"><p class="progress">Related practical visuals</p>'+picks.map(x=>visualImg(x.images[0],x.name)+'<p class="muted">'+esc(x.name)+': '+esc(x.description)+'</p>').join("")+'</div>':""}
+function studyImages(t,lesson){
+ if(!visualData)return "";
+ const title=String(lesson[0]||"").toLowerCase();
+ const all=visualData.galleries.flatMap(g=>g.items);
+ let names=[];
+ if(/blood pressure/.test(title))names=["Digital blood pressure monitor"];
+ else if(/peak flow/.test(title))names=["Peak flow meter"];
+ else if(/haemoglobin estimation|sahli/.test(title))names=["Haemoglobin meter (haemoglobinometer)","Haemolysing rod"];
+ else if(/differential white blood cell|blood film/.test(title))names=["Neutrophil","Eosinophil (with a neutrophil)","Basophil","Monocyte","Lymphocyte"];
+ else if(/blood grouping/.test(title))names=["White tile","Anti-A serum (blue)","Anti-B serum (yellow)","Anti-D serum (colourless)"];
+ else if(/erythrocyte sedimentation|westergren/.test(title))names=["Westergren stand","Westergren tube"];
+ else if(/twitch$|simple muscle twitch/.test(title))names=["Kymograph","Simple muscle twitch"];
+ else if(/summation|tetanus|fatigue/.test(title))names=["Summation","Tetanus","Fatigue"];
+ else if(/intestinal smooth muscle/.test(title))names=["Smooth muscle experiment set-up","Smooth muscle drug recording"];
+ else if(/frog heart|cardiac cycle|phases of the cardiac/.test(title))names=["Heart muscle cannot be tetanised","First Stannius ligature"];
+ else if(/equipment/.test(title))names=["Kymograph","Smooth muscle experiment set-up"];
+ const picks=names.map(name=>all.find(x=>x.name===name)).filter(Boolean);
+ return picks.length?'<div class="study-visuals"><p class="progress">Related practical visuals · also in the Gallery</p>'+picks.map(x=>x.images.map(n=>visualImg(n,x.name)).join("")+'<p class="muted"><strong>'+esc(x.name)+'</strong>: '+esc(x.description)+'</p>').join("")+'</div>':"";
+}
 function studySearchResults(q){
  const needle=String(q||"").trim().toLocaleLowerCase();
  if(!needle)return '<p class="muted search-hint">Search topics, practical guides, explanations and exam questions.</p>';
