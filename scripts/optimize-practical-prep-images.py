@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 IMAGE_DIR = ROOT / "practical-prep" / "assets" / "images"
 
 def main():
-    originals = sorted(IMAGE_DIR.glob("image-*.jpg"))
+    originals = sorted(IMAGE_DIR.glob("*.jpg"))
     if not originals:
         raise SystemExit(f"No source JPEGs found in {IMAGE_DIR}")
 

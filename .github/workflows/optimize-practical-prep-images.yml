@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "practical-prep/assets/images/image-*.jpg"
+      - "practical-prep/assets/images/*.jpg"
       - "scripts/optimize-practical-prep-images.py"
       - ".github/workflows/optimize-practical-prep-images.yml"
   workflow_dispatch:
