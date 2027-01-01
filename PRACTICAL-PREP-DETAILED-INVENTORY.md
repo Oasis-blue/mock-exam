@@ -102,3 +102,17 @@ Keep these as separate, contextual tools initially:
 5. Preserve the flashcard and theme storage keys, or implement and test a backwards-compatible migration.
 6. Keep similarly named topic records separate until a human-reviewed content crosswalk confirms whether they are duplicates.
 7. The counts above are source inventory counts, not a claim that content has already been imported into a replacement application.
+
+
+## Embedded image payload audit
+
+A source-wide scan found **158 unique embedded JPEG payloads** (approximately 6.7 MB decoded). The clearly identified collections account for:
+- Histology atlas: 48 image payloads across 24 entries (two image variants per entry).
+- Anatomy stations: 21 image payloads.
+- Apparatus/cell identification bank: 14 image payloads.
+- Named Physiology galleries: 45 image payloads.
+- Mock-exam image lookup: 19 image payloads.
+
+The remaining 11 payloads occur in other embedded content/reference structures and still need to be traced to their exact labels and uses. Do not discard them as duplicates or orphaned files without checking those references.
+
+The first preview intentionally does not copy these embedded images yet. Image extraction must be accompanied by a manifest that records the original data reference, displayed label, related topic/station, and any secondary/answer image. This is necessary to avoid pairing a correct label with the wrong specimen or diagram.
