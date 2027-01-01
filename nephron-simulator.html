@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nephron and diuretics simulator</title>
+<meta name="claude:search" content="An interactive nephron diagram with flowing filtrate. Tap each segment to learn what it reabsorbs, switch on diuretics such as furosemide, thiazides, acetazolamide and amiloride, change ADH and aldosterone, and see sodium, water and potassium handling change.">
+<style>
+:root{--bg:#f3f6f8;--fg:#14232e;--mute:#5a6b76;--card:#fff;--line:#c5d0d7;--na:#e08a00;--med:#7a5a3a;--c1:#2a9d8f;--c2:#4f8ad9;--c3:#8e5bd0;--c4:#d0578f;--c5:#5a9e3a;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a22;--fg:#e6eef2;--mute:#9db0bb;--card:#17232c;--line:#3a4b57;--na:#ffc533;--med:#d9a25e;--c1:#4ac7b8;--c2:#7eb0f5;--c3:#b99af0;--c4:#f08ab8;--c5:#86cf63;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a22;--fg:#e6eef2;--mute:#9db0bb;--card:#17232c;--line:#3a4b57;--na:#ffc533;--med:#d9a25e;--c1:#4ac7b8;--c2:#7eb0f5;--c3:#b99af0;--c4:#f08ab8;--c5:#86cf63;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:14px}
+h1{font-size:1.25rem;margin:0 0 8px}
+h2{font-size:1rem;margin:16px 0 6px}
+svg{display:block;width:100%;background:var(--card);border-radius:6px}
+text{fill:var(--fg);font-size:11px}
+.seg{fill:none;stroke-linecap:round;transition:stroke-width .3s}
+.hit{fill:none;stroke:transparent;stroke-width:30;cursor:pointer}
+.hit:focus-visible{outline:2px solid var(--fg)}
+#info{background:var(--card);border-radius:6px;padding:10px 12px;margin:8px 0;min-height:7em}
+#info p{margin:6px 0}
+.row{display:flex;gap:8px;margin:8px 0}
+button,select{font:inherit;padding:10px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+button{flex:1}
+select{display:block;width:100%}
+label.f{display:block;margin:10px 0}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:8px 0}
+.chk input{margin-top:4px}
+.br{display:flex;align-items:center;gap:8px;margin:5px 0}
+.br span{width:118px;color:var(--mute);font-size:13px}
+.br b{width:34px;text-align:right}
+.tr{flex:1;height:12px;background:var(--card);border-radius:6px;position:relative}
+.tr i{display:block;height:100%;background:var(--na);border-radius:6px;transition:width .3s}
+.tr u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--fg);transition:none}
+#eff,#notes{margin:6px 0;padding-left:18px}
+.mute{color:var(--mute)}
+</style></head><body><main>
+<h1>Nephron and diuretics</h1>
+<svg id="g" viewBox="0 0 360 430" role="img" aria-label="Nephron diagram. Tap a segment for details."></svg>
+<div class="row"><button id="play"></button></div>
+<div id="info"><p class="mute">Tap any part of the nephron to see what happens there. Orange dots are sodium: watch them thin out as the filtrate flows, and the tube narrow as water is reabsorbed.</p></div>
+
+<h2>Sodium left in the tubule (% of filtered)</h2>
+<div id="bars"></div>
+<p class="mute" style="margin:2px 0">The black tick marks normal.</p>
+<p id="read"></p>
+<ul id="eff"></ul>
+
+<h2>Change the scenario</h2>
+<label class="f">Preset<select id="m"></select></label>
+<div class="chk"><input type="checkbox" id="lo"><label for="lo">Loop diuretic (furosemide): blocks NKCC2</label></div>
+<div class="chk"><input type="checkbox" id="th"><label for="th">Thiazide (bendroflumethiazide): blocks NCC</label></div>
+<div class="chk"><input type="checkbox" id="ac"><label for="ac">Acetazolamide: blocks carbonic anhydrase</label></div>
+<div class="chk"><input type="checkbox" id="ks"><label for="ks">K⁺-sparing (amiloride or spironolactone)</label></div>
+<div class="chk"><input type="checkbox" id="sg"><label for="sg">SGLT2 inhibitor (empagliflozin)</label></div>
+<div class="chk"><input type="checkbox" id="ma"><label for="ma">Mannitol: osmotic diuretic</label></div>
+<label class="f">ADH<select id="adh"><option value="none">Absent (diabetes insipidus)</option><option value="normal" selected>Normal</option><option value="high">High (dehydrated)</option></select></label>
+<label class="f">Aldosterone<select id="ald"><option value="low">Low</option><option value="normal" selected>Normal</option><option value="high">High</option></select></label>
+<h2>About the drugs you switched on</h2>
+<ul id="notes"><li class="mute">None yet.</li></ul>
+<p class="mute">A simplified model with round numbers to show the logic. Real nephrons adapt over days, and doses matter.</p>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+const PATH={pct:"M72 72 C95 40 110 104 132 72 S170 40 182 88",dl:"M182 88 L182 330 Q182 352 206 352",tal:"M206 352 Q230 352 230 330 L230 140",dct:"M230 140 C245 100 268 180 290 140",cd:"M290 140 L290 392"};
+const COL={gl:"--c5",pct:"--c1",dl:"--c2",tal:"--c3",dct:"--c4",cd:"--c5"};
+const FLOW=["pct","dl","tal","dct","cd"];
+const TXT={
+gl:["Glomerulus and Bowman’s capsule","Plasma is filtered under pressure: about 180 L a day (GFR about 125 mL/min). Water, ions, glucose and amino acids pass through. Cells and most protein stay in the blood.","NSAIDs narrow the afferent arteriole and ACE inhibitors widen the efferent one. Both lower GFR."],
+pct:["Proximal convoluted tubule (PCT)","Reabsorbs about two thirds of the filtered Na⁺ and water, in proportion, so the fluid stays isosmotic. Also takes back all the glucose (SGLT2) and amino acids, most bicarbonate (carbonic anhydrase) and much K⁺. The Na⁺/K⁺-ATPase on the blood side drives it. Secretes organic acids and bases, including urate and many drugs.","Acetazolamide, SGLT2 inhibitors and mannitol act here."],
+dl:["Descending limb","Permeable to water (aquaporin-1) but not to Na⁺. Water is pulled out into the salty medulla, so the filtrate becomes more concentrated, up to about 1200 mOsm at the tip.","Loop diuretics wash out the medullary gradient, so less water is pulled out here."],
+tal:["Thick ascending limb","Impermeable to water. NKCC2 moves Na⁺, K⁺ and 2Cl⁻ out, which builds the medullary gradient and dilutes the filtrate. K⁺ leaks back through ROMK, making the lumen positive, which pushes Ca²⁺ and Mg²⁺ out between the cells. Reabsorbs about 25% of filtered Na⁺.","Loop diuretics block NKCC2. They are the most powerful diuretics."],
+dct:["Distal convoluted tubule (DCT)","Impermeable to water, so it keeps diluting the filtrate. NCC (Na⁺/Cl⁻) reabsorbs about 5% of filtered Na⁺. Ca²⁺ is reabsorbed here through TRPV5, stimulated by PTH.","Thiazides block NCC. Na⁺ is lost, but Ca²⁺ reabsorption rises."],
+cd:["Collecting duct","Principal cells: aldosterone raises ENaC and the Na⁺/K⁺-ATPase, so Na⁺ is reabsorbed and K⁺ is secreted through ROMK. ADH inserts aquaporin-2, letting water follow the medullary gradient out. Intercalated cells secrete H⁺ or bicarbonate to fine-tune acid–base.","Amiloride blocks ENaC. Spironolactone blocks the aldosterone receptor."]};
+const DR={
+lo:["Loop diuretic","Site: NKCC2, thick ascending limb. Use: oedema, heart failure, pulmonary oedema. Adverse: low K⁺, Mg²⁺ and Ca²⁺, high urate, ototoxicity, metabolic alkalosis."],
+th:["Thiazide","Site: NCC, DCT. Use: hypertension, mild oedema, calcium stones, nephrogenic diabetes insipidus. Adverse: low Na⁺ and K⁺, high Ca²⁺, urate and glucose, metabolic alkalosis."],
+ac:["Acetazolamide","Site: carbonic anhydrase, PCT. Use: glaucoma, altitude sickness, alkalinising urine. Adverse: metabolic acidosis from bicarbonate loss, low K⁺. The effect is self-limiting because later segments compensate."],
+ks:["K⁺-sparing diuretic","Site: ENaC (amiloride) or aldosterone receptor (spironolactone), collecting duct. Use: added to loops or thiazides, heart failure, hyperaldosteronism. Adverse: high K⁺. Spironolactone can cause gynaecomastia."],
+sg:["SGLT2 inhibitor","Site: SGLT2, PCT. Glucose appears in the urine. Use: type 2 diabetes, heart failure, chronic kidney disease. Adverse: genital infections, volume depletion. Only a mild natriuresis."],
+ma:["Mannitol","Freely filtered but not reabsorbed, so it holds water in the PCT and descending limb. Use: raised intracranial pressure. Adverse: can expand blood volume at first, so avoid in heart failure. Loses more water than Na⁺."]};
+const PRE={"Normal":[0,0,0,0,0,0,"normal","normal"],"Loop diuretic":[1,0,0,0,0,0,"normal","normal"],"Thiazide":[0,1,0,0,0,0,"normal","normal"],"Loop + thiazide":[1,1,0,0,0,0,"normal","normal"],"Acetazolamide":[0,0,1,0,0,0,"normal","normal"],"K⁺-sparing diuretic":[0,0,0,1,0,0,"normal","normal"],"SGLT2 inhibitor":[0,0,0,0,1,0,"normal","normal"],"Mannitol":[0,0,0,0,0,1,"normal","normal"],"Diabetes insipidus (no ADH)":[0,0,0,0,0,0,"none","normal"],"Dehydration (high ADH and aldosterone)":[0,0,0,0,0,0,"high","high"],"Hyperaldosteronism":[0,0,0,0,0,0,"normal","high"]};
+for(const k in PRE)$('m').add(new Option(k));
+const IDS=["lo","th","ac","ks","sg","ma"];
+function opts(){const o={adh:$('adh').value,ald:$('ald').value};IDS.forEach(i=>o[i]=$(i).checked);return o}
+function calc(o){
+ const sp=(o.ac?.8:1)*(o.sg?.95:1)*(o.ma?.92:1),ald={low:.4,normal:1,high:1.8}[o.ald],adh={none:0,normal:1,high:1.2}[o.adh];
+ const pct=65*sp,a1=100-pct;
+ const tal=Math.min(32,.714*(o.lo?.3:1)*a1),a2=a1-tal;
+ const dct=Math.min(8,.5*(o.th?.2:1)*a2),a3=a2-dct;
+ const cap=4*ald*(o.ks?.6:1),cd=Math.min(.8*a3,cap),a4=a3-cd;
+ const pctW=65*sp*(o.ma?.85:1),G=Math.min(1.2,tal/25);
+ const dlW=Math.min(100-pctW,15*G),w2=100-pctW-dlW;
+ const cdW0=Math.min(w2,19.5,(8+11*adh)*(.6+.4*Math.min(1,G)));
+ const w4=Math.max(w2-cdW0,.35*a4);
+ return{pct,tal,dct,cd,a1,a2,a3,a4,pctW,dlW,cdW:w2-w4,w2,w4,ksec:(a3/5)*(cap/4)};
+}
+const NORM=calc({adh:"normal",ald:"normal"});
+const fmt=v=>v<10?v.toFixed(1):Math.round(v);
+// build svg
+let h=`<defs><linearGradient id="md" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--med)" stop-opacity=".04"/><stop offset="1" stop-color="var(--med)" stop-opacity=".38"/></linearGradient></defs>
+<rect x="0" y="170" width="360" height="240" fill="url(#md)"/><line x1="0" x2="360" y1="170" y2="170" stroke="var(--line)" stroke-dasharray="3 4"/>
+<text x="8" y="14">Cortex</text><text x="8" y="166">Medulla</text><text x="8" y="186">300 mOsm</text><text x="8" y="404">1200 mOsm</text>
+<text x="10" y="112">Glomerulus</text><text x="100" y="34">PCT</text><text x="248" y="106">DCT</text>
+<text x="92" y="250">Descending</text><text x="92" y="262">limb</text><text x="238" y="250">Thick</text><text x="238" y="262">ascending</text><text x="238" y="274">limb</text><text x="300" y="250">Collecting</text><text x="300" y="262">duct</text>
+<path id="halo" class="seg" d="" stroke="var(--fg)" opacity=".3"/>
+<circle class="seg" cx="48" cy="72" r="22" style="fill:var(--card);stroke:var(--c5);stroke-width:4"/><path d="M36 72q6-12 12 0t12 0" fill="none" stroke="var(--c5)" stroke-width="2.5"/>`;
+FLOW.forEach(k=>h+=`<path id="s_${k}" class="seg" d="${PATH[k]}" style="stroke:var(${COL[k]})"/>`);
+h+=`<path id="flow" d="${FLOW.map(k=>PATH[k]).join(' ')}" fill="none" stroke="none"/><g id="dots"></g>`;
+h+=`<circle class="hit" data-s="gl" tabindex="0" role="button" aria-label="Glomerulus" cx="48" cy="72" r="30" style="fill:transparent;stroke:none;cursor:pointer"/>`;
+FLOW.forEach(k=>h+=`<path class="hit" data-s="${k}" tabindex="0" role="button" aria-label="${TXT[k][0]}" d="${PATH[k]}"/>`);
+$('g').innerHTML=h;
+const ND=36;let dots='';for(let i=0;i<ND;i++)dots+=`<circle r="3" fill="var(--na)"/>`;$('dots').innerHTML=dots;
+const segEls=FLOW.map(k=>$('s_'+k)),lens=segEls.map(e=>e.getTotalLength()),L=lens.reduce((a,b)=>a+b,0),flow=$('flow'),dotEls=[...$('dots').children];
+let R,sel=null,run=!matchMedia('(prefers-reduced-motion:reduce)').matches,off=0,last;
+function update(){
+ const o=opts();R=calc(o);
+ const W=[100,100-R.pctW,R.w2,R.w4],wd=v=>(4+.12*v).toFixed(1);
+ const ws={pct:(W[0]+W[1])/2,dl:(W[1]+W[2])/2,tal:W[2],dct:W[2],cd:(W[2]+W[3])/2};
+ FLOW.forEach(k=>$('s_'+k).style.strokeWidth=wd(ws[k]));
+ const v=[100,R.a1,R.a2,R.a3,R.a4],n=[100,35,10,5,1],lb=["Filtered","After PCT","After loop of Henle","After DCT","In urine"];
+ $('bars').innerHTML=lb.map((t,i)=>`<div class="br"><span>${t}</span><div class="tr"><i style="width:${v[i]}%"></i><u style="left:${n[i]}%"></u></div><b>${fmt(v[i])}</b></div>`).join('');
+ const na=R.a4,w=R.w4;
+ const nc=na<=1.3?"normal":na<=3?"mildly increased":na<=8?"increased":"very high";
+ const wc=w<=.8?"low, concentrated urine":w<=1.3?"normal":w<=3?"mildly increased":w<=8?"increased":"very high";
+ $('read').innerHTML=`<b>Sodium excreted:</b> ${fmt(na)}% of filtered (${nc}). <b>Water excreted:</b> ${fmt(w)}% of filtered (${wc}).`;
+ const e=[];
+ if(R.ksec>1.5)e.push("Blood K⁺ tends to fall: more Na⁺ reaches the collecting duct, so more K⁺ is secreted there.");
+ else if(R.ksec<.75)e.push("Blood K⁺ tends to rise: less K⁺ is secreted in the collecting duct.");
+ if(o.lo)e.push("Medullary gradient washed out: the urine cannot be concentrated.");
+ if(o.adh==="none")e.push("No aquaporin-2 in the collecting duct: dilute urine in large volumes.");
+ if(o.adh==="high"&&!o.lo)e.push("Aquaporin-2 fully open: water is reclaimed and urine is concentrated.");
+ if(o.ald==="high")e.push("High aldosterone: Na⁺ retained, more K⁺ and H⁺ lost.");
+ if(o.ald==="low"&&!o.ks)e.push("Low aldosterone: Na⁺ wasting and K⁺ retention.");
+ if(o.ac)e.push("Bicarbonate lost in the urine: metabolic acidosis.");
+ if(o.sg)e.push("Glucose appears in the urine.");
+ if(o.ma)e.push("Osmotic effect: more water than sodium is lost.");
+ $('eff').innerHTML=e.length?e.map(x=>`<li>${x}</li>`).join(''):'<li class="mute">Normal handling.</li>';
+ const a=IDS.filter(i=>o[i]);
+ $('notes').innerHTML=a.length?a.map(i=>`<li><b>${DR[i][0]}.</b> ${DR[i][1]}</li>`).join(''):'<li class="mute">None yet.</li>';
+ info();
+}
+function info(){
+ if(!sel){return}
+ const t=TXT[sel],r=R;let live;
+ if(sel==="gl")live="Filtered Na⁺: 100%. This is the reference for every other number.";
+ if(sel==="pct")live=`Na⁺ reabsorbed here: ${fmt(r.pct)}% of filtered. Water: ${fmt(r.pctW)}%.`;
+ if(sel==="dl")live=`Na⁺ reabsorbed: none. Water: ${fmt(r.dlW)}% of filtered.`;
+ if(sel==="tal")live=`Na⁺ reabsorbed here: ${fmt(r.tal)}% of filtered. Water: none.`;
+ if(sel==="dct")live=`Na⁺ reabsorbed here: ${fmt(r.dct)}% of filtered. Water: none.`;
+ if(sel==="cd")live=`Na⁺ reabsorbed here: ${fmt(r.cd)}% of filtered. Water: ${fmt(r.cdW)}%. K⁺ secretion: ${r.ksec.toFixed(1)}× normal.`;
+ $('info').innerHTML=`<b>${t[0]}</b><p>${t[1]}</p><p><b>In this scenario:</b> ${live}</p><p><b>Drugs:</b> ${t[2]}</p>`;
+ const p=sel==="gl"?"":PATH[sel];
+ $('halo').setAttribute('d',p);$('halo').style.strokeWidth=p?(+$('s_'+sel).style.strokeWidth+7):0;
+}
+function pick(k){sel=k;info()}
+$('g').addEventListener('click',e=>{const s=e.target.closest('[data-s]');if(s)pick(s.dataset.s)});
+$('g').addEventListener('keydown',e=>{if(e.key==="Enter"||e.key===" "){const s=e.target.closest('[data-s]');if(s){e.preventDefault();pick(s.dataset.s)}}});
+function naAt(s){
+ const st=[[100,R.a1],[R.a1,R.a1],[R.a1,R.a2],[R.a2,R.a3],[R.a3,R.a4]];
+ let i=0;while(i<4&&s>lens[i]){s-=lens[i];i++}
+ const u=Math.min(1,s/lens[i]);return st[i][0]+(st[i][1]-st[i][0])*u;
+}
+function frame(){
+ dotEls.forEach((d,i)=>{const s=((off+i*L/ND)%L+L)%L,p=flow.getPointAtLength(s),f=naAt(s)/100;
+  d.setAttribute('cx',p.x);d.setAttribute('cy',p.y);d.setAttribute('r',(1.2+3*Math.sqrt(f)).toFixed(2));d.setAttribute('opacity',(.25+.75*Math.sqrt(f)).toFixed(2))});
+ $('play').textContent=run?'Pause flow':'Play flow';
+}
+$('play').onclick=()=>{run=!run;frame()};
+$('m').onchange=()=>{const a=PRE[$('m').value];IDS.forEach((id,i)=>$(id).checked=!!a[i]);$('adh').value=a[6];$('ald').value=a[7];update()};
+[...IDS,'adh','ald'].forEach(id=>$(id).onchange=()=>{update()});
+update();frame();
+requestAnimationFrame(function f(now){
+ if(run&&last){off=(off+Math.min(now-last,100)/1000*90)%L;frame()}
+ last=now;requestAnimationFrame(f)});
+</script></body></html>

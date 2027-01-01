@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wiggers diagram, animated</title>
+<meta name="claude:search" content="An animated Wiggers diagram of the cardiac cycle. Play or scrub through each phase to see left heart pressures, ventricular volume, ECG, heart sounds and which valves are open.">
+<style>
+:root{--bg:#f3f6f8;--fg:#14232e;--card:#fff;--line:#c5d0d7;--lv:#c22f3d;--ao:#9a6700;--la:#1769aa;--vo:#6b45a8;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a22;--fg:#e6eef2;--card:#17232c;--line:#3a4b57;--lv:#ff7580;--ao:#f0b84a;--la:#68b8f5;--vo:#b99af0;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a22;--fg:#e6eef2;--card:#17232c;--line:#3a4b57;--lv:#ff7580;--ao:#f0b84a;--la:#68b8f5;--vo:#b99af0;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:14px}
+h1{font-size:1.25rem;margin:0 0 6px}
+svg{display:block;width:100%;background:var(--card);border-radius:6px}
+text{fill:var(--fg);font-size:11px}
+path{fill:none;stroke-width:2}
+#info{min-height:7.5em}
+.row{display:flex;gap:8px;margin:8px 0}
+button{flex:1;font:inherit;padding:10px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+input{width:100%}
+</style></head><body><main>
+<h1>Wiggers diagram: left heart</h1>
+<div class="row"><span style="color:var(--ao)">● Aorta</span><span style="color:var(--lv)">● Left ventricle</span><span style="color:var(--la)">● Left atrium</span></div>
+<svg id="g" viewBox="0 0 360 370" role="img" aria-label="Wiggers diagram"></svg>
+<input id="s" type="range" min="0" max="799" value="0" aria-label="Time in the cardiac cycle">
+<div class="row"><button id="play"></button><button id="next">Next phase</button></div>
+<div id="info"></div>
+<p>Typical resting values at 75 bpm, simplified for learning.</p>
+</main>
+<script>
+const $=i=>document.getElementById(i),T=.8,X=t=>32+t/T*320;
+function curve(s){
+ const p=s.split(' ').map(a=>a.split(',').map(Number));
+ const d=i=>(p[i+1][1]-p[i][1])/(p[i+1][0]-p[i][0]);
+ const m=i=>{if(i<1||i>p.length-2)return 0;const a=d(i-1),b=d(i);return a*b>0?2*a*b/(a+b):0};
+ return t=>{let i=0;while(i<p.length-2&&t>p[i+1][0])i++;
+  const h=p[i+1][0]-p[i][0],u=(t-p[i][0])/h,u2=u*u,u3=u2*u;
+  return (2*u3-3*u2+1)*p[i][1]+(u3-2*u2+u)*h*m(i)+(-2*u3+3*u2)*p[i+1][1]+(u3-u2)*h*m(i+1)};
+}
+const lv=curve("0,6 .08,7 .14,12 .19,10 .24,80 .3,115 .36,120 .44,108 .49,98 .53,40 .57,11 .62,4 .7,5 .8,6"),
+ao=curve("0,88 .19,81 .24,80 .3,113 .36,119 .44,110 .49,98 .505,92 .53,101 .8,88"),
+la=curve("0,6 .08,7 .13,13 .19,9 .22,11 .28,3 .4,7 .57,12 .62,5 .7,5 .8,6"),
+vol=curve("0,105 .08,108 .19,130 .24,130 .3,95 .36,70 .44,55 .49,50 .57,50 .65,90 .72,102 .8,105");
+const g=(t,m,s,a)=>a*Math.exp(-(((t-m)/s)**2));
+const ecg=t=>g(t,.08,.02,.15)+g(t,.165,.007,-.12)+g(t,.18,.009,1)+g(t,.197,.008,-.25)+g(t,.43,.035,.3);
+const snd=t=>(g(t,.19,.012,1)+g(t,.49,.009,.75))*Math.sin(t*900);
+// start, name, mitral, aortic, explanation
+const P=[
+[0,"Late diastole (diastasis)","open","closed","Blood drifts passively from atrium to ventricle."],
+[.08,"Atrial systole","open","closed","The atrium contracts (a wave) and tops up the ventricle to its end-diastolic volume, about 130 mL. It follows the P wave."],
+[.19,"Isovolumetric contraction","closed","closed","Mitral closure gives S1. Pressure climbs steeply but volume does not change. The c wave is the mitral valve bulging into the atrium."],
+[.24,"Rapid ejection","closed","open","LV pressure passes aortic pressure (80), so the aortic valve opens. The x descent appears in the atrium."],
+[.36,"Reduced ejection","closed","open","Ejection slows during the T wave. About 80 mL has left: ejection fraction about 60%."],
+[.49,"Isovolumetric relaxation","closed","closed","Aortic closure gives S2 and the dicrotic notch. Volume stays at end-systolic, about 50 mL. The v wave peaks."],
+[.57,"Rapid filling","open","closed","LV pressure drops below atrial pressure, the mitral valve opens (y descent) and blood rushes in. An S3 would be heard just after this."]];
+let h='';
+const line=(y,label)=>`<line x1="32" x2="352" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="4" y="${y+4}">${label}</text>`;
+[0,40,80,120].forEach(v=>h+=line(190-v*1.35,v));
+h+=`<text x="4" y="12">mmHg</text>`+line(215,130)+line(265,50)+`<text x="36" y="212">LV volume, mL</text><text x="36" y="283">ECG</text><text x="36" y="338">Sounds</text>`;
+P.forEach(p=>h+=`<line x1="${X(p[0])}" x2="${X(p[0])}" y1="16" y2="365" stroke="var(--line)" stroke-dasharray="2 4"/>`);
+const draw=(f,y,c)=>{let d='';for(let t=0;t<=T+1e-6;t+=.002)d+=(d?'L':'M')+X(t).toFixed(1)+' '+y(f(t)).toFixed(1);h+=`<path d="${d}" style="stroke:var(${c})"/>`};
+draw(ao,v=>190-v*1.35,'--ao');draw(lv,v=>190-v*1.35,'--lv');draw(la,v=>190-v*1.35,'--la');
+draw(vol,v=>265-(v-50)*.625,'--vo');draw(ecg,v=>310-v*32,'--fg');draw(snd,v=>352-v*14,'--fg');
+h+=`<text x="${X(.19)-6}" y="368">S1</text><text x="${X(.49)-6}" y="368">S2</text><line id="cur" y1="4" y2="365" stroke="var(--fg)" stroke-width="1.5"/>`;
+$('g').innerHTML=h;
+let t=0,run=!matchMedia('(prefers-reduced-motion:reduce)').matches,last;
+const idx=()=>P.reduce((a,p,i)=>t>=p[0]-1e-6?i:a,0);
+function show(){
+ const p=P[idx()],n=f=>Math.round(f(t));
+ $('cur').setAttribute('x1',X(t));$('cur').setAttribute('x2',X(t));$('s').value=t*1000;
+ $('info').innerHTML=`<b>${p[1]}</b><br>Mitral ${p[2]}, aortic ${p[3]}<br>LV ${n(lv)}, aorta ${n(ao)}, atrium ${n(la)} mmHg, volume ${n(vol)} mL<br>${p[4]}`;
+ $('play').textContent=run?'Pause':'Play';
+}
+$('play').onclick=()=>{run=!run;show()};
+$('s').oninput=e=>{run=false;t=e.target.value/1000;show()};
+$('next').onclick=()=>{run=false;t=P[(idx()+1)%P.length][0]+.015;show()};
+show();
+requestAnimationFrame(function f(now){
+ if(run&&last){t=(t+Math.min(now-last,100)/8000)%T;show()}
+ last=now;requestAnimationFrame(f)});
+</script></body></html>

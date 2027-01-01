@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pressure-volume loop simulator</title>
+<meta name="claude:search" content="An interactive left ventricular pressure-volume loop. Change preload, afterload and contractility, compare with a normal loop, and see stroke volume and ejection fraction update.">
+<style>
+:root{--bg:#f3f6f8;--fg:#14232e;--card:#fff;--line:#c5d0d7;--lv:#c22f3d;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a22;--fg:#e6eef2;--card:#17232c;--line:#3a4b57;--lv:#ff7580;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a22;--fg:#e6eef2;--card:#17232c;--line:#3a4b57;--lv:#ff7580;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:14px}
+h1{font-size:1.25rem;margin:0 0 8px}
+svg{display:block;width:100%;background:var(--card);border-radius:6px}
+text{fill:var(--fg);font-size:11px}
+label{display:block;margin:12px 0}
+select,input{display:block;width:100%}
+select{font:inherit;padding:10px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+</style></head><body><main>
+<h1>LV pressure-volume loop</h1>
+<svg id="g" viewBox="0 0 360 300" role="img" aria-label="Pressure-volume loop"></svg>
+<p id="out" aria-live="polite"></p>
+<label>Scenario<select id="m"></select></label>
+<label><span id="el"></span><input id="e" type="range" min="70" max="200" step="5"></label>
+<label><span id="al"></span><input id="a" type="range" min="50" max="140" step="5"></label>
+<label><span id="cl"></span><input id="c" type="range" min="0.8" max="5" step="0.1"></label>
+<p>The dashed loop is normal. The loop runs anticlockwise: fill, contract, eject, relax. This is a simplified teaching model that changes one setting at a time, without body reflexes.</p>
+</main>
+<script>
+const $=i=>document.getElementById(i),X=v=>36+v/220*314,Y=p=>270-p/180*260;
+const M={Normal:[130,80,2.5],"More preload (IV fluids)":[160,80,2.5],"Haemorrhage":[90,80,2.5],"More afterload (hypertension)":[130,115,2.5],"More contractility (inotrope)":[130,80,4],"Systolic heart failure":[180,80,1]};
+for(const k in M)$('m').add(new Option(k));
+const fill=v=>Math.exp(.02*(v-10))-1;
+function loop(edv,pd,ees){
+ const esv=Math.min(edv-3,10+(pd+20)/ees),pes=Math.min(pd+20,ees*(esv-10)),open=Math.min(pd,pes),pts=[];
+ const add=f=>{for(let i=0;i<=30;i++)pts.push(f(i/30))};
+ add(u=>{const v=esv+(edv-esv)*u;return[v,fill(v)]});
+ add(u=>[edv,fill(edv)+(open-fill(edv))*u]);
+ add(u=>[edv-(edv-esv)*u,open+(pes-open)*u+25*Math.sin(Math.PI*u)]);
+ add(u=>[esv,pes+(fill(esv)-pes)*u]);
+ return{esv,edv,pts,d:pts.map((p,i)=>(i?'L':'M')+X(p[0])+' '+Y(p[1])).join('')};
+}
+const path=(d,s)=>`<path d="${d}" fill="none" ${s}/>`,norm=loop(...M.Normal);
+let cur;
+function draw(){
+ const edv=+$('e').value,pd=+$('a').value,ees=+$('c').value;
+ cur=loop(edv,pd,ees);
+ let h='';
+ for(let p=0;p<=160;p+=40)h+=path(`M36 ${Y(p)}H350`,'stroke="var(--line)"')+`<text x="8" y="${Y(p)+4}">${p}</text>`;
+ for(let v=0;v<=200;v+=50)h+=`<text x="${X(v)-8}" y="284">${v}</text>`;
+ h+=`<text x="4" y="10">mmHg</text><text x="150" y="297">LV volume, mL</text>`;
+ let q='';for(let v=10;v<=215;v+=5)q+=(q?'L':'M')+X(v)+' '+Y(fill(v));
+ const top=Math.min(215,10+180/ees);
+ h+=path(q,'stroke="var(--line)" stroke-width="2"')+path(`M${X(10)} ${Y(0)}L${X(top)} ${Y(ees*(top-10))}`,'stroke="var(--fg)"')+path(norm.d,'stroke="var(--fg)" stroke-dasharray="4 4" opacity=".6"')+path(cur.d,'stroke="var(--lv)" stroke-width="3"')+`<circle id="dot" r="6" fill="var(--lv)"/>`;
+ $('g').innerHTML=h;
+ const sv=cur.edv-cur.esv;
+ $('out').innerHTML=`<b>Stroke volume ${Math.round(sv)} mL, ejection fraction ${Math.round(sv/edv*100)}%</b><br>End-diastolic ${edv} mL, end-systolic ${Math.round(cur.esv)} mL`;
+ $('el').textContent=`Preload (end-diastolic volume): ${edv} mL`;
+ $('al').textContent=`Afterload (aortic diastolic pressure): ${pd} mmHg`;
+ $('cl').textContent=`Contractility (slope of the straight line): ${ees}`;
+}
+$('m').onchange=()=>{[$('e').value,$('a').value,$('c').value]=M[$('m').value];draw()};
+$('e').oninput=$('a').oninput=$('c').oninput=draw;
+$('m').onchange();
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+requestAnimationFrame(function f(now){
+ const p=cur.pts[still?0:Math.floor(now/25)%cur.pts.length];
+ $('dot').setAttribute('cx',X(p[0]));$('dot').setAttribute('cy',Y(p[1]));
+ requestAnimationFrame(f)});
+</script></body></html>

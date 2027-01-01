@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cardiac action potential simulator</title>
+<meta name="claude:search" content="An animated cardiac action potential simulator with a ventricular muscle cell and a sinus node cell. Change potassium and calcium levels or switch on antiarrhythmic drug classes, and see how phases, action potential duration, heart rate and the ECG change.">
+<style>
+:root{--bg:#f3f6f8;--fg:#14232e;--mute:#5a6b76;--card:#fff;--line:#c5d0d7;--lv:#c22f3d;--la:#1769aa;--ok:#2a7d4b;--warn:#a85a00;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a22;--fg:#e6eef2;--mute:#9db0bb;--card:#17232c;--line:#3a4b57;--lv:#ff7580;--la:#68b8f5;--ok:#63d391;--warn:#f0b84a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a22;--fg:#e6eef2;--mute:#9db0bb;--card:#17232c;--line:#3a4b57;--lv:#ff7580;--la:#68b8f5;--ok:#63d391;--warn:#f0b84a;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:14px}
+h1{font-size:1.25rem;margin:0 0 8px}
+svg{display:block;width:100%;background:var(--card);border-radius:6px}
+text{fill:var(--fg);font-size:11px}
+path{fill:none;stroke-width:2.5}
+#cap{min-height:4.4em;margin:8px 0}
+.bar{display:flex;align-items:center;gap:8px;margin:3px 0}
+.bar span{width:64px;color:var(--mute)}
+.bar div{flex:1;height:10px;background:var(--card);border-radius:5px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--lv);transition:width .12s}
+.row{display:flex;gap:8px;margin:8px 0}
+button,select{font:inherit;padding:10px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+button{flex:1}
+select,input[type=range]{display:block;width:100%}
+label{display:block;margin:10px 0}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:8px 0}
+.chk input{margin-top:4px}
+#eff{margin:8px 0;padding-left:18px}
+#read{color:var(--mute)}
+</style></head><body><main>
+<h1>Cardiac action potentials</h1>
+<svg id="g" viewBox="0 0 360 400" role="img" aria-label="Ventricular and sinus node action potentials"></svg>
+<div class="row"><button id="play"></button></div>
+<input id="t" type="range" min="0" max="999" value="0" aria-label="Position in the animation">
+<div id="cap"></div>
+<div class="bar"><span>Na⁺ in</span><div><i id="b0"></i></div></div>
+<div class="bar"><span>Ca²⁺ in</span><div><i id="b1"></i></div></div>
+<div class="bar"><span>K⁺ out</span><div><i id="b2"></i></div></div>
+<p id="read"></p>
+<b>Effect on the ECG</b>
+<ul id="eff"></ul>
+<label>Scenario<select id="m"></select></label>
+<label><span id="kl"></span><input id="k" type="range" min="2" max="9" step="0.1"></label>
+<label><span id="cl"></span><input id="c" type="range" min="1" max="4" step="0.1"></label>
+<div class="chk"><input type="checkbox" id="d1"><label for="d1" style="margin:0">Na⁺ channel blocker (class I, e.g. flecainide)</label></div>
+<div class="chk"><input type="checkbox" id="d2"><label for="d2" style="margin:0">β-blocker (class II, e.g. propranolol)</label></div>
+<div class="chk"><input type="checkbox" id="d3"><label for="d3" style="margin:0">K⁺ channel blocker (class III, e.g. amiodarone, sotalol)</label></div>
+<div class="chk"><input type="checkbox" id="d4"><label for="d4" style="margin:0">Ca²⁺ channel blocker (class IV, e.g. verapamil)</label></div>
+<p style="color:var(--mute)">A simplified teaching model with round numbers. Real cells have many more currents, and the body’s reflexes are left out. Do not use it for patient decisions.</p>
+</main>
+<script>
+const $=i=>document.getElementById(i),sm=s=>s*s*(3-2*s),cl=(x,a,b)=>Math.min(b,Math.max(a,x));
+const X0=36,X1=352,VW=500,STIM=40,LOOP=6000;
+const Y=(v,y0)=>y0+150-(v+100)/140*150;
+const PRE={"Normal":[4,2.4,0,0,0,0],"High K⁺ (hyperkalaemia)":[7.5,2.4,0,0,0,0],"Low K⁺ (hypokalaemia)":[2.5,2.4,0,0,0,0],"High Ca²⁺":[4,3.5,0,0,0,0],"Low Ca²⁺":[4,1.5,0,0,0,0],"Class III drug with low K⁺":[2.5,2.4,0,0,1,0],"Na⁺ blocker with high K⁺":[7.5,2.4,1,0,0,0],"β-blocker":[4,2.4,0,1,0,0]};
+for(const k in PRE)$('m').add(new Option(k));
+function model(){
+ const K=+$('k').value,Ca=+$('c').value,d1=$('d1').checked,d2=$('d2').checked,d3=$('d3').checked,d4=$('d4').checked;
+ const vr=cl(-90+60*Math.log10(K/4),-108,-50),h=1/(1+Math.exp((vr+70)/5)),na=h*(d1?.5:1);
+ const V={K,Ca,d4,vr,na,fail:na<.25};
+ V.peak=-10+40*na;V.u0=2+10*(1/na-1);
+ V.p0=Math.min(V.peak-3,Math.max(vr+5,Math.min(V.peak-12,8)-(d4?6:0)));V.p1=Math.max(V.p0-18,vr+3);
+ V.D2=200*Math.pow(2.4/Ca,.6)*(d4?.85:1)*(d3?1.1:1);
+ V.D3=70*Math.sqrt(4/K)*(d3?1.7:1);
+ V.apd=V.u0+8+V.D2+.85*V.D3;V.ead=V.apd>=350;V.eadAmp=cl((V.apd-340)/60,.4,1);
+ const slope=.03125*(d2?.65:1)*(d4?.8:1)*(K>5?Math.max(.4,1-.12*(K-5)):1);
+ const S={mdp:-60,thr:-40,peak:d4?0:10,u0:50*(d4?1.4:1),d3:110*(d3?1.3:1)};
+ S.t4=20/slope;S.cycle=S.t4+S.u0+S.d3;S.bpm=60000/S.cycle;
+ return{V,S};
+}
+function vent(t,V){
+ if(V.fail||t<0)return V.vr;
+ const a=V.u0,b=a+8,c=b+V.D2,e=c+V.D3;
+ if(t<a)return V.vr+(V.peak-V.vr)*sm(t/a);
+ if(t<b)return V.peak+(V.p0-V.peak)*sm((t-a)/8);
+ if(t<c)return V.p0+(V.p1-V.p0)*Math.pow((t-b)/V.D2,1.5);
+ if(t<e){const s=(t-c)/V.D3;let v=V.vr+(V.p1-V.vr)*(1-sm(s));
+  if(V.ead&&s>.2&&s<.7)v+=20*V.eadAmp*Math.pow(Math.sin(Math.PI*(s-.2)/.5),2);return v}
+ return V.vr;
+}
+function ventPhase(t,V){
+ if(V.fail||t<0||t>V.u0+8+V.D2+V.D3)return 4;
+ if(t<V.u0)return 0;if(t<V.u0+8)return 1;if(t<V.u0+8+V.D2)return 2;return 3;
+}
+function sa(t,S){
+ t=((t%S.cycle)+S.cycle)%S.cycle;
+ if(t<S.t4)return S.mdp+(S.thr-S.mdp)*Math.pow(t/S.t4,1.4);
+ t-=S.t4;if(t<S.u0)return S.thr+(S.peak-S.thr)*sm(t/S.u0);
+ t-=S.u0;if(t<S.d3)return S.peak+(S.mdp-S.peak)*sm(t/S.d3);return S.mdp;
+}
+function saPhase(t,S){
+ t=((t%S.cycle)+S.cycle)%S.cycle;return t<S.t4?4:t<S.t4+S.u0?0:3;
+}
+const VY=22,SY=220;let M,SW=1700;
+const line=(y,v,w)=>`<line x1="${X0}" x2="${X1}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="4" y="${y+4}">${v}</text>`;
+function build(){
+ M=model();const{V,S}=M;SW=Math.max(1700,S.cycle*1.15);
+ let h=`<text x="${X0}" y="14" font-weight="600">Ventricular muscle cell</text><text x="${X0}" y="212" font-weight="600">Sinus node cell</text><text x="4" y="14">mV</text>`;
+ for(const y0 of[VY,SY]){[-80,-40,0,40].forEach(v=>h+=line(Y(v,y0),v));}
+ h+=`<text x="${(X0+X1)/2-14}" y="190">time, ms</text><text x="${(X0+X1)/2-14}" y="388">time, ms</text>`;
+ for(let t=0;t<=400;t+=100)h+=`<text x="${X0+t/VW*(X1-X0)-8}" y="182">${t}</text>`;
+ for(let t=0;t<=1500;t+=500)h+=`<text x="${X0+t/SW*(X1-X0)-8}" y="380">${t}</text>`;
+ let d='';for(let t=0;t<=VW;t+=2)d+=(d?'L':'M')+(X0+t/VW*(X1-X0)).toFixed(1)+' '+Y(vent(t-STIM,V),VY).toFixed(1);
+ h+=`<path d="${d}" style="stroke:var(--lv)"/>`;
+ d='';for(let t=0;t<=SW;t+=5)d+=(d?'L':'M')+(X0+t/SW*(X1-X0)).toFixed(1)+' '+Y(sa(t,S),SY).toFixed(1);
+ h+=`<path d="${d}" style="stroke:var(--la)"/>`;
+ if(V.fail)h+=`<text x="${X0+90}" y="${Y(-40,VY)}" fill="var(--warn)" style="fill:var(--warn)">No upstroke: cell inexcitable</text>`;
+ else{const a=V.u0,b=a+8,c=b+V.D2,mid=[a/2,a+4,b+V.D2/2,c+V.D3/2];
+  mid.forEach((m,i)=>h+=`<text x="${X0+(STIM+m)/VW*(X1-X0)-3}" y="${Y(V.peak,VY)-6+(i==0?-2:0)}">${i}</text>`);
+  h+=`<text x="${X0+6}" y="${Y(V.vr,VY)-6}">4</text>`;}
+ h+=`<text x="${X0+S.t4/SW*(X1-X0)/2-3}" y="${Y(-60,SY)+16}">4</text><text x="${X0+(S.t4+S.u0/2)/SW*(X1-X0)-3}" y="${Y(10,SY)-8}">0</text><text x="${X0+(S.t4+S.u0+S.d3/2)/SW*(X1-X0)+6}" y="${Y(-10,SY)}">3</text>`;
+ h+=`<circle id="dv" r="5" fill="var(--lv)"/><circle id="ds" r="5" fill="var(--la)"/>`;
+ $('g').innerHTML=h;
+ $('kl').textContent=`Serum K⁺: ${V.K.toFixed(1)} mmol/L (normal about 4)`;
+ $('cl').textContent=`Serum Ca²⁺: ${V.Ca.toFixed(1)} mmol/L (normal about 2.4)`;
+ $('read').textContent=V.fail?`Resting potential ${Math.round(V.vr)} mV. The ventricular cell cannot fire. Sinus rate ${Math.round(S.bpm)} bpm.`:
+  `Resting potential ${Math.round(V.vr)} mV, upstroke speed ${Math.round(V.na*100)}% of normal, action potential duration about ${Math.round(V.apd)} ms, sinus rate ${Math.round(S.bpm)} bpm.`;
+ const e=[];
+ if(V.fail)e.push('Muscle cells cannot depolarise: expect a sine-wave pattern, then VF or asystole.');
+ else if(V.na<.7)e.push('Slower phase 0: wide QRS.');
+ if(V.K>=5.5)e.push('Faster phase 3: tall, peaked T waves.');
+ if(V.K<=3.3)e.push('Slower phase 3: flat T waves and U waves.');
+ if(!V.fail){if(V.ead)e.push('Long QT, and the bump in phase 3 is an early afterdepolarisation: risk of torsades de pointes.');
+  else if(V.apd>320)e.push('Longer action potential: long QT.');
+  else if(V.apd<240)e.push('Shorter action potential: short QT.');}
+ if(S.bpm<55)e.push('Slow sinus rate: bradycardia.');
+ if(!e.length)e.push('Normal.');
+ $('eff').innerHTML=e.map(x=>`<li>${x}</li>`).join('');
+}
+const VC=["Phase 0: fast Na⁺ channels open and Na⁺ rushes in (QRS).","Phase 1: Na⁺ channels close and a brief K⁺ outflow notches the top.","Phase 2, plateau: Ca²⁺ entering balances K⁺ leaving (ST segment).","Phase 3: Ca²⁺ channels close and K⁺ flows out (T wave).","Phase 4: resting, held near the K⁺ equilibrium potential by IK1."];
+const SC={4:"Phase 4: the funny current (If) slowly depolarises the cell. This sets the heart rate.",0:"Phase 0: L-type Ca²⁺ channels open, a slow upstroke with no fast Na⁺ channels.",3:"Phase 3: K⁺ flows out and the cell repolarises."};
+let run=!matchMedia('(prefers-reduced-motion:reduce)').matches,p=0,last;
+function frame(){
+ const{V,S}=M,tv=p*VW-STIM,ts=p*SW;
+ const vv=vent(tv,V),sv=sa(ts,S);
+ $('dv').setAttribute('cx',X0+p*(X1-X0));$('dv').setAttribute('cy',Y(vv,VY));
+ $('ds').setAttribute('cx',X0+p*(X1-X0));$('ds').setAttribute('cy',Y(sv,SY));
+ const ph=ventPhase(tv,V);
+ $('cap').innerHTML=`<b>Ventricle.</b> ${V.fail?'Depolarised and Na⁺ channels inactivated: no upstroke.':VC[ph]}<br><b>Sinus node.</b> ${SC[saPhase(ts,S)]}`;
+ const b=V.fail?[0,0,.2]:[[V.na,.2,0],[0,.1,.4],[0,V.d4?.5:.7,.55],[0,0,1],[0,0,.2]][ph];
+ b.forEach((x,i)=>$('b'+i).style.width=Math.round(x*100)+'%');
+ $('t').value=Math.round(p*999);$('play').textContent=run?'Pause':'Play';
+}
+$('play').onclick=()=>{run=!run;frame()};
+$('t').oninput=e=>{run=false;p=e.target.value/999;frame()};
+$('m').onchange=()=>{const a=PRE[$('m').value];$('k').value=a[0];$('c').value=a[1];['d1','d2','d3','d4'].forEach((id,i)=>$(id).checked=!!a[i+2]);build();frame()};
+['k','c','d1','d2','d3','d4'].forEach(id=>$(id).oninput=()=>{build();frame()});
+$('m').onchange();
+requestAnimationFrame(function f(now){
+ if(run&&last){p=(p+Math.min(now-last,100)/LOOP)%1;frame()}
+ last=now;requestAnimationFrame(f)});
+</script></body></html>

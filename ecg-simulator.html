@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lead II heart simulator</title>
+<meta name="claude:search" content="An animated heart conduction and Lead II ECG simulator. Choose a rhythm such as heart block, atrial fibrillation or ventricular tachycardia, adjust rate and PR interval, and watch the impulse move with the trace.">
+<style>
+:root{--bg:#f3f6f8;--fg:#14232e;--mute:#5a6b76;--paper:#fff7f6;--grid:#f0b8b4;--trace:#10202b;--heart:#d98a8f;--wire:#8a6a1f;--lit:#f5a800;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a22;--fg:#e6eef2;--mute:#9db0bb;--paper:#17232c;--grid:#47313a;--trace:#4ee0a0;--heart:#8f4a55;--wire:#c9a45a;--lit:#ffc533;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a22;--fg:#e6eef2;--mute:#9db0bb;--paper:#17232c;--grid:#47313a;--trace:#4ee0a0;--heart:#8f4a55;--wire:#c9a45a;--lit:#ffc533;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:16px}
+h1{font-size:1.3rem;margin:0 0 8px}
+svg{display:block;width:min(100%,300px);margin:auto}
+canvas{display:block;width:100%;height:220px;background:var(--paper);border-radius:6px}
+#now{min-height:3em;margin:8px 0;text-align:center}
+.row{display:flex;gap:8px;justify-content:space-between;margin:10px 0}
+.row b{display:block;font-size:1.15rem}
+label{display:block;margin:12px 0;color:var(--mute)}
+select,input{display:block;width:100%}
+select,button{font:inherit;padding:10px;border-radius:6px;border:1px solid var(--mute);background:var(--paper);color:var(--fg)}
+button{flex:1}
+.w{fill:none;stroke:var(--wire);stroke-width:3;stroke-linecap:round;opacity:.6}
+.on{stroke:var(--lit);opacity:1;stroke-width:5}
+text{fill:var(--fg);font-size:12px}
+</style></head><body><main>
+<h1>Lead II heart simulator</h1>
+<svg viewBox="0 0 300 240" role="img" aria-label="Heart conduction system">
+<path d="M50 60Q110 25 160 55Q235 30 265 90Q270 165 175 230Q70 190 48 120Z" fill="var(--heart)"/>
+<g id="atria" fill="var(--lit)" opacity="0"><ellipse cx="97" cy="88" rx="40" ry="32"/><ellipse cx="215" cy="86" rx="36" ry="28"/></g>
+<path id="vent" d="M70 130Q110 115 155 132Q205 112 252 125Q235 180 175 224Q100 190 70 130Z" fill="var(--lit)" opacity="0"/>
+<path id="inter" class="w" d="M85 70Q140 100 150 120M85 70Q70 130 150 120M85 70Q160 45 230 85"/>
+<path id="his" class="w" d="M150 120L165 150"/>
+<path id="purk" class="w" d="M165 150Q150 180 172 218Q120 195 95 150M165 150Q185 180 180 218Q225 185 240 140"/>
+<circle id="sa" cx="85" cy="70" r="9" fill="var(--wire)"/><circle id="av" cx="150" cy="120" r="9" fill="var(--wire)"/>
+<text x="20" y="45">SA node</text><text x="160" y="118">AV node</text><text x="172" y="150">Bundle of His</text><text x="205" y="220">Purkinje</text>
+</svg>
+<div id="now" aria-live="off"></div>
+<canvas id="c" aria-label="Lead II trace at 25 millimetres per second"></canvas>
+<div class="row"><span>Ventricular rate<b id="vr"></b></span><span>PR interval<b id="pr"></b></span><span>QRS<b id="qr"></b></span></div>
+<div class="row"><button id="play"></button><button id="slow">Slow motion</button></div>
+<label>Rhythm<select id="m"></select></label>
+<label><span id="rl"></span><input id="r" type="range" min="30" max="200"></label>
+<label><span id="dl"></span><input id="d" type="range" min="120" max="360" step="10"></label>
+<label><span id="sl"></span><input id="s" type="range" min="50" max="150" value="100"></label>
+<p id="tip"></p>
+<p style="color:var(--mute)">A simplified teaching model. Do not use it to interpret a real patient’s ECG.</p>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+// name: [rate, PR, tip]
+const M={
+"Normal sinus rhythm":[72,160,"Every P wave is followed by a QRS, with a constant PR of 120–200 ms."],
+"Sinus bradycardia":[45,160,"Normal sequence, rate below 60."],
+"Sinus tachycardia":[125,140,"Normal sequence, rate above 100."],
+"First-degree AV block":[72,300,"PR longer than 200 ms, but every P conducts."],
+"Mobitz I (Wenckebach)":[75,160,"PR lengthens until one QRS is dropped."],
+"Mobitz II":[75,160,"PR stays constant, then a QRS drops suddenly. Here every third P is blocked."],
+"Complete heart block":[80,160,"P waves and QRS complexes march independently. The slow, wide QRS is a ventricular escape rhythm."],
+"Atrial fibrillation":[95,160,"No distinct P waves and an irregularly irregular rhythm."],
+"Ventricular tachycardia":[170,160,"Fast, regular, wide QRS arising in the ventricles."]};
+for(const k in M)$('m').add(new Option(k));
+let t=5,P=[],V=[],np=0,nv=0,n=0,run=!matchMedia('(prefers-reduced-motion:reduce)').matches,rate=1,last;
+const is=s=>$('m').value.startsWith(s);
+const wide=()=>(is("Complete")||is("Vent"))?160:85;
+const qrs=()=>wide()/($('s').value/100)/1000;
+function fill(){
+ const rr=60/$('r').value,pr=$('d').value/1000;
+ while(np<t+1.5){
+  if(is("Atrial f")){V.push({t:np,rr});np+=rr*(.6+Math.random()*.8);continue}
+  if(is("Vent")){V.push({t:np,rr});np+=rr;continue}
+  let d=pr,go=true;
+  if(is("Mobitz I (")){const i=n%4;d+=[0,.08,.12,0][i];go=i<3}
+  if(is("Mobitz II"))go=n%3<2;
+  if(is("Complete"))go=false;
+  P.push({t:np,d,go});if(go)V.push({t:np+d,rr});
+  np+=rr;n++;
+ }
+ if(is("Complete"))while(nv<t+1.5){V.push({t:nv,rr:1.6});nv+=1.6}
+ P=P.filter(e=>e.t>t-8);V=V.filter(e=>e.t>t-8);
+}
+const g=(x,m,s,a)=>a*Math.exp(-(((x-m)/s)**2));
+function y(x){
+ let v=0;const q=qrs(),bad=wide()>120;
+ for(const p of P)v+=g(x-p.t,.05,.025,.15);
+ for(const b of V){const u=x-b.t;if(u<-.1||u>.8)continue;
+  const tm=Math.min(.4*Math.sqrt(b.rr),b.rr*.75)*.72+q-.085;
+  v+=bad?g(u,q*.35,q*.18,1.1)+g(u,q*.75,q*.16,-.5)+g(u,tm,.06,-.3)
+   :g(u,q*.15,q*.08,-.1)+g(u,q*.42,q*.11,1.2)+g(u,q*.74,q*.1,-.25)+g(u,tm,.05,.3)}
+ if(is("Atrial f"))v+=.04*Math.sin(x*41)+.03*Math.sin(x*67+1);
+ return v;
+}
+const c=$('c'),k=c.getContext('2d');
+function draw(){
+ const W=c.clientWidth,H=220,r=devicePixelRatio||1;
+ if(c.width!=W*r){c.width=W*r;c.height=H*r}
+ k.setTransform(r,0,0,r,0,0);k.clearRect(0,0,W,H);
+ const big=W/25,mid=H*.65,css=getComputedStyle(document.documentElement);
+ k.strokeStyle=css.getPropertyValue('--grid');k.lineWidth=1;k.beginPath();
+ for(let x=0;x<=W;x+=big){k.moveTo(x,0);k.lineTo(x,H)}
+ for(let q=mid%big;q<H;q+=big){k.moveTo(0,q);k.lineTo(W,q)}k.stroke();
+ const head=(t%5)/5*W;
+ k.strokeStyle=css.getPropertyValue('--trace');k.lineWidth=1.8;k.beginPath();let pen=false;
+ for(let x=0;x<=W;x+=.6){
+  if(x>head&&x<head+14){pen=false;continue}
+  const at=t-(head-x)/W*5-(x>head?5:0),q=mid-y(at)*big*2;
+  pen?k.lineTo(x,q):k.moveTo(x,q);pen=true}
+ k.stroke();
+}
+function heart(){
+ const p=P.filter(e=>e.t<=t).pop(),b=V.filter(e=>e.t<=t).pop(),u=b?t-b.t:9,a=p?t-p.t:9,q=qrs();
+ const af=is("Atrial f"),atr=a<.12;
+ let msg="Resting, ventricles filling";
+ const delay=p&&a>=.1&&a<p.d-.04;
+ if(atr)msg="P wave: atria depolarising";
+ else if(delay)msg=p.go?"PR segment: delay at the AV node":"Impulse blocked: no QRS follows";
+ if(u<q)msg="QRS: ventricles depolarising";else if(u<.4&&!atr)msg="ST segment and T wave: ventricles recovering";
+ if(af&&u>=.4)msg="Atria fibrillating, AV node conducting irregularly";
+ $('now').textContent=msg;
+ $('atria').setAttribute('opacity',af?.25+.2*Math.random():atr?.65:0);
+ $('vent').setAttribute('opacity',u<q+.08?.7:0);
+ $('inter').classList.toggle('on',atr);
+ $('sa').style.fill=atr?'var(--lit)':'';
+ $('av').style.fill=(delay||(u<.05&&!is("Vent")&&!is("Complete")))?'var(--lit)':'';
+ const native=wide()<120;
+ $('his').classList.toggle('on',native&&u<.05&&u>=0||!!(native&&p&&p.go&&a>p.d-.04&&a<p.d));
+ $('purk').classList.toggle('on',u<q);
+}
+function ui(){
+ const rr=+$('r').value;
+ $('rl').textContent=(is("Atrial f")||is("Vent")?"Ventricular rate: ":"Sinus rate: ")+rr+" bpm";
+ $('dl').textContent="PR setting: "+$('d').value+" ms";
+ $('sl').textContent="Ventricular conduction speed: "+$('s').value+"%";
+ $('d').disabled=is("Atrial f")||is("Vent")||is("Complete");
+ $('vr').textContent=(is("Complete")?38:is("Mobitz I (")?Math.round(rr*.75):is("Mobitz II")?Math.round(rr*2/3):rr)+" bpm";
+ $('pr').textContent=is("Mobitz I (")?"Lengthens":is("Complete")?"Variable":$('d').disabled?"None":$('d').value+" ms";
+ $('qr').textContent=Math.round(qrs()*1000)+" ms";
+ $('play').textContent=run?"Pause":"Play";
+}
+function reset(){P=[];V=[];n=0;np=nv=t-5;fill();ui();draw();heart()}
+$('m').onchange=()=>{const m=M[$('m').value];$('r').value=m[0];$('d').value=m[1];$('tip').textContent=m[2];reset()};
+$('r').oninput=$('d').oninput=reset;$('s').oninput=()=>{ui();draw()};
+$('play').onclick=()=>{run=!run;ui()};
+$('slow').onclick=e=>{rate=rate==1?.25:1;e.target.textContent=rate==1?"Slow motion":"Normal speed"};
+$('m').onchange();
+requestAnimationFrame(function f(now){
+ if(run&&last){t+=Math.min(now-last,100)/1000*rate;fill();heart()}
+ last=now;draw();requestAnimationFrame(f)});
+</script></body></html>

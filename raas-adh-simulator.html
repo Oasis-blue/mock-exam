@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RAAS and ADH feedback simulator</title>
+<meta name="claude:search" content="An interactive simulation of the renin-angiotensin-aldosterone system and ADH feedback loops. Pick haemorrhage, dehydration, a salty meal, heart failure, renal artery stenosis, diabetes insipidus or SIADH, add ACE inhibitors, ARBs, spironolactone or beta-blockers, and watch hormones, blood pressure, volume and osmolality change over time.">
+<style>
+:root{--bg:#f3f6f8;--fg:#14232e;--mute:#5a6b76;--card:#fff;--line:#c5d0d7;--na:#e08a00;--c1:#2a9d8f;--c2:#3f7fd4;--c3:#8e5bd0;--c4:#d0578f;--c5:#5a9e3a;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a22;--fg:#e6eef2;--mute:#9db0bb;--card:#17232c;--line:#3a4b57;--na:#ffc533;--c1:#4ac7b8;--c2:#7eb0f5;--c3:#b99af0;--c4:#f08ab8;--c5:#86cf63;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a22;--fg:#e6eef2;--mute:#9db0bb;--card:#17232c;--line:#3a4b57;--na:#ffc533;--c1:#4ac7b8;--c2:#7eb0f5;--c3:#b99af0;--c4:#f08ab8;--c5:#86cf63;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:14px}
+h1{font-size:1.25rem;margin:0 0 8px}
+h2{font-size:1rem;margin:16px 0 6px}
+svg{display:block;width:100%;background:var(--card);border-radius:6px}
+text{fill:var(--fg);font-size:10.5px}
+.nd{cursor:pointer}
+.nd:focus-visible rect.box{outline:2px solid var(--fg)}
+#info{background:var(--card);border-radius:6px;padding:10px 12px;margin:8px 0;min-height:6em}
+#info p{margin:6px 0}
+.row{display:flex;gap:8px;margin:8px 0}
+button,select{font:inherit;padding:10px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+button{flex:0 0 96px}
+select,input[type=range]{display:block;width:100%}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:8px 0}
+.chk input{margin-top:4px}
+.mute{color:var(--mute)}
+#notes,#sum{margin:6px 0;padding-left:18px}
+</style></head><body><main>
+<h1>RAAS and ADH feedback loops</h1>
+<label>Scenario<select id="m"></select></label>
+<p id="tip" class="mute" style="margin:6px 0"></p>
+<div class="chk"><input type="checkbox" id="acei"><label for="acei">ACE inhibitor (ramipril)</label></div>
+<div class="chk"><input type="checkbox" id="arb"><label for="arb">ARB (losartan)</label></div>
+<div class="chk"><input type="checkbox" id="spiro"><label for="spiro">Spironolactone (aldosterone blocker)</label></div>
+<div class="chk"><input type="checkbox" id="bb"><label for="bb">β-blocker (propranolol)</label></div>
+<div class="row"><button id="play"></button><input id="s" type="range" min="0" max="480" value="0" aria-label="Time"></div>
+<p id="read" style="margin:4px 0"></p>
+<svg id="d" viewBox="0 0 360 392" role="img" aria-label="Pathway diagram. Tap a box for details."></svg>
+<div id="info"><p class="mute">Tap any box. The small bar in each box shows how active that step is right now (full bar is about three times normal).</p></div>
+<svg id="c" viewBox="0 0 360 452" role="img" aria-label="Charts of hormones, pressure, volume and osmolality over time"></svg>
+<h2>What happened</h2>
+<ul id="sum"></ul>
+<h2>About the drugs you switched on</h2>
+<ul id="notes"></ul>
+<p class="mute">A simplified teaching model with round numbers. Real responses vary between people, and many other hormones (ANP, sympathetic tone, bradykinin) are left out.</p>
+</main>
+<script>
+const $=i=>document.getElementById(i),cl=(x,a,b)=>Math.min(b,Math.max(a,x));
+const SC={
+"Healthy baseline (try a drug)":{T:48,tip:"Nothing is wrong. Switch on a drug and see what it does to a healthy person."},
+"Haemorrhage (20% of blood lost)":{V0:-.2,T:48,tip:"Blood volume drops 20% at time 0. Watch pressure fall, then the hormones pull it back."},
+"Dehydration":{V0:-.06,O0:10,T:12,tip:"A little volume lost and osmolality up by 10. ADH and thirst respond within hours."},
+"Salty meal":{V0:.05,O0:8,T:24,tip:"Osmolality up by 8 and volume up 5%. ADH spikes briefly, and renin is switched off."},
+"Drinking a lot of water":{V0:.03,O0:-8,T:12,tip:"Osmolality drops by 8. ADH switches off so the excess water leaves as dilute urine."},
+"Heart failure":{hf:.1,T:48,tip:"The kidneys think the effective volume is low, although the body is holding too much fluid."},
+"Renal artery stenosis":{sten:.12,T:48,tip:"The kidney behind the narrowed artery thinks pressure is low and keeps releasing renin."},
+"Diabetes insipidus (no ADH)":{forceH:0,T:24,tip:"ADH is stuck at zero. Urine is huge and dilute, and thirst keeps osmolality only slightly high."},
+"SIADH (too much ADH)":{forceH:3,T:48,tip:"ADH is stuck at three times normal. Water is retained and osmolality drifts down."}};
+for(const k in SC)$('m').add(new Option(k));
+function sim(sc,o){
+ const N=481,dt=sc.T/480;let V=sc.V0||0,O=290+(sc.O0||0),R=1,D=1,H=1;const out=[];
+ for(let i=0;i<N;i++){
+  const hf=sc.hf||0,Vr=V-hf-(sc.sten||0),A=R*(o.acei?.25:1),Ae=A*(o.arb?.15:1),De=D*(o.spiro?.15:1),f=-Vr;
+  let Rt=f>=0?1+12*f*(o.bb?.6:1):Math.max(.1,1+6*f);Rt=Math.max(.05,Rt/(1+.3*(Ae-1)));
+  const T=.08*(Ae-1)+.03*(H-1),MAP=93*(1+1.3*V+T-.5*hf),pn=(MAP-93)/93;
+  const Ht=Math.max(0,1+.5*(O-290))+15*Math.max(0,-V-.08)+.2*Math.max(0,Ae-1);
+  out.push({t:i*dt,R,A,Ae,D,De,H,MAP,V,O,Vr});
+  V+=(.0015*(De-1)+.001*(Ae-1)+.002*(H-1)-.02*pn)*dt;
+  O+=(1.6*(1/(.1+.9*H)-1)+.15*(290-O)-2*Math.max(0,O-291))*dt;
+  R+=(Rt-R)/.5*dt;D+=(Math.max(.15,Ae)-D)*dt;
+  H=sc.forceH!==undefined?sc.forceH:H+(Ht-H)/.3*dt;
+ }
+ return out;
+}
+// diagram
+const ND={
+s1:{x:8,y:6,w:170,h:44,t:["Low BP / low renal perfusion"],c:"--c4",a:p=>-p.Vr/.15,sub:p=>`Effective perfusion ${Math.round(p.Vr*130)}%`,
+ title:"Low BP or low renal perfusion",d:"Three things tell the kidney that pressure or volume is low: stretch in the afferent arteriole (juxtaglomerular cells), low Na⁺/Cl⁻ reaching the macula densa, and sympathetic nerves acting on β1 receptors. Each one makes the juxtaglomerular cells release renin. Large falls in pressure also trigger ADH through the carotid and aortic baroreceptors.",drug:"β-blockers remove the sympathetic part of this signal.",live:p=>`Effective renal perfusion is ${Math.round(p.Vr*130)}% from normal.`},
+s2:{x:190,y:6,w:162,h:44,t:["High plasma osmolality"],c:"--c4",a:p=>(p.O-290)/8,sub:p=>`${p.O.toFixed(0)} mOsm/kg`,
+ title:"High plasma osmolality",d:"Osmoreceptors in the hypothalamus shrink when osmolality rises. A rise of only 1 to 2% triggers ADH release and thirst. This is the most sensitive trigger for ADH.",drug:"",live:p=>`Osmolality is ${p.O.toFixed(0)} mOsm/kg (normal about 290).`},
+renin:{x:8,y:70,w:170,h:42,t:["Renin (kidney)"],c:"--c1",a:p=>p.R/3,sub:p=>`×${p.R.toFixed(1)} normal`,
+ title:"Renin",d:"An enzyme released by juxtaglomerular cells. It cuts angiotensinogen (made by the liver) into angiotensin I. Angiotensin II feeds back to switch renin off.",drug:"β-blockers lower renin release. ACE inhibitors and ARBs raise renin because the feedback is lost.",live:p=>`Renin is ×${p.R.toFixed(1)} normal.`},
+adh:{x:190,y:70,w:162,h:42,t:["ADH (pituitary)"],c:"--c2",a:p=>p.H/3,sub:p=>`×${p.H.toFixed(1)} normal`,
+ title:"ADH (vasopressin)",d:"Made in the hypothalamus and released from the posterior pituitary. Triggers: high osmolality (most sensitive), falls in volume or pressure of 10% or more, and angiotensin II. Osmolality also drives thirst. At high levels ADH constricts blood vessels through V1 receptors.",drug:"",live:p=>`ADH is ×${p.H.toFixed(1)} normal.`},
+angii:{x:8,y:132,w:170,h:42,t:["Angiotensin II"],c:"--c3",a:p=>p.A/3,sub:p=>`level ×${p.A.toFixed(1)}, action ×${p.Ae.toFixed(1)}`,
+ title:"Angiotensin II",d:"ACE, mostly in the lungs, converts angiotensin I to angiotensin II. It acts on AT1 receptors to constrict arterioles (including the efferent arteriole, which holds up GFR), stimulate aldosterone, ADH and thirst, and raise Na⁺ reabsorption in the PCT.",drug:"ACE inhibitors lower it, and also raise bradykinin (dry cough, angioedema). ARBs block AT1, so the level rises but its action is blunted.",live:p=>`Angiotensin II level is ×${p.A.toFixed(1)} normal. Its effective action is ×${p.Ae.toFixed(1)}.`},
+wat:{x:190,y:132,w:162,h:42,t:["Water reabsorbed (AQP2)"],c:"--c2",a:p=>p.H/3,sub:p=>`urine ×${cl(1/(.1+.9*p.H),.25,10).toFixed(1)}`,
+ title:"Aquaporin-2 and water reabsorption",d:"ADH binds V2 receptors on collecting duct cells and inserts aquaporin-2, so water follows the medullary gradient back into the blood. Urine becomes small and concentrated. With no ADH the urine is large and dilute (diabetes insipidus). With too much ADH, water is retained and Na⁺ falls (SIADH).",drug:"",live:p=>`Relative urine volume is about ×${cl(1/(.1+.9*p.H),.25,10).toFixed(1)} normal (${p.H>1.3?"small and concentrated":p.H<.7?"large and dilute":"about normal"}).`},
+vaso:{x:8,y:196,w:84,h:50,t:["Vaso-","constriction"],c:"--c3",a:p=>p.Ae/3,sub:p=>`×${p.Ae.toFixed(1)}`,
+ title:"Vasoconstriction",d:"Angiotensin II narrows arterioles within minutes and raises blood pressure. This is the fast part of the response. ADH adds to it through V1 receptors.",drug:"ACE inhibitors and ARBs blunt this, which is why they lower blood pressure.",live:p=>`Vasoconstrictor drive is ×${p.Ae.toFixed(1)}. Mean arterial pressure is ${p.MAP.toFixed(0)} mmHg.`},
+aldo:{x:100,y:196,w:78,h:50,t:["Aldosterone","(adrenal)"],c:"--c5",a:p=>p.D/3,sub:p=>`×${p.D.toFixed(1)}`,
+ title:"Aldosterone",d:"Angiotensin II (and a high K⁺) make the adrenal zona glomerulosa release aldosterone. It works over hours on the principal cells of the collecting duct.",drug:"Spironolactone blocks the receptor. ACE inhibitors and ARBs lower its release. All three can cause hyperkalaemia.",live:p=>`Aldosterone is ×${p.D.toFixed(1)} normal. Its effective action is ×${p.De.toFixed(1)}.`},
+na:{x:93,y:266,w:92,h:50,t:["Na⁺ and water","retained"],c:"--c5",a:p=>p.De/3,sub:p=>`×${p.De.toFixed(1)}`,
+ title:"Na⁺ and water retained",d:"Aldosterone raises ENaC and the Na⁺/K⁺-ATPase in the collecting duct. Na⁺ and water are kept, and K⁺ and H⁺ are lost. This is the slow part of the response that rebuilds blood volume.",drug:"Spironolactone cuts this retention, which is why it helps in heart failure.",live:p=>`Effective aldosterone action is ×${p.De.toFixed(1)}.`}};
+const ARROWS=[[93,50,93,70],[271,50,271,70],[93,112,93,132],[271,112,271,132],[50,174,50,196],[139,174,139,196],[139,246,139,266],[50,246,50,340],[139,316,139,340],[271,174,271,340]];
+const DASH=[[178,160,190,100],[178,44,190,80]];
+let dg=`<defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--mute)"/></marker></defs>`;
+ARROWS.forEach(a=>dg+=`<line x1="${a[0]}" y1="${a[1]}" x2="${a[2]}" y2="${a[3]}" stroke="var(--mute)" stroke-width="1.5" marker-end="url(#ar)"/>`);
+DASH.forEach(a=>dg+=`<line x1="${a[0]}" y1="${a[1]}" x2="${a[2]}" y2="${a[3]}" stroke="var(--mute)" stroke-dasharray="3 3" marker-end="url(#ar)"/>`);
+dg+=`<path d="M8 364H3V28H8" fill="none" stroke="var(--mute)" stroke-dasharray="3 3" marker-end="url(#ar)"/><path d="M352 364H357V28H352" fill="none" stroke="var(--mute)" stroke-dasharray="3 3" marker-end="url(#ar)"/>`;
+for(const k in ND){const n=ND[k],cx=n.x+n.w/2,L=n.t.length+1,y0=n.y+n.h/2-(L-1)*6.5+3;
+ dg+=`<g class="nd" data-n="${k}" tabindex="0" role="button" aria-label="${n.title}"><rect class="box" x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="6" fill="var(--card)" stroke="var(${n.c})" stroke-width="1.8"/>`;
+ n.t.forEach((s,i)=>dg+=`<text x="${cx}" y="${y0+i*13}" text-anchor="middle" font-weight="600">${s}</text>`);
+ dg+=`<text id="sub_${k}" x="${cx}" y="${y0+n.t.length*13-2}" text-anchor="middle" style="fill:var(--mute);font-size:10px"></text>`;
+ dg+=`<rect x="${n.x+8}" y="${n.y+n.h-7}" width="${n.w-16}" height="3" rx="1.5" fill="var(--line)"/><rect id="mt_${k}" x="${n.x+8}" y="${n.y+n.h-7}" width="0" height="3" rx="1.5" fill="var(${n.c})"/></g>`}
+dg+=`<rect x="8" y="340" width="344" height="46" rx="6" fill="var(--card)" stroke="var(--mute)" stroke-dasharray="4 3"/><text x="180" y="360" text-anchor="middle" font-weight="600">Pressure, volume and osmolality return to normal</text><text x="180" y="374" text-anchor="middle" style="fill:var(--mute)">so the triggers switch off: negative feedback</text>`;
+$('d').innerHTML=dg;
+// charts
+const X0=40,XW=310,PH=78;
+const CH=[{t:"Hormones (× normal)",y0:24,lo:0,hi:4,base:1,tk:[0,1,2,4],ser:[["R","--c1"],["A","--c3"],["D","--c5"],["H","--c2"]]},
+{t:"Mean arterial pressure (mmHg)",y0:132,lo:60,hi:120,base:93,tk:[60,93,120],ser:[["MAP","--c4"]]},
+{t:"Blood volume (% change)",y0:240,lo:-25,hi:10,base:0,tk:[-20,-10,0,10],ser:[["V","--fg"]],k:100},
+{t:"Plasma osmolality (mOsm/kg)",y0:348,lo:276,hi:304,base:290,tk:[280,290,300],ser:[["O","--na"]]}];
+let S,T=48,sc,idx=0,run=true,last;
+const Xt=t=>X0+t/T*XW,Yv=(c,v)=>c.y0+PH-(cl(v,c.lo,c.hi)-c.lo)/(c.hi-c.lo)*PH;
+function charts(){
+ let h=`<defs><clipPath id="cp"><rect id="cr" x="${X0}" y="0" width="0" height="452"/></clipPath></defs>`,faint='',bold='';
+ CH.forEach(c=>{
+  h+=`<text x="${X0}" y="${c.y0-8}" font-weight="600">${c.t}</text>`;
+  c.tk.forEach(v=>h+=`<line x1="${X0}" x2="${X0+XW}" y1="${Yv(c,v)}" y2="${Yv(c,v)}" stroke="var(--line)" ${v===c.base?'stroke-dasharray="4 3"':''}/><text x="4" y="${Yv(c,v)+4}">${v}</text>`);
+  c.ser.forEach(([key,col])=>{let d='';for(let i=0;i<S.length;i+=2){const v=S[i][key]*(c.k||1);d+=(d?'L':'M')+Xt(S[i].t).toFixed(1)+' '+Yv(c,v).toFixed(1)}
+   const p=`<path d="${d}" fill="none" style="stroke:var(${col})" stroke-width="2.2"/>`;faint+=p;bold+=p});
+ });
+ h+=`<text x="150" y="16" style="fill:var(--c1)">Renin</text><text x="188" y="16" style="fill:var(--c3)">Ang II</text><text x="224" y="16" style="fill:var(--c5)">Aldosterone</text><text x="292" y="16" style="fill:var(--c2)">ADH</text>`;
+ for(let i=0;i<=4;i++)h+=`<text x="${X0+i*XW/4-8}" y="440">${+(i*T/4).toFixed(1)} h</text>`;
+ h+=`<g opacity=".22">${faint}</g><g clip-path="url(#cp)">${bold}</g><line id="cur" y1="14" y2="428" stroke="var(--fg)" stroke-dasharray="3 3" opacity=".6"/>`;
+ $('c').innerHTML=h;
+}
+const DN={acei:["ACE inhibitor","Blocks ACE, so less angiotensin II and aldosterone, and more bradykinin (dry cough, angioedema). Renin rises. Can cause hyperkalaemia and a fall in GFR, especially in bilateral renal artery stenosis. Avoid in pregnancy."],
+arb:["ARB","Blocks AT1 receptors. Angiotensin II rises but its action is blunted. Same benefits as an ACE inhibitor without the cough. Same cautions: hyperkalaemia, GFR, pregnancy."],
+spiro:["Spironolactone","Blocks the aldosterone receptor in the collecting duct. Less Na⁺ and water retained, K⁺ kept (hyperkalaemia). Aldosterone and renin levels actually rise. Can cause gynaecomastia."],
+bb:["β-blocker","Blocks β1 receptors on juxtaglomerular cells, so renin release falls. It also slows the heart. Less effect on RAAS when the stimulus is strong, as the haemorrhage scenario shows."]};
+function node(k,p){const n=ND[k];$('sub_'+k).textContent=n.sub(p);$('mt_'+k).setAttribute('width',(n.w-16)*cl(n.a(p),0,1))}
+let sel=null;
+function info(p){if(!sel)return;const n=ND[sel];$('info').innerHTML=`<b>${n.title}</b><p>${n.d}</p><p><b>Right now:</b> ${n.live(p)}</p>${n.drug?`<p><b>Drugs:</b> ${n.drug}</p>`:''}`}
+function frame(){
+ const p=S[idx],t=p.t;
+ $('cr').setAttribute('width',Xt(t)-X0);$('cur').setAttribute('x1',Xt(t));$('cur').setAttribute('x2',Xt(t));
+ for(const k in ND)node(k,p);info(p);
+ $('s').value=idx;$('play').textContent=run?'Pause':idx>=480?'Replay':'Play';
+ $('read').innerHTML=`<b>${t.toFixed(1)} h</b> · MAP ${p.MAP.toFixed(0)} mmHg · volume ${p.V>=0?'+':''}${(p.V*100).toFixed(1)}% · osmolality ${p.O.toFixed(0)}`;
+}
+function summary(){
+ const e=S[480],mx=k=>Math.max(...S.map(p=>p[k])),mn=k=>Math.min(...S.map(p=>p[k]));
+ const l=[];
+ l.push(`By ${T} h: pressure ${e.MAP.toFixed(0)} mmHg (normal 93), blood volume ${e.V>=0?'+':''}${(e.V*100).toFixed(1)}%, osmolality ${e.O.toFixed(0)}.`);
+ l.push(`Lowest pressure ${mn('MAP').toFixed(0)} mmHg. Peak levels: renin ×${mx('R').toFixed(1)}, angiotensin II ×${mx('A').toFixed(1)}, aldosterone ×${mx('D').toFixed(1)}, ADH ×${mx('H').toFixed(1)}.`);
+ const back=Math.abs(e.MAP-93)<4&&Math.abs(e.V)<.03&&Math.abs(e.O-290)<3;
+ l.push(back?'The loop has brought everything close to normal.':'The variables have not fully returned to normal, because the disturbance is still there or the loop is blocked or still recovering.');
+ $('sum').innerHTML=l.map(x=>`<li>${x}</li>`).join('');
+ const a=Object.keys(DN).filter(i=>$(i).checked);
+ $('notes').innerHTML=a.length?a.map(i=>`<li><b>${DN[i][0]}.</b> ${DN[i][1]}</li>`).join(''):'<li class="mute">None yet.</li>';
+}
+function rebuild(){
+ sc=SC[$('m').value];T=sc.T;$('tip').textContent=sc.tip;
+ S=sim(sc,{acei:$('acei').checked,arb:$('arb').checked,spiro:$('spiro').checked,bb:$('bb').checked});
+ charts();summary();
+ const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ idx=still?480:0;run=!still;last=0;frame();
+}
+$('m').onchange=rebuild;['acei','arb','spiro','bb'].forEach(i=>$(i).onchange=rebuild);
+$('play').onclick=()=>{if(idx>=480){idx=0;run=true}else run=!run;frame()};
+$('s').oninput=e=>{run=false;idx=+e.target.value;frame()};
+$('d').addEventListener('click',e=>{const g=e.target.closest('[data-n]');if(g){sel=g.dataset.n;info(S[idx])}});
+$('d').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const g=e.target.closest('[data-n]');if(g){e.preventDefault();sel=g.dataset.n;info(S[idx])}}});
+rebuild();
+requestAnimationFrame(function f(now){
+ if(run&&last){idx=Math.min(480,idx+Math.round(Math.min(now-last,100)/1000*60));if(idx>=480)run=false;frame()}
+ last=now;requestAnimationFrame(f)});
+</script></body></html>
