@@ -70,7 +70,7 @@ The source contains overlapping/similar topic names (for example, two records ab
 
 ### Other image-based practice
 - Apparatus and cell identification bank is also present and is used by the timed spotter.
-- The separate apparatus/cell identification bank contains 14 images. It is mapped separately from the galleries.
+- The separate apparatus/cell identification bank contains 15 images, including the past-paper "Cells A to D" image. It is mapped separately from the galleries.
 
 ### Mock physiology examination
 - 30 timed stations plus 4 applied questions.
@@ -111,10 +111,10 @@ Keep these as separate, contextual tools initially:
 A source-wide scan found **158 unique embedded JPEG payloads** (approximately 6.7 MB decoded). Their current mapping is:
 - Histology atlas: 48 image payloads across 24 entries (two views per entry).
 - Anatomy stations: 21 image payloads.
-- Apparatus/cell identification bank: 14 image payloads.
+- Apparatus/cell identification bank: 15 image payloads, including the past-paper blood-cell image that was traced to its source reference.
 - Named visual galleries: 55 image payloads across 4 galleries (some tracing entries have two views).
 - Mock-exam image bank: 19 image payloads, with the original keys retained.
-- One image in the PQ data region remains unassigned pending verification of its exact question association.
+- All 158 image payloads are now mapped to a known content group; the past-paper blood-cell image is linked to its "Cells A to D" prompt.
 
 All 158 image files have been extracted to `practical-prep/assets/images/`. `practical-prep/data/visual-content.json` maps 157 of them to their known content groups and preserves the remaining PQ image as explicitly unassigned. `practical-prep/assets/image-manifest.json` records the source offsets and adjacent source context.
 
