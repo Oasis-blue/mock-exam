@@ -541,7 +541,8 @@
           "name": "Haemoglobin meter (haemoglobinometer)",
           "description": "Measures the haemoglobin concentration.",
           "images": [
-            "image-098.jpg"
+            "image-098.jpg",
+            "IMG-20260615-WA0015.jpg"
           ]
         },
         {
@@ -696,9 +697,10 @@
         },
         {
           "name": "Kymograph",
-          "description": "Rotating drum that records muscle movement.",
+          "description": "Records muscle movement on a rotating drum. The gallery shows a traditional kymograph and an annotated digital model.",
           "images": [
-            "image-119.jpg"
+            "image-119.jpg",
+            "IMG-20261207-WA0038.jpg"
           ]
         },
         {
@@ -946,24 +948,10 @@
       "name": "Physiology laboratory equipment",
       "items": [
         {
-          "name": "Sahli haemoglobinometer kit",
-          "description": "A boxed Sahli apparatus with comparator, graduated tube and accessories for haemoglobin estimation.",
-          "images": [
-            "IMG-20260615-WA0015.jpg"
-          ]
-        },
-        {
           "name": "Student stimulator",
           "description": "Electrical stimulator used to deliver controlled stimuli in nerve and muscle experiments. The image labels its controls and terminals.",
           "images": [
             "IMG-20261207-WA0037.jpg"
-          ]
-        },
-        {
-          "name": "Digital kymograph",
-          "description": "Recording apparatus with rotating drum, writing lever, stand and control panel.",
-          "images": [
-            "IMG-20261207-WA0038.jpg"
           ]
         }
       ]
