@@ -90,7 +90,7 @@ Before replacing the current page, document how progress, remembered flashcards,
 ## Current implementation progress
 
 - A detailed source inventory is recorded in `PRACTICAL-PREP-DETAILED-INVENTORY.md`.
-- The 25 Physiology/Biochemistry topic records have been extracted without rewriting their lesson or question text into `practical-prep/data/topics.json` (79 lesson sections and 224 question/answer pairs).
+- The 25 Physiology/Biochemistry topic records have been extracted without rewriting their lesson or question text into `practical-prep/data/topics.json` (79 lesson sections and 224 question/answer pairs). All eight lesson-level image associations are retained.
 - All 158 embedded JPEG payloads have been extracted byte-for-byte into `practical-prep/assets/images/`. The source-traceable manifest and structured visual-content map connect all 158 images to histology, anatomy, apparatus/cell identification, four visual galleries, mock-exam stations and the past-paper blood-film question.
 - The 30 timed mock stations and four applied questions are mapped in `practical-prep/data/visual-content.json`. The preview includes a 60-second-per-station timed flow, model-answer reveal and untimed applied-question review.
 - The original DxDrill header logo has been extracted from the main app into `practical-prep/assets/dxdrill-logo.png` and is reused by the preview.
