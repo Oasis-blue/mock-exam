@@ -81,7 +81,7 @@
         ],
         [
           "How do you calculate the three red cell indices: mean cell volume, mean cell haemoglobin and mean cell haemoglobin concentration?",
-          "mean cell volume (MCV) = (packed cell volume × 10) ÷ red cell count in millions. It estimates the average size of one red blood cell and is reported in femtolitres (fL).\n\nmean cell haemoglobin (MCH) = (haemoglobin × 10) ÷ red cell count in millions. It estimates the mass of haemoglobin in one red blood cell and is reported in picograms (pg).\n\nmean cell haemoglobin concentration (MCHC) = (haemoglobin × 100) ÷ packed cell volume. It estimates how concentrated haemoglobin is inside the red blood cells and is reported in g/dL.\n\nFor each calculation, use haemoglobin in g/dL, packed cell volume as a percentage, and red cell count in millions per microlitre. Keep the units with the answer."
+          "Mean cell volume (MCV) = (packed cell volume × 10) ÷ red cell count in millions. It estimates the average size of one red blood cell and is reported in femtolitres (fL).\n\nMean cell haemoglobin (MCH) = (haemoglobin × 10) ÷ red cell count in millions. It estimates the mass of haemoglobin in one red blood cell and is reported in picograms (pg).\n\nMean cell haemoglobin concentration (MCHC) = (haemoglobin × 100) ÷ packed cell volume. It estimates how concentrated haemoglobin is inside the red blood cells and is reported in g/dL.\n\nFor each calculation, use haemoglobin in g/dL, packed cell volume as a percentage, and red cell count in millions per microlitre. Keep the units with the answer."
         ],
         [
           "Why is mean cell haemoglobin concentration the most reliable red cell index?",
@@ -1288,7 +1288,7 @@
       "q": [
         [
           "Haemoglobin is 8 g/100 mL and packed cell volume is 30%. What is the mean cell haemoglobin concentration?",
-          "mean cell haemoglobin concentration (MCHC) = haemoglobin ÷ packed cell volume × 100.\n= 8 g/dL ÷ 30% × 100\n= 26.7 g/dL.\n\nHaemoglobin is the amount of oxygen-carrying protein in the blood. Packed cell volume (PCV (packed cell volume (haematocrit)), also called haematocrit) is the percentage of blood volume occupied by red blood cells. MCHC estimates how concentrated haemoglobin is inside those cells."
+          "Mean cell haemoglobin concentration (MCHC) = haemoglobin ÷ packed cell volume × 100.\n= 8 g/dL ÷ 30% × 100\n= 26.7 g/dL.\n\nHaemoglobin is the amount of oxygen-carrying protein in the blood. Packed cell volume (PCV (packed cell volume (haematocrit)), also called haematocrit) is the percentage of blood volume occupied by red blood cells. MCHC estimates how concentrated haemoglobin is inside those cells."
         ],
         [
           "Which agglutinogen (antigen) is found in blood group A?",
