@@ -35,7 +35,7 @@ def crop_phone_screenshot(image):
     top = max(int(height * 0.06), active_rows[0] - pad)
     bottom = min(int(height * 0.94), active_rows[-1] + pad + 1)
     if bottom - top < height * 0.28:
-        return rgb
+        top, bottom = int(height * 0.06), int(height * 0.94)
     # Some phone captures also have dark side gutters. Trim only columns that
     # are overwhelmingly dark, preserving genuine dark content in the image.
     left, right = int(width * 0.025), int(width * 0.975)
