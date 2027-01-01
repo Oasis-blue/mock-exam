@@ -904,5 +904,333 @@
       "file": "image-158.jpg",
       "label": "Peak flow meter"
     }
-  ]
+  ],
+  "mockExam": {
+    "timedStations": [
+      {
+        "number": 1,
+        "type": "timed-station",
+        "question": "Sahli's haemoglobinometer is shown. A woman has 8 g/dL. Name the apparatus, say if she is anaemic, and give two effects.",
+        "answer": "Haemoglobinometer. Yes, anaemic. Less oxygen reaches tissues, causing tiredness; the heart beats faster.",
+        "questionImages": [
+          "image-098.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 2,
+        "type": "timed-station",
+        "question": "RBC pipette. What dilution do you get with blood to 0.5 and fluid to 101?",
+        "answer": "1 in 200.",
+        "questionImages": [
+          "image-085.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 3,
+        "type": "timed-station",
+        "question": "Neubauer chamber. Which area is used to count red cells?",
+        "answer": "Five medium squares in the central large square (4 corners and the centre).",
+        "questionImages": [
+          "image-050.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 4,
+        "type": "timed-station",
+        "question": "A neutrophil is shown. Name it and give two functions.",
+        "answer": "Neutrophil. It engulfs bacteria (phagocytosis) and kills them with enzymes.",
+        "questionImages": [
+          "image-109.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 5,
+        "type": "timed-station",
+        "question": "Clumping with anti-A and anti-D only. What is the group and which antibody is in the plasma?",
+        "answer": "A positive. Anti-B.",
+        "questionImages": [],
+        "answerImages": [
+          "image-155.jpg"
+        ]
+      },
+      {
+        "number": 6,
+        "type": "timed-station",
+        "question": "ESR apparatus. Name two causes of a high result.",
+        "answer": "Infection such as tuberculosis, and inflammation such as rheumatoid arthritis.",
+        "questionImages": [
+          "image-100.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 7,
+        "type": "timed-station",
+        "question": "Microhaematocrit centrifuge. Define anaemia and polycythaemia.",
+        "answer": "Anaemia: low haemoglobin or red cells. Polycythaemia: too many red cells.",
+        "questionImages": [
+          "image-096.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 8,
+        "type": "timed-station",
+        "question": "Name two red cell diluting fluids. What does acetic acid do in white cell fluid?",
+        "answer": "Hayem's and Gower's. Acetic acid bursts the red cells.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 9,
+        "type": "timed-station",
+        "question": "Name the sphygmomanometer and give normal adult blood pressure.",
+        "answer": "Mercury sphygmomanometer. About 120/80 mmHg.",
+        "questionImages": [
+          "image-140.jpg"
+        ],
+        "answerImages": [
+          "image-156.jpg"
+        ]
+      },
+      {
+        "number": 10,
+        "type": "timed-station",
+        "question": "Blood pressure 160/100. Interpret it and give the pulse pressure.",
+        "answer": "Hypertension. 60 mmHg.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 11,
+        "type": "timed-station",
+        "question": "A normal ECG is shown. How do you find the rate and interpret it?",
+        "answer": "1,500 divided by small squares between R waves. 60 to 100 with regular P waves is normal sinus rhythm.",
+        "questionImages": [
+          "image-154.jpg"
+        ],
+        "answerImages": [
+          "image-145.jpg",
+          "image-158.jpg"
+        ]
+      },
+      {
+        "number": 12,
+        "type": "timed-station",
+        "question": "Name two pulse points above the neck, and the normal adult rate.",
+        "answer": "Superficial temporal and facial (carotid is in the neck). 60 to 100 per minute.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 13,
+        "type": "timed-station",
+        "question": "Why is ECG gel used, and what is an arrhythmia?",
+        "answer": "To improve electrical contact. An abnormal heart rhythm.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 14,
+        "type": "timed-station",
+        "question": "Einthoven's triangle: which limbs form lead II, and what is the normal axis?",
+        "answer": "Right arm and left leg. About minus 30 to plus 90 degrees.",
+        "questionImages": [],
+        "answerImages": [
+          "image-150.jpg"
+        ]
+      },
+      {
+        "number": 15,
+        "type": "timed-station",
+        "question": "A stethoscope is shown. Name two things that affect pulse rate.",
+        "answer": "Stethoscope. Exercise and emotion.",
+        "questionImages": [
+          "image-143.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 16,
+        "type": "timed-station",
+        "question": "A spirometer is shown. Name two volumes it measures.",
+        "answer": "Spirometer. Tidal volume and inspiratory reserve volume.",
+        "questionImages": [
+          "image-142.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 17,
+        "type": "timed-station",
+        "question": "Draw and label a spirogram.",
+        "answer": "Show quiet tidal breathing, a full breath in (inspiratory reserve), a full breath out (expiratory reserve), and residual volume below, which the spirometer does not record.",
+        "questionImages": [],
+        "answerImages": [
+          "image-152.jpg",
+          "image-153.jpg",
+          "image-157.jpg"
+        ]
+      },
+      {
+        "number": 18,
+        "type": "timed-station",
+        "question": "FEV1/FVC is 55%. Interpret and name two diseases.",
+        "answer": "Obstructive. Asthma and COPD.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 19,
+        "type": "timed-station",
+        "question": "A peak flow meter is shown. Name two things that affect the result.",
+        "answer": "Effort and height.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 20,
+        "type": "timed-station",
+        "question": "The oxygen-haemoglobin curve shifts right. What does it mean, and give two causes.",
+        "answer": "Haemoglobin releases oxygen more easily. More carbon dioxide or acid, higher temperature, more 2,3-BPG.",
+        "questionImages": [],
+        "answerImages": [
+          "image-151.jpg"
+        ]
+      },
+      {
+        "number": 21,
+        "type": "timed-station",
+        "question": "Interpret a visual acuity of 6/18.",
+        "answer": "Reduced: reads at 6 m what a normal eye reads at 18 m.",
+        "questionImages": [
+          "image-149.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 22,
+        "type": "timed-station",
+        "question": "An Ishihara chart is shown. What is tested, and what is the commonest inherited defect?",
+        "answer": "Colour vision. Red-green colour blindness.",
+        "questionImages": [
+          "image-144.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 23,
+        "type": "timed-station",
+        "question": "State two uses of a visual field chart.",
+        "answer": "To detect field loss and to locate damage in the visual pathway.",
+        "questionImages": [
+          "image-148.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 24,
+        "type": "timed-station",
+        "question": "A tuning fork is shown. Which hearing tests use it, and what does Rinne's test assess?",
+        "answer": "Rinne and Weber. It compares air conduction with bone conduction.",
+        "questionImages": [
+          "image-141.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 25,
+        "type": "timed-station",
+        "question": "Interpret an audiogram.",
+        "answer": "Look at thresholds: up to 20 decibels is normal. A gap between air and bone means conductive loss; both reduced with no gap means nerve loss.",
+        "questionImages": [
+          "image-147.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 26,
+        "type": "timed-station",
+        "question": "A reflex hammer is shown. Which segments control the knee jerk?",
+        "answer": "Reflex hammer. L2 to L4.",
+        "questionImages": [
+          "image-146.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 27,
+        "type": "timed-station",
+        "question": "Contrast conductive and sensorineural hearing loss.",
+        "answer": "Conductive: outer or middle ear problem. Sensorineural: inner ear or nerve problem.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 28,
+        "type": "timed-station",
+        "question": "Describe a positive Babinski sign and its meaning in an adult.",
+        "answer": "Big toe up and toes fan. Upper motor neurone lesion.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 29,
+        "type": "timed-station",
+        "question": "A simple muscle twitch is shown. Name it and give two causes of the latent period.",
+        "answer": "Simple muscle twitch. Transmission at the nerve-muscle junction and calcium release.",
+        "questionImages": [
+          "image-120.jpg"
+        ],
+        "answerImages": []
+      },
+      {
+        "number": 30,
+        "type": "timed-station",
+        "question": "State the all-or-none law and how skeletal and cardiac muscle differ.",
+        "answer": "Full response or none. Skeletal: each motor unit or fibre. Cardiac: the whole muscle mass.",
+        "questionImages": [],
+        "answerImages": []
+      }
+    ],
+    "appliedQuestions": [
+      {
+        "number": 31,
+        "type": "applied-question",
+        "question": "A student cannot tell red from green, and so does his father. Give the diagnosis, cells affected, test and inheritance.",
+        "answer": "Red-green colour blindness; cones; Ishihara; X-linked recessive. Note: a son gets this gene from his mother, so the father's condition does not explain it. She must carry it.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 32,
+        "type": "applied-question",
+        "question": "A smoker has low FEV1 and low FEV1/FVC. Name the pattern, define both terms and explain the ratio.",
+        "answer": "Obstructive. FEV1 is air forced out in one second; FVC is all the air forced out. Narrow airways slow the first second more than the total.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 33,
+        "type": "applied-question",
+        "question": "A woman in labour: which uterine muscle type, and why do contractions get stronger?",
+        "answer": "Single-unit smooth muscle. Oxytocin and gap junctions, with stretch causing more oxytocin release; calcium binds calmodulin to cause contraction.",
+        "questionImages": [],
+        "answerImages": []
+      },
+      {
+        "number": 34,
+        "type": "applied-question",
+        "question": "PR interval above 0.20 s and every P wave followed by a QRS. Name it, the site and two causes.",
+        "answer": "First-degree heart block, at the AV node. Beta-blockers or digoxin, and ischaemic heart disease.",
+        "questionImages": [],
+        "answerImages": []
+      }
+    ],
+    "sourceNote": "Question and answer text is preserved from MK. Image associations follow mpics(), MO, MQ, MA and MI in the original source."
+  }
 }
