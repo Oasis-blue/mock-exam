@@ -34,7 +34,26 @@ def crop_phone_screenshot(image):
     bottom = min(height, active_rows[-1] + pad + 1)
     if bottom - top < height * 0.28:
         return rgb
-    return rgb.crop((0, top, width, bottom))
+    # Some phone captures also have dark side gutters. Trim only columns that
+    # are overwhelmingly dark, preserving genuine dark content in the image.
+    left, right = 0, width
+    for x in range(width // 3):
+        dark_fraction = sum(
+            1 for y in range(top, bottom) if max(pixels[x, y]) < 55
+        ) / max(1, bottom - top)
+        if dark_fraction < 0.92:
+            left = x
+            break
+    for x in range(width - 1, width - width // 3 - 1, -1):
+        dark_fraction = sum(
+            1 for y in range(top, bottom) if max(pixels[x, y]) < 55
+        ) / max(1, bottom - top)
+        if dark_fraction < 0.92:
+            right = x + 1
+            break
+    if right - left < width * 0.45:
+        left, right = 0, width
+    return rgb.crop((left, top, right, bottom))
 
 
 def main():
