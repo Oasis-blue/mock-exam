@@ -335,7 +335,7 @@
     },
     {
       "n": "Biochemistry",
-      "i": "Beer-Lambert: absorbance is proportional to concentration, so Ctest = (ODtest / ODstd) x Cstd.",
+      "i": "Beer–Lambert law: absorbance is proportional to concentration. For a test and standard measured under the same conditions:\nCtest = (ODtest ÷ ODstd) × Cstd\nCtest = concentration in the test sample; ODtest = absorbance of the test sample; ODstd = absorbance of the standard; Cstd = the known concentration of the standard.",
       "q": [
         [
           "A glucose test reads 0.011 and the 1 mg/ml standard reads 0.031. What is the glucose concentration in mg/ml, mg/dL (milligrams per decilitre), mg/L and mmol/L (millimoles per litre)?",
