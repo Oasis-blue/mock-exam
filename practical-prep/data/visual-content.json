@@ -802,12 +802,7 @@
       ]
     }
   ],
-  "retainedUnmapped": [
-    {
-      "image": "image-084.jpg",
-      "reason": "Embedded in the PQ question data; preserve until its specific question association is verified."
-    }
-  ],
+  "retainedUnmapped": [],
   "mockExamImageBank": [
     {
       "sourceKey": "0",
@@ -1232,5 +1227,13 @@
       }
     ],
     "sourceNote": "Question and answer text is preserved from MK. Image associations follow mpics(), MO, MQ, MA and MI in the original source."
-  }
+  },
+  "pastPaperVisuals": [
+    {
+      "name": "University of Jos 2025: name cells A to D",
+      "image": "image-084.jpg",
+      "prompt": "Identify cells A to D in the blood film.",
+      "answer": "A: basophil (large dark granules, bent nucleus). B: lymphocyte (large round nucleus, little cytoplasm). C: red blood cells (small discs, no nucleus). D: eosinophil (two-lobed nucleus, orange-pink granules)."
+    }
+  ]
 }
