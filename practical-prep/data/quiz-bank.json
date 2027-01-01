@@ -601,6 +601,906 @@
         "Millon's reaction"
       ],
       "explanation": "The nitroprusside reaction detects acetoacetate and, in some formulations, acetone by producing a purple colour. It does not reliably detect beta-hydroxybutyrate."
+    },
+    {
+      "id": "PPQ051",
+      "topicIndex": 0,
+      "question": "Which plasma protein contributes most to colloid osmotic pressure?",
+      "answer": "Albumin",
+      "options": [
+        "Fibrinogen",
+        "Immunoglobulin M",
+        "Prothrombin"
+      ],
+      "explanation": "Albumin is the most abundant plasma protein and the main contributor to plasma oncotic pressure, helping retain water within capillaries."
+    },
+    {
+      "id": "PPQ052",
+      "topicIndex": 0,
+      "question": "Which blood group is the universal red-cell donor in an emergency when crossmatching is unavailable?",
+      "answer": "O negative",
+      "options": [
+        "AB positive",
+        "A negative",
+        "B positive"
+      ],
+      "explanation": "O-negative red cells lack A, B and Rh(D) antigens, so they are least likely to be attacked by recipient antibodies. Emergency transfusion still requires proper protocols."
+    },
+    {
+      "id": "PPQ053",
+      "topicIndex": 0,
+      "question": "What is the main function of haemoglobin in red blood cells?",
+      "answer": "Transport oxygen in the blood",
+      "options": [
+        "Initiate platelet aggregation",
+        "Produce antibodies against pathogens",
+        "Convert fibrinogen into fibrin"
+      ],
+      "explanation": "Haemoglobin binds oxygen reversibly in the lungs and releases it in tissues. It also carries some carbon dioxide and buffers hydrogen ions."
+    },
+    {
+      "id": "PPQ054",
+      "topicIndex": 1,
+      "question": "Which cardiac structure normally initiates each heartbeat?",
+      "answer": "Sinoatrial node",
+      "options": [
+        "Atrioventricular node",
+        "Bundle of His",
+        "Purkinje fibre network"
+      ],
+      "explanation": "The sinoatrial node has the fastest normal spontaneous depolarisation and normally sets the pace of the heart."
+    },
+    {
+      "id": "PPQ055",
+      "topicIndex": 1,
+      "question": "Which kidney structure filters plasma to form the initial filtrate?",
+      "answer": "Glomerular capillaries",
+      "options": [
+        "Collecting duct",
+        "Loop of Henle",
+        "Distal convoluted tubule"
+      ],
+      "explanation": "Hydrostatic pressure across glomerular capillaries drives ultrafiltration into Bowman's space. Blood cells and most plasma proteins are retained."
+    },
+    {
+      "id": "PPQ056",
+      "topicIndex": 1,
+      "question": "Which ECG interval includes atrial depolarisation and conduction through the AV node before ventricular depolarisation?",
+      "answer": "PR interval",
+      "options": [
+        "QT interval",
+        "ST segment",
+        "RR interval"
+      ],
+      "explanation": "The PR interval extends from the start of the P wave to the start of the QRS complex and reflects atrial-to-ventricular conduction time."
+    },
+    {
+      "id": "PPQ057",
+      "topicIndex": 2,
+      "question": "Which drug class reduces heart rate by blocking cardiac beta-1 receptors?",
+      "answer": "Beta-adrenoceptor blockers",
+      "options": [
+        "Muscarinic antagonists",
+        "Alpha-1 adrenoceptor agonists",
+        "Loop diuretics"
+      ],
+      "explanation": "Beta-1 blockade reduces sympathetic stimulation of the sinoatrial node and myocardium, commonly lowering heart rate and contractility."
+    },
+    {
+      "id": "PPQ058",
+      "topicIndex": 2,
+      "question": "What happens to skeletal-muscle force when motor-unit recruitment increases?",
+      "answer": "More motor units become active",
+      "options": [
+        "Fewer muscle fibres are stimulated",
+        "All motor units become refractory",
+        "Calcium release from the sarcoplasmic reticulum stops"
+      ],
+      "explanation": "Recruiting additional motor units activates more muscle fibres, increasing total tension."
+    },
+    {
+      "id": "PPQ059",
+      "topicIndex": 2,
+      "question": "Which enzyme breaks down acetylcholine in the neuromuscular junction?",
+      "answer": "Acetylcholinesterase",
+      "options": [
+        "Choline acetyltransferase",
+        "Monoamine oxidase",
+        "Dopamine beta-hydroxylase"
+      ],
+      "explanation": "Acetylcholinesterase rapidly hydrolyses acetylcholine in the synaptic cleft, terminating its action at nicotinic receptors."
+    },
+    {
+      "id": "PPQ060",
+      "topicIndex": 3,
+      "question": "Which part of the brain is essential for coordination and balance?",
+      "answer": "Cerebellum",
+      "options": [
+        "Medulla oblongata",
+        "Hypothalamus",
+        "Occipital cortex"
+      ],
+      "explanation": "The cerebellum integrates sensory input and motor commands to coordinate timing, precision, posture and balance."
+    },
+    {
+      "id": "PPQ061",
+      "topicIndex": 3,
+      "question": "Which sensory receptor is most associated with detecting light touch and sustained skin indentation?",
+      "answer": "Merkel disc",
+      "options": [
+        "Pacinian corpuscle",
+        "Ruffini ending",
+        "Free nerve ending"
+      ],
+      "explanation": "Merkel receptors are slowly adapting mechanoreceptors that signal sustained pressure, edges and texture."
+    },
+    {
+      "id": "PPQ062",
+      "topicIndex": 3,
+      "question": "Where is the primary visual cortex located?",
+      "answer": "Occipital lobe",
+      "options": [
+        "Frontal lobe",
+        "Temporal lobe",
+        "Parietal lobe"
+      ],
+      "explanation": "Visual information from the lateral geniculate nucleus reaches the primary visual cortex in the occipital lobe."
+    },
+    {
+      "id": "PPQ063",
+      "topicIndex": 4,
+      "question": "What is the principal role of an enzyme in a biochemical reaction?",
+      "answer": "Lower the activation energy",
+      "options": [
+        "Increase the reaction's free-energy change",
+        "Shift the equilibrium constant",
+        "Become permanently consumed in the reaction"
+      ],
+      "explanation": "Enzymes speed reactions by lowering activation energy. They do not change the overall free-energy difference or equilibrium position."
+    },
+    {
+      "id": "PPQ064",
+      "topicIndex": 4,
+      "question": "Which cellular organelle is the main site of oxidative phosphorylation?",
+      "answer": "Mitochondrion",
+      "options": [
+        "Ribosome",
+        "Golgi apparatus",
+        "Lysosome"
+      ],
+      "explanation": "The electron transport chain and ATP synthase are located in the inner mitochondrial membrane, where oxidative phosphorylation produces ATP."
+    },
+    {
+      "id": "PPQ065",
+      "topicIndex": 4,
+      "question": "What is the main storage form of glucose in human liver and skeletal muscle?",
+      "answer": "Glycogen",
+      "options": [
+        "Starch",
+        "Cellulose",
+        "Glucagon"
+      ],
+      "explanation": "Glycogen is a branched glucose polymer. Liver glycogen helps maintain blood glucose, while muscle glycogen supplies fuel locally."
+    },
+    {
+      "id": "PPQ066",
+      "topicIndex": 5,
+      "question": "Which action is most appropriate before measuring a patient's blood pressure?",
+      "answer": "Allow the patient to rest quietly for several minutes",
+      "options": [
+        "Measure immediately after brisk walking",
+        "Keep the arm unsupported below heart level",
+        "Ask the patient to talk throughout the reading"
+      ],
+      "explanation": "Recent activity and conversation can raise blood pressure. Quiet rest and a supported arm at heart level improve measurement reliability."
+    },
+    {
+      "id": "PPQ067",
+      "topicIndex": 5,
+      "question": "Why should hand hygiene be performed before and after patient contact?",
+      "answer": "To reduce transmission of microorganisms",
+      "options": [
+        "To improve the sensitivity of reflexes",
+        "To prevent the cuff from leaking",
+        "To increase the accuracy of a weighing scale"
+      ],
+      "explanation": "Hand hygiene interrupts transfer of pathogens between patients, healthcare workers and the environment."
+    },
+    {
+      "id": "PPQ068",
+      "topicIndex": 5,
+      "question": "Which position is generally suitable for examining the posterior chest by percussion and auscultation?",
+      "answer": "Sitting upright",
+      "options": [
+        "Prone with the face turned down",
+        "Supine with arms crossed tightly",
+        "Standing on one leg"
+      ],
+      "explanation": "Sitting upright exposes the posterior thorax and allows comparison of corresponding lung areas."
+    },
+    {
+      "id": "PPQ069",
+      "topicIndex": 6,
+      "question": "In a frog-heart experiment, what does vagal stimulation usually do to heart rate?",
+      "answer": "Slows the heart rate",
+      "options": [
+        "Increases the heart rate",
+        "Produces sustained ventricular tetany",
+        "Stops all skeletal-muscle activity"
+      ],
+      "explanation": "Parasympathetic vagal activity releases acetylcholine at the heart, slowing pacemaker depolarisation and reducing heart rate."
+    },
+    {
+      "id": "PPQ070",
+      "topicIndex": 6,
+      "question": "What is the purpose of a time marker on a kymograph recording?",
+      "answer": "Provide a time reference for the trace",
+      "options": [
+        "Amplify the stimulus voltage",
+        "Measure the bath's oxygen concentration",
+        "Prevent the tissue from drying"
+      ],
+      "explanation": "A time marker creates known intervals on the record, allowing contraction timing and frequency to be measured."
+    },
+    {
+      "id": "PPQ071",
+      "topicIndex": 6,
+      "question": "What is the effect of increasing stimulus strength above threshold in a single nerve fibre?",
+      "answer": "The action-potential amplitude stays nearly constant",
+      "options": [
+        "The action-potential amplitude rises continuously",
+        "The action potential changes into a graded receptor potential",
+        "The membrane potential remains permanently depolarised"
+      ],
+      "explanation": "A single nerve fibre follows the all-or-none principle. Once threshold is reached, action-potential amplitude is largely independent of stimulus strength."
+    },
+    {
+      "id": "PPQ072",
+      "topicIndex": 7,
+      "question": "Which reagent is used in the iodine test for starch?",
+      "answer": "Iodine solution",
+      "options": [
+        "Biuret reagent",
+        "Ninhydrin reagent",
+        "Sudan III solution"
+      ],
+      "explanation": "Iodine forms a blue-black complex with the helical structure of amylose in starch."
+    },
+    {
+      "id": "PPQ073",
+      "topicIndex": 7,
+      "question": "A sample gives a positive Sudan III test. Which substance is most likely present?",
+      "answer": "Lipid",
+      "options": [
+        "Reducing sugar",
+        "Protein peptide bonds",
+        "Starch"
+      ],
+      "explanation": "Sudan III is a fat-soluble dye that partitions into lipid droplets, staining them orange-red."
+    },
+    {
+      "id": "PPQ074",
+      "topicIndex": 7,
+      "question": "Which result is expected when a non-reducing sugar is tested with Benedict reagent before hydrolysis?",
+      "answer": "No characteristic reducing-sugar precipitate",
+      "options": [
+        "Immediate brick-red precipitate",
+        "Violet ring at the liquid interface",
+        "Blue-black colour throughout"
+      ],
+      "explanation": "Non-reducing sugars do not reduce Benedict reagent unless first hydrolysed into reducing monosaccharides."
+    },
+    {
+      "id": "PPQ075",
+      "topicIndex": 8,
+      "question": "Which plasma component is chiefly responsible for maintaining blood pH through the bicarbonate buffer system?",
+      "answer": "Bicarbonate ions",
+      "options": [
+        "Chylomicrons",
+        "Albumin-bound fatty acids",
+        "Platelet granules"
+      ],
+      "explanation": "The carbonic acid–bicarbonate pair is the major extracellular buffer system, helping resist changes in blood pH."
+    },
+    {
+      "id": "PPQ076",
+      "topicIndex": 8,
+      "question": "Which measurement is commonly used to estimate glomerular filtration in routine clinical chemistry?",
+      "answer": "Serum creatinine",
+      "options": [
+        "Serum amylase",
+        "Plasma bilirubin",
+        "Serum troponin"
+      ],
+      "explanation": "Creatinine is produced from muscle creatine and filtered by the glomeruli. Its concentration, with demographic factors, is used to estimate GFR."
+    },
+    {
+      "id": "PPQ077",
+      "topicIndex": 8,
+      "question": "What does a raised plasma urea concentration most directly reflect?",
+      "answer": "Altered urea production or renal excretion",
+      "options": [
+        "Increased haemoglobin oxygen affinity",
+        "Reduced platelet adhesion",
+        "Increased bile pigment conjugation"
+      ],
+      "explanation": "Urea rises with reduced renal clearance and can also be influenced by hydration, protein intake, catabolism and liver urea synthesis."
+    },
+    {
+      "id": "PPQ078",
+      "topicIndex": 9,
+      "question": "Why is a glucose standard processed alongside patient samples?",
+      "answer": "To calibrate the relationship between absorbance and concentration",
+      "options": [
+        "To remove glucose from the reagent blank",
+        "To convert glucose into glycogen",
+        "To correct the patient's haematocrit"
+      ],
+      "explanation": "A standard with known glucose concentration provides a reference signal for calculating unknown sample concentration under the same assay conditions."
+    },
+    {
+      "id": "PPQ079",
+      "topicIndex": 9,
+      "question": "What is the purpose of deproteinising blood before some glucose assays?",
+      "answer": "Remove proteins that may interfere with measurement",
+      "options": [
+        "Convert glucose into fructose",
+        "Increase the sample's red-cell count",
+        "Prevent glucose from reacting with the assay enzyme"
+      ],
+      "explanation": "Protein precipitation removes substances that can cause turbidity or interfere chemically with the assay. The glucose-containing filtrate is then analysed."
+    },
+    {
+      "id": "PPQ080",
+      "topicIndex": 9,
+      "question": "If a sample is diluted fivefold before analysis, how is the measured concentration converted to the original concentration?",
+      "answer": "Multiply the measured value by five",
+      "options": [
+        "Divide the measured value by five",
+        "Add five to the measured value",
+        "Subtract five from the measured value"
+      ],
+      "explanation": "A fivefold dilution contains one part sample in five parts total. The original concentration is the measured diluted concentration multiplied by five."
+    },
+    {
+      "id": "PPQ081",
+      "topicIndex": 10,
+      "question": "What does the wavelength of maximum absorbance (lambda max) represent?",
+      "answer": "The wavelength at which the substance absorbs most strongly",
+      "options": [
+        "The wavelength at which all light is transmitted",
+        "The wavelength at which concentration becomes zero",
+        "The wavelength that gives the shortest cuvette path"
+      ],
+      "explanation": "At lambda max, absorbance is greatest for the absorbing species, often improving sensitivity and reducing the effect of small wavelength-setting errors."
+    },
+    {
+      "id": "PPQ082",
+      "topicIndex": 10,
+      "question": "Why should the same cuvette orientation be maintained during repeated absorbance readings?",
+      "answer": "To keep optical differences between cuvette faces consistent",
+      "options": [
+        "To increase the concentration of the analyte",
+        "To prevent the lamp from warming up",
+        "To make the blank absorb more than the sample"
+      ],
+      "explanation": "Cuvette faces can differ slightly in scratches or optical properties. Consistent orientation reduces variation between measurements."
+    },
+    {
+      "id": "PPQ083",
+      "topicIndex": 10,
+      "question": "What is transmittance in spectrophotometry?",
+      "answer": "The fraction of incident light that passes through a sample",
+      "options": [
+        "The fraction of light absorbed by the sample",
+        "The concentration of the absorbing molecule",
+        "The distance light travels through the cuvette"
+      ],
+      "explanation": "Transmittance is transmitted light divided by incident light. Absorbance is related to it by A = -log10(T)."
+    },
+    {
+      "id": "PPQ084",
+      "topicIndex": 11,
+      "question": "Which amino acid gives a positive sulphur test because it contains a sulphydryl group?",
+      "answer": "Cysteine",
+      "options": [
+        "Valine",
+        "Leucine",
+        "Aspartate"
+      ],
+      "explanation": "Cysteine has a sulphydryl (-SH) group that can release sulphide under strong alkaline heating, producing a dark precipitate with lead ions."
+    },
+    {
+      "id": "PPQ085",
+      "topicIndex": 11,
+      "question": "Which protein structural level is stabilised mainly by peptide bonds along the polypeptide backbone?",
+      "answer": "Primary structure",
+      "options": [
+        "Secondary structure",
+        "Tertiary structure",
+        "Quaternary structure"
+      ],
+      "explanation": "Primary structure is the amino-acid sequence joined by peptide bonds. Higher levels involve hydrogen bonds and side-chain interactions."
+    },
+    {
+      "id": "PPQ086",
+      "topicIndex": 11,
+      "question": "What is the main chemical basis of the ninhydrin reaction with most alpha-amino acids?",
+      "answer": "Reaction with free amino groups to produce a purple product",
+      "options": [
+        "Formation of a copper-peptide complex",
+        "Reduction of copper ions by an aldehyde group",
+        "Nitration of aromatic side chains"
+      ],
+      "explanation": "Ninhydrin reacts with free amino groups, usually producing Ruhemann's purple with most alpha-amino acids."
+    },
+    {
+      "id": "PPQ087",
+      "topicIndex": 12,
+      "question": "Which factor directly increases cardiac output if heart rate remains constant?",
+      "answer": "Increased stroke volume",
+      "options": [
+        "Reduced venous return",
+        "Reduced ventricular contractility",
+        "Increased total peripheral resistance alone"
+      ],
+      "explanation": "Cardiac output equals heart rate multiplied by stroke volume. With heart rate fixed, a rise in stroke volume raises output."
+    },
+    {
+      "id": "PPQ088",
+      "topicIndex": 12,
+      "question": "What is the usual effect of standing suddenly on venous return before compensatory reflexes act?",
+      "answer": "Venous return briefly decreases",
+      "options": [
+        "Venous return immediately doubles",
+        "Venous return remains permanently unchanged",
+        "Venous return stops only in the pulmonary veins"
+      ],
+      "explanation": "Gravity causes blood to pool in the lower limbs, briefly reducing central blood volume and venous return until compensatory mechanisms act."
+    },
+    {
+      "id": "PPQ089",
+      "topicIndex": 12,
+      "question": "Which arterial pressure is closest to mean arterial pressure at a normal resting heart rate?",
+      "answer": "Diastolic pressure plus one-third pulse pressure",
+      "options": [
+        "Systolic pressure plus one-half pulse pressure",
+        "Systolic pressure minus diastolic pressure",
+        "Diastolic pressure minus one-third pulse pressure"
+      ],
+      "explanation": "Because diastole lasts longer than systole at a normal heart rate, MAP is approximated by DBP + one-third of pulse pressure."
+    },
+    {
+      "id": "PPQ090",
+      "topicIndex": 13,
+      "question": "Which lung capacity equals tidal volume plus inspiratory reserve volume?",
+      "answer": "Inspiratory capacity",
+      "options": [
+        "Functional residual capacity",
+        "Vital capacity",
+        "Total lung capacity"
+      ],
+      "explanation": "Inspiratory capacity is the maximum volume that can be inspired after a normal expiration: tidal volume plus inspiratory reserve volume."
+    },
+    {
+      "id": "PPQ091",
+      "topicIndex": 13,
+      "question": "What does a reduced peak expiratory flow most commonly suggest in a patient with variable wheeze?",
+      "answer": "Reduced maximal expiratory airflow",
+      "options": [
+        "Increased diffusion of oxygen",
+        "Increased lung elastic recoil in all cases",
+        "A larger residual volume measured directly"
+      ],
+      "explanation": "Peak flow reflects maximal expiratory flow and may fall during airway narrowing, as in asthma. It is effort-dependent."
+    },
+    {
+      "id": "PPQ092",
+      "topicIndex": 13,
+      "question": "Why is a nose clip used during spirometry?",
+      "answer": "To ensure air passes through the mouthpiece",
+      "options": [
+        "To prevent the mouthpiece from being sterilised",
+        "To increase the measured residual volume",
+        "To stop the patient from inhaling deeply"
+      ],
+      "explanation": "A nose clip prevents air escaping through the nose so that inspired and expired volumes are measured through the spirometer."
+    },
+    {
+      "id": "PPQ093",
+      "topicIndex": 14,
+      "question": "Which urinary finding is most consistent with significant glomerular injury?",
+      "answer": "Proteinuria, especially albuminuria",
+      "options": [
+        "Increased urinary urobilinogen alone",
+        "Low urine sodium after sweating",
+        "A trace of normal urinary urea"
+      ],
+      "explanation": "Damage to the glomerular filtration barrier can allow albumin and other proteins to enter urine in abnormal quantities."
+    },
+    {
+      "id": "PPQ094",
+      "topicIndex": 14,
+      "question": "What is the main role of aldosterone in the distal nephron?",
+      "answer": "Increase sodium reabsorption and potassium secretion",
+      "options": [
+        "Increase glucose filtration at the glomerulus",
+        "Block water reabsorption in the collecting duct",
+        "Convert urea into ammonia"
+      ],
+      "explanation": "Aldosterone acts on distal nephron principal cells, increasing sodium reabsorption and potassium secretion; water may follow sodium when permeability allows."
+    },
+    {
+      "id": "PPQ095",
+      "topicIndex": 14,
+      "question": "What does a urine specific gravity measurement primarily indicate?",
+      "answer": "Urine density relative to water",
+      "options": [
+        "Urine acidity relative to neutral pH",
+        "The number of red cells per microlitre",
+        "The total amount of protein excreted per day"
+      ],
+      "explanation": "Specific gravity reflects dissolved solute concentration and is influenced by the size and mass of urinary solutes."
+    },
+    {
+      "id": "PPQ096",
+      "topicIndex": 15,
+      "question": "What is the role of ATP in the cross-bridge cycle of skeletal muscle?",
+      "answer": "Bind to myosin and permit detachment from actin",
+      "options": [
+        "Bind to troponin and expose actin sites",
+        "Directly split tropomyosin into amino acids",
+        "Keep calcium permanently inside the cytosol"
+      ],
+      "explanation": "ATP binding to myosin reduces its affinity for actin, allowing cross-bridge detachment. ATP hydrolysis then re-cocks the myosin head."
+    },
+    {
+      "id": "PPQ097",
+      "topicIndex": 15,
+      "question": "What causes skeletal-muscle relaxation after stimulation ends?",
+      "answer": "Calcium is pumped back into the sarcoplasmic reticulum",
+      "options": [
+        "Calcium remains bound to troponin indefinitely",
+        "Myosin permanently attaches to actin",
+        "Acetylcholine release continues without interruption"
+      ],
+      "explanation": "Calcium ATPases return calcium to the sarcoplasmic reticulum. Cytosolic calcium falls, tropomyosin again blocks actin sites and tension declines."
+    },
+    {
+      "id": "PPQ098",
+      "topicIndex": 15,
+      "question": "What is temporal summation in skeletal muscle?",
+      "answer": "Repeated stimuli arrive before complete relaxation",
+      "options": [
+        "Several motor units are recruited at once",
+        "A muscle fibre generates one isolated twitch",
+        "All neuromuscular transmission is blocked"
+      ],
+      "explanation": "When stimuli arrive close together, calcium and tension have not fully returned to baseline, so successive twitches add to produce greater force."
+    },
+    {
+      "id": "PPQ099",
+      "topicIndex": 16,
+      "question": "Which sensory pathway carries vibration and conscious proprioception from the limbs?",
+      "answer": "Dorsal column–medial lemniscus pathway",
+      "options": [
+        "Spinothalamic pathway",
+        "Corticospinal tract",
+        "Reticulospinal pathway"
+      ],
+      "explanation": "The dorsal column–medial lemniscus system carries vibration, fine touch and conscious proprioception to the brain."
+    },
+    {
+      "id": "PPQ100",
+      "topicIndex": 16,
+      "question": "Which finding is typical of a lower motor neurone lesion?",
+      "answer": "Reduced tone with muscle wasting and fasciculations",
+      "options": [
+        "Increased tone with brisk reflexes",
+        "An extensor plantar response",
+        "Spastic weakness with clonus"
+      ],
+      "explanation": "Lower motor neurone damage interrupts the final pathway to muscle, causing flaccid weakness, reduced reflexes, atrophy and sometimes fasciculations."
+    },
+    {
+      "id": "PPQ101",
+      "topicIndex": 16,
+      "question": "What is the normal pupillary response when light is shone into one eye?",
+      "answer": "Both pupils constrict",
+      "options": [
+        "Both pupils dilate",
+        "Only the illuminated pupil dilates",
+        "Neither pupil changes size"
+      ],
+      "explanation": "Light in one eye normally causes direct constriction in that pupil and consensual constriction in the opposite pupil through bilateral midbrain connections."
+    },
+    {
+      "id": "PPQ102",
+      "topicIndex": 17,
+      "question": "Which part of the eye controls the amount of light entering the pupil?",
+      "answer": "Iris",
+      "options": [
+        "Cornea",
+        "Lens",
+        "Retina"
+      ],
+      "explanation": "The iris contains sphincter and dilator muscles that alter pupil diameter and regulate incoming light."
+    },
+    {
+      "id": "PPQ103",
+      "topicIndex": 17,
+      "question": "In a normal Weber test, where is the tuning-fork sound usually perceived?",
+      "answer": "Equally in both ears",
+      "options": [
+        "Only in the right ear",
+        "Only in the left ear",
+        "Only behind the nose"
+      ],
+      "explanation": "With symmetrical hearing, the Weber sound is perceived centrally or equally in both ears; lateralisation suggests asymmetric conductive or sensorineural loss."
+    },
+    {
+      "id": "PPQ104",
+      "topicIndex": 17,
+      "question": "Which structure converts sound vibrations into electrical signals in the inner ear?",
+      "answer": "Hair cells in the organ of Corti",
+      "options": [
+        "Ossicles of the middle ear",
+        "Tympanic membrane",
+        "Eustachian tube"
+      ],
+      "explanation": "Movement of cochlear fluid bends hair-cell stereocilia in the organ of Corti, generating receptor potentials that influence auditory nerve firing."
+    },
+    {
+      "id": "PPQ105",
+      "topicIndex": 18,
+      "question": "Which pre-analytical error can falsely increase measured serum potassium?",
+      "answer": "Haemolysis of the blood sample",
+      "options": [
+        "Using a clean dry collection tube",
+        "Allowing serum to clot before separation",
+        "Keeping the sample correctly labelled"
+      ],
+      "explanation": "Haemolysis releases intracellular potassium from red cells into serum or plasma, producing pseudohyperkalaemia."
+    },
+    {
+      "id": "PPQ106",
+      "topicIndex": 18,
+      "question": "Why should a spectrophotometer be blanked before measuring a series of samples?",
+      "answer": "To set the baseline for solvent and reagent absorbance",
+      "options": [
+        "To increase the wavelength range of the lamp",
+        "To convert absorbance into transmittance automatically",
+        "To remove the need for calibration standards"
+      ],
+      "explanation": "Blanking subtracts background signal from solvent, reagents and cuvette so readings better reflect the analyte."
+    },
+    {
+      "id": "PPQ107",
+      "topicIndex": 18,
+      "question": "Which anticoagulant is commonly used for a full blood count sample?",
+      "answer": "EDTA",
+      "options": [
+        "Sodium fluoride alone",
+        "Lithium heparin",
+        "Sodium citrate at a 1:9 ratio"
+      ],
+      "explanation": "EDTA chelates calcium and prevents clotting while generally preserving blood-cell morphology for haematological analysis."
+    },
+    {
+      "id": "PPQ108",
+      "topicIndex": 19,
+      "question": "What happens to oxygen consumption during progressively harder dynamic exercise in a healthy person?",
+      "answer": "It rises until a maximum is approached",
+      "options": [
+        "It falls as working muscles use more ATP",
+        "It remains fixed at resting level",
+        "It becomes independent of cardiac output"
+      ],
+      "explanation": "Working muscles require more ATP during exercise, so oxygen consumption rises until maximal aerobic capacity is reached."
+    },
+    {
+      "id": "PPQ109",
+      "topicIndex": 19,
+      "question": "Which respiratory change helps compensate for increased carbon dioxide production during exercise?",
+      "answer": "Increased alveolar ventilation",
+      "options": [
+        "Reduced respiratory rate",
+        "Reduced tidal volume in every phase",
+        "Complete closure of the bronchioles"
+      ],
+      "explanation": "Increasing alveolar ventilation removes additional carbon dioxide and helps maintain arterial carbon-dioxide pressure and pH."
+    },
+    {
+      "id": "PPQ110",
+      "topicIndex": 19,
+      "question": "What is the main purpose of measuring chest expansion at the bedside?",
+      "answer": "Assess symmetry and movement of the thoracic cage",
+      "options": [
+        "Estimate haemoglobin concentration",
+        "Measure residual lung volume directly",
+        "Determine the oxygen content of arterial blood"
+      ],
+      "explanation": "Comparing chest expansion on both sides can reveal reduced or asymmetric thoracic movement, although it does not directly measure lung volumes."
+    },
+    {
+      "id": "PPQ111",
+      "topicIndex": 20,
+      "question": "Which antibody class is commonly used in lateral-flow pregnancy test strips to capture hCG?",
+      "answer": "Anti-hCG antibody",
+      "options": [
+        "Anti-insulin antibody",
+        "Anti-albumin antibody",
+        "Anti-thyroxine antibody"
+      ],
+      "explanation": "Pregnancy strips use antibodies specific to human chorionic gonadotropin. Binding of hCG produces a visible test line through labelled immunochemical reagents."
+    },
+    {
+      "id": "PPQ112",
+      "topicIndex": 20,
+      "question": "Why is a semen sample usually collected after a defined period of sexual abstinence?",
+      "answer": "To standardise factors affecting semen volume and sperm measurements",
+      "options": [
+        "To remove all seminal plasma proteins",
+        "To guarantee a normal sperm concentration",
+        "To prevent semen from liquefying"
+      ],
+      "explanation": "Abstinence duration affects semen volume and sperm concentration. A defined interval improves comparability between samples."
+    },
+    {
+      "id": "PPQ113",
+      "topicIndex": 20,
+      "question": "What does sperm motility assessment describe?",
+      "answer": "The proportion of sperm moving and the quality of their movement",
+      "options": [
+        "The number of seminal leukocytes only",
+        "The acidity of seminal plasma alone",
+        "The percentage of sperm with a normal chromosome number"
+      ],
+      "explanation": "Motility assessment records how many sperm move and whether movement is progressive, non-progressive or absent."
+    },
+    {
+      "id": "PPQ114",
+      "topicIndex": 21,
+      "question": "A blood film shows a large cell with abundant grey-blue cytoplasm and a folded kidney-shaped nucleus. Which cell is most likely?",
+      "answer": "Monocyte",
+      "options": [
+        "Eosinophil",
+        "Small lymphocyte",
+        "Basophil"
+      ],
+      "explanation": "Monocytes are large leukocytes with abundant grey-blue cytoplasm and a folded or kidney-shaped nucleus; they can enter tissues and become macrophages."
+    },
+    {
+      "id": "PPQ115",
+      "topicIndex": 21,
+      "question": "Which red-cell feature is typical of iron-deficiency anaemia?",
+      "answer": "Microcytosis and hypochromia",
+      "options": [
+        "Macrocytosis with hyperchromia",
+        "Spherocytes with no central pallor",
+        "Uniformly enlarged red cells with normal haemoglobin content"
+      ],
+      "explanation": "Reduced haemoglobin synthesis produces smaller red cells with increased central pallor, giving a microcytic hypochromic pattern."
+    },
+    {
+      "id": "PPQ116",
+      "topicIndex": 21,
+      "question": "What is the main purpose of a thick blood film in malaria diagnosis?",
+      "answer": "Concentrate parasites to improve detection",
+      "options": [
+        "Preserve red-cell shape for species identification only",
+        "Measure platelet aggregation",
+        "Determine the patient's blood group"
+      ],
+      "explanation": "A thick film concentrates a larger volume of blood, increasing sensitivity for detecting parasites. A thin film better preserves morphology for species identification."
+    },
+    {
+      "id": "PPQ117",
+      "topicIndex": 22,
+      "question": "Which blood component is primarily responsible for oxygen transport?",
+      "answer": "Red blood cells",
+      "options": [
+        "Platelets",
+        "Plasma albumin",
+        "Neutrophils"
+      ],
+      "explanation": "Red cells contain haemoglobin, which binds oxygen reversibly and transports it from lungs to tissues."
+    },
+    {
+      "id": "PPQ118",
+      "topicIndex": 22,
+      "question": "Which test is commonly used to assess the extrinsic and common coagulation pathways?",
+      "answer": "Prothrombin time (PT/INR)",
+      "options": [
+        "Bleeding time",
+        "Activated partial thromboplastin time only",
+        "Erythrocyte sedimentation rate"
+      ],
+      "explanation": "PT assesses factors in the extrinsic and common pathways, particularly factor VII and factors X, V, II and fibrinogen."
+    },
+    {
+      "id": "PPQ119",
+      "topicIndex": 22,
+      "question": "What is the principle of the erythrocyte sedimentation rate test?",
+      "answer": "Measure how far red cells settle in a vertical tube over time",
+      "options": [
+        "Count red cells passing through a laser beam",
+        "Measure haemoglobin absorbance at 540 nm",
+        "Determine the time required for plasma to clot"
+      ],
+      "explanation": "ESR measures red-cell settling over a specified period. Increased fibrinogen and other plasma proteins can promote rouleaux and faster sedimentation."
+    },
+    {
+      "id": "PPQ120",
+      "topicIndex": 23,
+      "question": "Why is a lever system sometimes used with a muscle preparation on a kymograph?",
+      "answer": "To transmit and magnify muscle movement onto the recording surface",
+      "options": [
+        "To measure the electrical potential of a motor neurone",
+        "To keep the stimulating electrodes sterile",
+        "To calculate the oxygen saturation of the bath"
+      ],
+      "explanation": "A lever transfers small muscle movements to a writing point, making contraction amplitude visible on the moving recording surface."
+    },
+    {
+      "id": "PPQ121",
+      "topicIndex": 23,
+      "question": "What is the purpose of physiological saline in an isolated tissue experiment?",
+      "answer": "Maintain suitable ionic and osmotic conditions",
+      "options": [
+        "Provide a concentrated source of glucose in every preparation",
+        "Sterilise the tissue during contraction",
+        "Prevent all membrane ion movement"
+      ],
+      "explanation": "A suitable physiological solution maintains extracellular ions and osmotic balance needed for excitable tissue to remain responsive."
+    },
+    {
+      "id": "PPQ122",
+      "topicIndex": 23,
+      "question": "What does the refractory period of a nerve or muscle membrane mean?",
+      "answer": "A period when another action potential is impossible or more difficult to trigger",
+      "options": [
+        "A period when the cell permanently loses its resting potential",
+        "A period when all ATP production stops",
+        "A period when every ion channel is permanently open"
+      ],
+      "explanation": "During the absolute refractory period another action potential cannot be initiated; during the relative period a stronger-than-usual stimulus may be needed."
+    },
+    {
+      "id": "PPQ123",
+      "topicIndex": 24,
+      "question": "Which reagent is used in Millon's test for certain phenolic groups in proteins?",
+      "answer": "Millon's reagent",
+      "options": [
+        "Iodine solution",
+        "Sudan III",
+        "Sodium nitroprusside"
+      ],
+      "explanation": "Millon's reagent reacts with phenolic groups, especially the tyrosine side chain, producing a red colour on heating."
+    },
+    {
+      "id": "PPQ124",
+      "topicIndex": 24,
+      "question": "What does a positive Bial's test indicate?",
+      "answer": "Pentose sugars",
+      "options": [
+        "Ketone bodies",
+        "Peptide bonds",
+        "Reducing disaccharides only"
+      ],
+      "explanation": "Pentoses form furfural under acidic conditions, which reacts with orcinol and ferric ions to produce a blue-green colour."
+    },
+    {
+      "id": "PPQ125",
+      "topicIndex": 24,
+      "question": "Why is a calibration curve prepared using several standard concentrations?",
+      "answer": "To establish the assay response across a concentration range",
+      "options": [
+        "To determine the unknown sample's blood group",
+        "To remove interfering proteins from every sample",
+        "To make the instrument wavelength constant"
+      ],
+      "explanation": "A series of standards shows how instrument response varies with known concentration and helps identify the range in which unknowns can be estimated reliably."
     }
   ]
 }
