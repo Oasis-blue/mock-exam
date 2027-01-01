@@ -147,8 +147,8 @@
       "i": "Learn how to measure blood pressure, understand an ECG (electrocardiogram), test breathing, and follow the stages of one heartbeat. Urine formation is covered in the Urine and body fluids topic.",
       "q": [
         [
-          "How do you check an electrocardiogram machine before use, and what do the PR and R-R intervals tell you?",
-          "1 mV = 10 mm, speed 25 mm/s. PR 0.12-0.20 s. R-R gives heart rate and regularity."
+          "How do you check an electrocardiogram machine before use, and what do the PR (PR interval, the time from the start of the P wave to the start of the QRS (QRS complex, the electrical activation of the ventricles) complex) and R-R (interval between successive R waves on an electrocardiogram) intervals tell you?",
+          "1 mV = 10 mm, speed 25 mm/s. PR (PR interval, the time from the start of the P wave to the start of the QRS (QRS complex, the electrical activation of the ventricles) complex) 0.12-0.20 s. R-R (interval between successive R waves on an electrocardiogram) gives heart rate and regularity."
         ],
         [
           "When measuring blood pressure, which sounds mark the systolic and diastolic readings?",
@@ -156,7 +156,7 @@
         ],
         [
           "Why is lead II used to study the heart's rhythm?",
-          "It lies near the heart's axis, so P waves and QRS are clearest."
+          "It lies near the heart's axis, so P waves and QRS (QRS complex, the electrical activation of the ventricles) are clearest."
         ],
         [
           "Name five places where you can feel a pulse.",
@@ -196,7 +196,7 @@
         ],
         [
           "What physical features of urine do you examine, and what does protein in urine suggest?",
-          "Colour, clarity, odour, volume, specific gravity (SG). Protein suggests kidney (glomerular) disease."
+          "Colour, clarity, odour, volume, specific gravity (SG (specific gravity (density compared with water))). Protein suggests kidney (glomerular) disease."
         ],
         [
           "What is the formula for the specific gravity of urine?",
@@ -210,7 +210,7 @@
         ],
         [
           "Reading an ECG (electrocardiogram)",
-          "## What an ECG (electrocardiogram) records\nAn electrocardiogram (ECG (electrocardiogram)) is a tracing of the heart's electrical activity. It does not directly record the pumping force or blood flow. Electrical signals happen first and trigger the muscle contraction.\n\n## The three main waves\n- **P wave:** the atria are electrically activated (atrial depolarisation). This is followed by atrial contraction.\n- **QRS complex:** the ventricles are electrically activated (ventricular depolarisation). This is followed by ventricular contraction. Atrial recovery occurs at about the same time and is hidden by this larger complex.\n- **T wave:** the ventricles recover electrically (ventricular repolarisation) as they prepare for the next beat.\n\n## Intervals and segments\nThe **PR interval** runs from the start of the P wave to the start of the QRS complex. It represents the time taken for the impulse to travel from the atria through the AV node and into the ventricular conduction system; a typical adult value is 0.12–0.20 seconds.\nAn **interval** includes one or more waves; a **segment** is the portion between waves.\n\n## Heart rate from the trace\nAt the standard paper speed of 25 mm/s:\n- If the rhythm is regular, heart rate = 300 divided by the number of large squares between successive R waves.\n- Alternatively, heart rate = 1,500 divided by the number of small squares between successive R waves.\nThese quick methods are not reliable for an irregular rhythm; use a longer strip and count the QRS complexes.\n\n## Before recording\nThe usual calibration is 10 mm = 1 mV and paper speed 25 mm/s. Attach electrodes to clean, dry skin, ask the person to relax and keep still, and check that the trace is not affected by movement or poor electrode contact.\n\n## How to read it systematically\nCheck the rate, rhythm, P waves, PR interval, QRS width and shape, ST segment and T waves. Compare the tracing with the person's symptoms and clinical context; a single feature should not be interpreted in isolation.\n\nIn plain language\nThink of the ECG (electrocardiogram) as the heart's electrical timetable: P is the atria switching on, QRS is the ventricles switching on, and T is the ventricles resetting. The squeeze follows the electrical signal; the ECG (electrocardiogram) records the signal, not the squeeze itself."
+          "## What an ECG (electrocardiogram) records\nAn electrocardiogram (ECG (electrocardiogram)) is a tracing of the heart's electrical activity. It does not directly record the pumping force or blood flow. Electrical signals happen first and trigger the muscle contraction.\n\n## The three main waves\n- **P wave:** the atria are electrically activated (atrial depolarisation). This is followed by atrial contraction.\n- **QRS (QRS complex, the electrical activation of the ventricles) complex:** the ventricles are electrically activated (ventricular depolarisation). This is followed by ventricular contraction. Atrial recovery occurs at about the same time and is hidden by this larger complex.\n- **T wave:** the ventricles recover electrically (ventricular repolarisation) as they prepare for the next beat.\n\n## Intervals and segments\nThe **PR (PR interval, the time from the start of the P wave to the start of the QRS complex) interval** runs from the start of the P wave to the start of the QRS complex. It represents the time taken for the impulse to travel from the atria through the AV (atrioventricular (between the atria and ventricles)) node and into the ventricular conduction system; a typical adult value is 0.12–0.20 seconds.\nAn **interval** includes one or more waves; a **segment** is the portion between waves.\n\n## Heart rate from the trace\nAt the standard paper speed of 25 mm/s:\n- If the rhythm is regular, heart rate = 300 divided by the number of large squares between successive R waves.\n- Alternatively, heart rate = 1,500 divided by the number of small squares between successive R waves.\nThese quick methods are not reliable for an irregular rhythm; use a longer strip and count the QRS complexes.\n\n## Before recording\nThe usual calibration is 10 mm = 1 mV and paper speed 25 mm/s. Attach electrodes to clean, dry skin, ask the person to relax and keep still, and check that the trace is not affected by movement or poor electrode contact.\n\n## How to read it systematically\nCheck the rate, rhythm, P waves, PR interval, QRS width and shape, ST (ST segment on an electrocardiogram, between the QRS complex and T wave) segment and T waves. Compare the tracing with the person's symptoms and clinical context; a single feature should not be interpreted in isolation.\n\nIn plain language\nThink of the ECG (electrocardiogram) as the heart's electrical timetable: P is the atria switching on, QRS is the ventricles switching on, and T is the ventricles resetting. The squeeze follows the electrical signal; the ECG (electrocardiogram) records the signal, not the squeeze itself."
         ],
         [
           "Obstruction or restriction",
@@ -218,7 +218,7 @@
         ],
         [
           "Phases of the cardiac cycle",
-          "## What is one cardiac cycle?\nOne cardiac cycle is one complete heartbeat: the atria and ventricles contract and relax in a coordinated sequence. At a heart rate of about 75 beats per minute, one cycle lasts roughly 0.8 seconds.\n## The three main phases\n1. **Atrial systole (about 0.1 s):** the atria contract and push the remaining blood into the relaxed ventricles. The atrioventricular valves (mitral and tricuspid) are open; the aortic and pulmonary valves are closed.\n2. **Ventricular systole (about 0.3 s):** the ventricles contract. At first all valves are briefly closed while pressure rises (isovolumetric contraction). When ventricular pressure exceeds the pressure in the aorta and pulmonary artery, the semilunar valves open and blood is ejected. The AV valves remain closed.\n3. **Complete cardiac diastole (about 0.4 s):** the atria and ventricles relax. At first all valves are briefly closed while the ventricles relax (isovolumetric relaxation). When ventricular pressure falls below atrial pressure, the AV valves open and the ventricles fill.\n## How to remember it\nAtria top up the ventricles → ventricles pump blood out → all chambers relax and refill. The phases overlap in a continuous cycle; the durations change when the heart rate changes."
+          "## What is one cardiac cycle?\nOne cardiac cycle is one complete heartbeat: the atria and ventricles contract and relax in a coordinated sequence. At a heart rate of about 75 beats per minute, one cycle lasts roughly 0.8 seconds.\n## The three main phases\n1. **Atrial systole (about 0.1 s):** the atria contract and push the remaining blood into the relaxed ventricles. The atrioventricular valves (mitral and tricuspid) are open; the aortic and pulmonary valves are closed.\n2. **Ventricular systole (about 0.3 s):** the ventricles contract. At first all valves are briefly closed while pressure rises (isovolumetric contraction). When ventricular pressure exceeds the pressure in the aorta and pulmonary artery, the semilunar valves open and blood is ejected. The AV (atrioventricular (between the atria and ventricles)) valves remain closed.\n3. **Complete cardiac diastole (about 0.4 s):** the atria and ventricles relax. At first all valves are briefly closed while the ventricles relax (isovolumetric relaxation). When ventricular pressure falls below atrial pressure, the AV valves open and the ventricles fill.\n## How to remember it\nAtria top up the ventricles → ventricles pump blood out → all chambers relax and refill. The phases overlap in a continuous cycle; the durations change when the heart rate changes."
         ]
       ],
       "g": "Physiology"
@@ -241,7 +241,7 @@
         ],
         [
           "What do acetylcholine and adrenaline do to the smooth muscle of the gut, and through which receptors?",
-          "acetylcholine (ACh (acetylcholine)): muscarinic M3, contraction. Adrenaline: alpha and beta, relaxation."
+          "acetylcholine (ACh (acetylcholine)): muscarinic M3 (muscarinic type 3 receptor), contraction. Adrenaline: alpha and beta, relaxation."
         ],
         [
           "Do acetylcholine, adrenaline, calcium chloride and histamine strengthen or weaken the heartbeat?",
@@ -363,7 +363,7 @@
         ],
         [
           "Name two buffers, with the acid and base in each.",
-          "Bicarbonate: H2CO3 / HCO3 (bicarbonate ion)-. Phosphate: H2PO4- / HPO4 2-."
+          "Bicarbonate: H2CO3 (carbonic acid) / HCO3 (bicarbonate ion)-. Phosphate: H2PO4 (dihydrogen phosphate ion)- / HPO4 (hydrogen phosphate ion) 2-."
         ],
         [
           "Name five carbohydrate tests and what each one identifies.",
@@ -375,7 +375,7 @@
         ],
         [
           "Which chemicals tell saturated compounds from unsaturated ones?",
-          "Bromine water and cold alkaline KMnO4; unsaturated compounds decolorise them."
+          "Bromine water and cold alkaline KMnO4 (potassium permanganate); unsaturated compounds decolorise them."
         ],
         [
           "What is protein denaturation, and what two things can cause it?",
@@ -424,7 +424,7 @@
         ],
         [
           "How do you test vibration?",
-          "128 Hz tuning fork on a bony point; subject says when it stops."
+          "128 Hz (hertz (cycles per second)) tuning fork on a bony point; subject says when it stops."
         ],
         [
           "Pain and temperature testing",
@@ -516,7 +516,7 @@
         ],
         [
           "Components of frog Ringer",
-          "NaCl (sodium chloride) about 0.65%, KCl, CaCl2, NaHCO3, water."
+          "NaCl (sodium chloride) about 0.65%, KCl (potassium chloride), CaCl2 (calcium chloride), NaHCO3 (sodium bicarbonate), water."
         ],
         [
           "Frog heart chambers and pacemaker",
@@ -528,15 +528,15 @@
         ],
         [
           "Second Stannius ligature",
-          "At the atrioventricular groove: ventricle stops or beats slowly, mimicking AV block."
+          "At the atrioventricular groove: ventricle stops or beats slowly, mimicking AV (atrioventricular (between the atria and ventricles)) block."
         ],
         [
           "Absolute vs relative refractory period",
           "Absolute: no second stimulus works. Relative: a strong one can."
         ],
         [
-          "ACh (acetylcholine), adrenaline, atropine, Ca and K on the heart",
-          "acetylcholine (ACh (acetylcholine)) slows; adrenaline speeds and strengthens; atropine blocks ACh (acetylcholine); excess Ca arrests in systole; excess K arrests in diastole."
+          "ACh (acetylcholine), adrenaline, atropine, Ca (calcium) and K (potassium) on the heart",
+          "acetylcholine (ACh (acetylcholine)) slows; adrenaline speeds and strengthens; atropine blocks ACh (acetylcholine); excess Ca (calcium) arrests in systole; excess K (potassium) arrests in diastole."
         ]
       ]
     },
@@ -612,7 +612,7 @@
           "Cholesterol: green; and red chloroform layer."
         ],
         [
-          "Rf value in chromatography",
+          "Rf (retention factor in chromatography) value in chromatography",
           "Distance moved by substance / distance moved by solvent."
         ]
       ]
@@ -812,7 +812,7 @@
       "l": [
         [
           "Electrocardiogram (ECG (electrocardiogram))",
-          "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS complex: the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR interval: time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.\n\nIn plain language\nThe ECG (electrocardiogram) does not record the mechanical squeeze directly; it records electrical changes that trigger it. The P wave represents atrial depolarisation, the QRS complex ventricular depolarisation, and the T wave ventricular repolarisation. Atrial repolarisation is usually hidden by the much larger QRS complex.",
+          "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS (QRS complex, the electrical activation of the ventricles) complex: the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR (PR interval, the time from the start of the P wave to the start of the QRS complex) interval: time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.\n\nIn plain language\nThe ECG (electrocardiogram) does not record the mechanical squeeze directly; it records electrical changes that trigger it. The P wave represents atrial depolarisation, the QRS complex ventricular depolarisation, and the T wave ventricular repolarisation. Atrial repolarisation is usually hidden by the much larger QRS complex.",
           null
         ],
         [
@@ -833,7 +833,7 @@
       ],
       "q": [
         [
-          "What does the PR interval represent, and what is its normal length?",
+          "What does the PR (PR interval, the time from the start of the P wave to the start of the QRS (QRS complex, the electrical activation of the ventricles) complex) interval represent, and what is its normal length?",
           "The time taken for the signal to pass from the atria to the ventricles. Normal is 0.12 to 0.20 seconds."
         ],
         [
@@ -1034,7 +1034,7 @@
         ],
         [
           "Sensation",
-          "## Touch, position and vibration\nCarried in the dorsal column. Test with eyes closed so the person cannot guess by looking.\nVibration: use a 128 Hz tuning fork on a bony point.\n## Pain and temperature\nCarried in the lateral spinothalamic tract. Use a pin, not a needle, and tubes of warm and cold water. Compare both sides.\n## Romberg test\nThe person stands with feet together, eyes open then closed. Steady with eyes open but swaying with them closed is positive: position sense is faulty.\n\nIn plain language\nSensory examination asks whether a person can detect a stimulus and identify where it is. Test one modality at a time with the eyes closed, compare matching points on both sides, and avoid giving clues. Different modalities travel in different spinal pathways, so the pattern of loss can help locate a lesion.",
+          "## Touch, position and vibration\nCarried in the dorsal column. Test with eyes closed so the person cannot guess by looking.\nVibration: use a 128 Hz (hertz (cycles per second)) tuning fork on a bony point.\n## Pain and temperature\nCarried in the lateral spinothalamic tract. Use a pin, not a needle, and tubes of warm and cold water. Compare both sides.\n## Romberg test\nThe person stands with feet together, eyes open then closed. Steady with eyes open but swaying with them closed is positive: position sense is faulty.\n\nIn plain language\nSensory examination asks whether a person can detect a stimulus and identify where it is. Test one modality at a time with the eyes closed, compare matching points on both sides, and avoid giving clues. Different modalities travel in different spinal pathways, so the pattern of loss can help locate a lesion.",
           null
         ],
         [
@@ -1312,7 +1312,7 @@
         ],
         [
           "Name three procoagulants (things that help clotting).",
-          "Thrombin, thromboplastin and calcium (vitamin K helps the liver make clotting factors)."
+          "Thrombin, thromboplastin and calcium (vitamin K (potassium) helps the liver make clotting factors)."
         ],
         [
           "What is the main function of eosinophils?",
@@ -1320,7 +1320,7 @@
         ],
         [
           "Name four anticoagulants.",
-          "Heparin, EDTA, sodium citrate and oxalate."
+          "Heparin, EDTA (ethylenediaminetetraacetic acid, an anticoagulant), sodium citrate and oxalate."
         ],
         [
           "How do granulocytes differ from agranulocytes?",
@@ -1360,7 +1360,7 @@
         ],
         [
           "Sickling test",
-          "## What it is\nA test for sickle haemoglobin.\n## Method\nMix a drop of blood with fresh 2% sodium metabisulphite, cover, seal and look under the microscope.\n## Result\nSickle-shaped cells mean sickle haemoglobin is present. It cannot tell a carrier from a person with sickle cell disease; electrophoresis does that.\n\nIn plain language\nThe sickling test creates conditions in which haemoglobin S loses oxygen and red cells may change shape. A positive screen suggests HbS is present, but it cannot distinguish sickle-cell trait from sickle-cell disease. Haemoglobin electrophoresis or a similar confirmatory method is needed.",
+          "## What it is\nA test for sickle haemoglobin.\n## Method\nMix a drop of blood with fresh 2% sodium metabisulphite, cover, seal and look under the microscope.\n## Result\nSickle-shaped cells mean sickle haemoglobin is present. It cannot tell a carrier from a person with sickle cell disease; electrophoresis does that.\n\nIn plain language\nThe sickling test creates conditions in which haemoglobin S loses oxygen and red cells may change shape. A positive screen suggests HbS (haemoglobin S, the sickle-cell form of haemoglobin) is present, but it cannot distinguish sickle-cell trait from sickle-cell disease. Haemoglobin electrophoresis or a similar confirmatory method is needed.",
           null
         ],
         [
@@ -1381,7 +1381,7 @@
         ],
         [
           "Name some substances that stop blood clotting.",
-          "Heparin, EDTA, sodium citrate and oxalates work in a tube. Warfarin works only inside the body."
+          "Heparin, EDTA (ethylenediaminetetraacetic acid, an anticoagulant), sodium citrate and oxalates work in a tube. Warfarin works only inside the body."
         ],
         [
           "Name three substances that help blood to clot (procoagulants).",
