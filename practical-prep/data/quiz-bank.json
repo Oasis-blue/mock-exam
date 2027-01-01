@@ -992,7 +992,7 @@
       "question": "What is transmittance in spectrophotometry?",
       "answer": "The proportion of incident light transmitted through a sample",
       "options": [
-        "The proportion of all incident light absorbed by the sample",
+        "The fraction of all incoming light absorbed by the sample",
         "The concentration of the light-absorbing chemical species",
         "The distance travelled by light inside the sample cuvette"
       ],
