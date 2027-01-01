@@ -58,7 +58,7 @@ Keep these as independent, on-demand tools initially; link them from the relevan
 
 Do not migrate the whole DxDrill application to Next.js as part of this redesign.
 
-First build a modular, static-friendly Practical Prep experience. React + Vite is a reasonable option if the content and interaction complexity justifies a build pipeline, but the framework choice must not precede the content and asset audit. A static implementation can also be deployed by Cloudflare Pages.
+First build a modular, static-friendly Practical Prep experience. React + Vite is a reasonable option if the content and interaction complexity justifies a build pipeline, but the framework choice must not precede the content and asset audit. A static implementation fits the existing GitHub Pages hosting model; Cloudflare remains DNS-only.
 
 Keep the current app entry point and current Practical Prep page untouched while the replacement is developed on this branch.
 
@@ -82,17 +82,18 @@ Before replacing the current page, document how progress, remembered flashcards,
 3. Extract and optimize assets; verify image-to-content mapping.
 4. Build the new responsive navigation and topic experience on this branch.
 5. Integrate the existing simulators through contextual links.
-6. Test mobile layout, keyboard/accessibility, navigation, scoring, persistence and loading performance.
-7. Verify the GitHub Pages publishing branch/folder and confirm the redesigned page is tested from a safe preview before production merge.
-8. Only merge to the default branch after review and regression checks.
+6. Optimise the extracted JPEGs into smaller responsive formats without changing image associations.
+7. Test mobile layout, keyboard/accessibility, navigation, scoring, persistence and loading performance.
+8. Verify the GitHub Pages publishing branch/folder and confirm the redesigned page is tested from a safe preview before production merge.
+9. Only merge to the default branch after review and regression checks.
 
 ## Current implementation progress
 
 - A detailed source inventory is recorded in `PRACTICAL-PREP-DETAILED-INVENTORY.md`.
 - The 25 Physiology/Biochemistry topic records have been extracted without rewriting their lesson or question text into `practical-prep/data/topics.json` (79 lesson sections and 224 question/answer pairs).
-- All 158 embedded JPEG payloads have been extracted into `practical-prep/assets/images/`. A source-traceable manifest and structured visual-content map connect 157 images to the histology atlas, anatomy stations, apparatus/cell bank, visual galleries and mock-exam image bank; one PQ image remains explicitly unassigned for follow-up.
-- The 30 timed mock stations and four applied questions have been extracted to `practical-prep/data/mock-exam.json`. The preview includes a 60-second-per-station timed flow, model-answer reveal and untimed applied-question review.
-- A first interactive, static preview exists at `practical-prep-preview/index.html`. It provides Study and Practise views over the extracted topic data, and Learn now renders the extracted histology atlas, anatomy stations, apparatus bank and four visual galleries using separate image files. The six standalone physiology tools remain contextual links. The 30-station timed mock physiology round and four applied questions are now integrated into the preview, preserving the 60-second station timing and mapped prompt/answer images. The histology steeplechase and remaining spotter flows still link to the original page. Existing flashcard/theme storage keys are preserved.
+- All 158 embedded JPEG payloads have been extracted byte-for-byte into `practical-prep/assets/images/`. The source-traceable manifest and structured visual-content map connect all 158 images to histology, anatomy, apparatus/cell identification, four visual galleries, mock-exam stations and the past-paper blood-film question.
+- The 30 timed mock stations and four applied questions are mapped in `practical-prep/data/visual-content.json`. The preview includes a 60-second-per-station timed flow, model-answer reveal and untimed applied-question review.
+- A first interactive, static preview exists at `practical-prep-preview/index.html`. It provides Study and Practise views over the extracted topic data, and Learn now renders the extracted histology atlas, anatomy stations, apparatus bank and four visual galleries using separate image files. The six standalone physiology tools remain contextual links. The 30-station timed mock physiology round, four applied questions, 24-slide histology steeplechase, 21-station anatomy round and 14-item apparatus/cell spotter are now integrated into the preview, each with the source's 60-second station/item timing and mapped images. The six standalone physiology tools remain contextual links. Existing flashcard/theme storage keys are preserved.
 - The preview is not the production Practical Prep page and has not been published to the live GitHub Pages site.
 
 ## Safety boundary
