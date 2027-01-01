@@ -265,6 +265,11 @@
       "name": "Monocyte",
       "description": "Large, kidney-shaped nucleus; phagocyte",
       "image": "image-062.jpg"
+    },
+    {
+      "name": "Cells A to D",
+      "description": "Past-paper blood cell identification image: A basophil, B lymphocyte, C red blood cells, D eosinophil.",
+      "image": "image-084.jpg"
     }
   ],
   "anatomyStations": [
