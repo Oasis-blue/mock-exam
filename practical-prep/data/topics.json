@@ -81,7 +81,7 @@
         ],
         [
           "How do you calculate the three red cell indices: mean cell volume, mean cell haemoglobin and mean cell haemoglobin concentration?",
-          "Mean cell volume (MCV (mean cell volume)) = (packed cell volume × 10) ÷ red cell count in millions. It estimates the average size of one red blood cell and is reported in femtolitres (fL).\n\nMean cell haemoglobin (MCH (mean cell haemoglobin)) = (haemoglobin × 10) ÷ red cell count in millions. It estimates the mass of haemoglobin in one red blood cell and is reported in picograms (pg).\n\nMean cell haemoglobin concentration (MCHC (mean cell haemoglobin concentration)) = (haemoglobin × 100) ÷ packed cell volume. It estimates how concentrated haemoglobin is inside the red blood cells and is reported in g/dL.\n\nFor each calculation, use haemoglobin in g/dL, packed cell volume as a percentage, and red cell count in millions per microlitre. Keep the units with the answer."
+          "mean cell volume (MCV) = (packed cell volume × 10) ÷ red cell count in millions. It estimates the average size of one red blood cell and is reported in femtolitres (fL).\n\nmean cell haemoglobin (MCH) = (haemoglobin × 10) ÷ red cell count in millions. It estimates the mass of haemoglobin in one red blood cell and is reported in picograms (pg).\n\nmean cell haemoglobin concentration (MCHC) = (haemoglobin × 100) ÷ packed cell volume. It estimates how concentrated haemoglobin is inside the red blood cells and is reported in g/dL.\n\nFor each calculation, use haemoglobin in g/dL, packed cell volume as a percentage, and red cell count in millions per microlitre. Keep the units with the answer."
         ],
         [
           "Why is mean cell haemoglobin concentration the most reliable red cell index?",
@@ -241,7 +241,7 @@
         ],
         [
           "What do acetylcholine and adrenaline do to the smooth muscle of the gut, and through which receptors?",
-          "acetylcholine (ACh (acetylcholine)): muscarinic M3 (muscarinic type 3 receptor), contraction. Adrenaline: alpha and beta, relaxation."
+          "acetylcholine (ACh): muscarinic M3 (muscarinic type 3 receptor), contraction. Adrenaline: alpha and beta, relaxation."
         ],
         [
           "Do acetylcholine, adrenaline, calcium chloride and histamine strengthen or weaken the heartbeat?",
@@ -536,7 +536,7 @@
         ],
         [
           "ACh (acetylcholine), adrenaline, atropine, Ca (calcium) and K (potassium) on the heart",
-          "acetylcholine (ACh (acetylcholine)) slows; adrenaline speeds and strengthens; atropine blocks ACh; excess Ca (calcium) arrests in systole; excess K (potassium) arrests in diastole."
+          "acetylcholine (ACh) slows; adrenaline speeds and strengthens; atropine blocks ACh; excess Ca (calcium) arrests in systole; excess K (potassium) arrests in diastole."
         ]
       ]
     },
@@ -811,7 +811,7 @@
       "i": "ECG (electrocardiogram), pulse, heart sounds and blood pressure.",
       "l": [
         [
-          "Electrocardiogram (ECG (electrocardiogram))",
+          "electrocardiogram (ECG)",
           "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS complex (electrical activation of the ventricles): the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR interval (time from the start of the P wave to the start of the QRS complex): time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.\n\nIn plain language\nThe ECG (electrocardiogram) does not record the mechanical squeeze directly; it records electrical changes that trigger it. The P wave represents atrial depolarisation, the QRS complex ventricular depolarisation, and the T wave ventricular repolarisation. Atrial repolarisation is usually hidden by the much larger QRS complex.",
           null
         ],
@@ -850,7 +850,7 @@
         ],
         [
           "A blood pressure is 160/100 mmHg (millimetres of mercury (a pressure unit)). What does it mean, and what are the pulse pressure and mean arterial pressure?",
-          "Blood pressure = 160/100 mmHg (millimetres of mercury (a pressure unit)) (systolic/diastolic).\n\n1. Pulse pressure = systolic pressure − diastolic pressure = 160 − 100 = 60 mmHg.\n2. Mean arterial pressure (MAP (mean arterial pressure)) ≈ diastolic pressure + one third of pulse pressure = 100 + (60 ÷ 3) = 120 mmHg.\n\nThe reading is high and needs clinical assessment. MAP is an estimate of the average pressure driving blood through the circulation during one heartbeat."
+          "Blood pressure = 160/100 mmHg (millimetres of mercury (a pressure unit)) (systolic/diastolic).\n\n1. Pulse pressure = systolic pressure − diastolic pressure = 160 − 100 = 60 mmHg.\n2. mean arterial pressure (MAP) ≈ diastolic pressure + one third of pulse pressure = 100 + (60 ÷ 3) = 120 mmHg.\n\nThe reading is high and needs clinical assessment. MAP is an estimate of the average pressure driving blood through the circulation during one heartbeat."
         ],
         [
           "Which sounds mark systolic and diastolic pressure?",
@@ -1233,7 +1233,7 @@
       "l": [
         [
           "Pregnancy test",
-          "## The idea\nThe test detects human chorionic gonadotrophin (hCG (human chorionic gonadotrophin)), a hormone from the placenta, in urine or blood using antibodies.\n## Why antibody tests replaced animal tests\nThey are faster, cheaper, more sensitive and need no animals.\n## What hCG does\nIt keeps the corpus luteum alive so that progesterone continues to be made.\n\nIn plain language\nA pregnancy test detects hCG, which is produced by placental tissue after implantation. The test strip contains antibodies that bind hCG; a coloured test line appears when enough hormone is present. A negative result very early in pregnancy may need repeating because hCG may still be below the test's detection limit.",
+          "## The idea\nThe test detects human chorionic gonadotrophin (hCG), a hormone from the placenta, in urine or blood using antibodies.\n## Why antibody tests replaced animal tests\nThey are faster, cheaper, more sensitive and need no animals.\n## What hCG does\nIt keeps the corpus luteum alive so that progesterone continues to be made.\n\nIn plain language\nA pregnancy test detects hCG, which is produced by placental tissue after implantation. The test strip contains antibodies that bind hCG; a coloured test line appears when enough hormone is present. A negative result very early in pregnancy may need repeating because hCG may still be below the test's detection limit.",
           null
         ],
         [
@@ -1245,7 +1245,7 @@
       "q": [
         [
           "Which hormone does a pregnancy test detect?",
-          "Human chorionic gonadotrophin (hCG (human chorionic gonadotrophin))."
+          "human chorionic gonadotrophin (hCG)."
         ],
         [
           "What is the main function of hCG (human chorionic gonadotrophin)?",
@@ -1288,7 +1288,7 @@
       "q": [
         [
           "Haemoglobin is 8 g/100 mL and packed cell volume is 30%. What is the mean cell haemoglobin concentration?",
-          "Mean cell haemoglobin concentration (MCHC (mean cell haemoglobin concentration)) = haemoglobin ÷ packed cell volume × 100.\n= 8 g/dL ÷ 30% × 100\n= 26.7 g/dL.\n\nHaemoglobin is the amount of oxygen-carrying protein in the blood. Packed cell volume (PCV (packed cell volume (haematocrit)), also called haematocrit) is the percentage of blood volume occupied by red blood cells. MCHC estimates how concentrated haemoglobin is inside those cells."
+          "mean cell haemoglobin concentration (MCHC) = haemoglobin ÷ packed cell volume × 100.\n= 8 g/dL ÷ 30% × 100\n= 26.7 g/dL.\n\nHaemoglobin is the amount of oxygen-carrying protein in the blood. Packed cell volume (PCV (packed cell volume (haematocrit)), also called haematocrit) is the percentage of blood volume occupied by red blood cells. MCHC estimates how concentrated haemoglobin is inside those cells."
         ],
         [
           "Which agglutinogen (antigen) is found in blood group A?",
@@ -1300,7 +1300,7 @@
         ],
         [
           "Calculate the mean arterial pressure for 130/80 mmHg (millimetres of mercury (a pressure unit)).",
-          "Mean arterial pressure (MAP (mean arterial pressure)) ≈ diastolic pressure + one third of pulse pressure.\n\n1. Pulse pressure = 130 − 80 = 50 mmHg (millimetres of mercury (a pressure unit)).\n2. MAP = 80 + (50 ÷ 3) = 96.7 mmHg.\n\nRounded answer: approximately 97 mmHg."
+          "mean arterial pressure (MAP) ≈ diastolic pressure + one third of pulse pressure.\n\n1. Pulse pressure = 130 − 80 = 50 mmHg (millimetres of mercury (a pressure unit)).\n2. MAP = 80 + (50 ÷ 3) = 96.7 mmHg.\n\nRounded answer: approximately 97 mmHg."
         ],
         [
           "What is vital capacity?",
