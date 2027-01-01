@@ -3021,6 +3021,1206 @@
         "Change the wavelength until the absorbance falls"
       ],
       "explanation": "A result above the calibration range is not reliably quantified by extrapolation. Dilute using a validated procedure, repeat, and apply the dilution factor."
+    },
+    {
+      "id": "PPQ251",
+      "topicIndex": 0,
+      "question": "A low mean corpuscular volume indicates that red cells are, on average:",
+      "answer": "Smaller than normal",
+      "options": [
+        "Larger than normal",
+        "Normal in size",
+        "More numerous than normal"
+      ],
+      "explanation": "Mean corpuscular volume describes average red-cell size; a low value indicates microcytosis."
+    },
+    {
+      "id": "PPQ252",
+      "topicIndex": 0,
+      "question": "Why is an EDTA tube gently inverted after collection?",
+      "answer": "To mix blood with anticoagulant",
+      "options": [
+        "To activate clotting",
+        "To separate plasma immediately",
+        "To destroy white cells"
+      ],
+      "explanation": "Gentle inversion distributes EDTA and prevents clot formation without excessive mechanical damage."
+    },
+    {
+      "id": "PPQ253",
+      "topicIndex": 0,
+      "question": "A high reticulocyte count after haemolysis most likely reflects:",
+      "answer": "Increased marrow red-cell production",
+      "options": [
+        "Suppressed erythropoiesis",
+        "Reduced red-cell turnover",
+        "Failure of the marrow to respond"
+      ],
+      "explanation": "Reticulocytosis is a marrow response to increased red-cell loss or destruction."
+    },
+    {
+      "id": "PPQ254",
+      "topicIndex": 0,
+      "question": "In ABO grouping, agglutination with anti-A but not anti-B indicates which red-cell group?",
+      "answer": "A",
+      "options": [
+        "B",
+        "AB",
+        "O"
+      ],
+      "explanation": "Anti-A reacts with A antigen; absence of anti-B reaction indicates no B antigen."
+    },
+    {
+      "id": "PPQ255",
+      "topicIndex": 1,
+      "question": "The P wave on an ECG represents:",
+      "answer": "Atrial depolarisation",
+      "options": [
+        "Ventricular depolarisation",
+        "Ventricular repolarisation",
+        "Atrioventricular valve closure"
+      ],
+      "explanation": "The P wave represents electrical depolarisation of the atria."
+    },
+    {
+      "id": "PPQ256",
+      "topicIndex": 1,
+      "question": "During isovolumetric ventricular contraction, which statement is correct?",
+      "answer": "All cardiac valves are closed while ventricular pressure rises",
+      "options": [
+        "The aortic and pulmonary valves are open",
+        "Ventricular volume rises rapidly",
+        "The atria are ejecting blood into the ventricles"
+      ],
+      "explanation": "All valves are closed briefly, so pressure rises without a change in ventricular volume."
+    },
+    {
+      "id": "PPQ257",
+      "topicIndex": 1,
+      "question": "A reduced FEV1/FVC ratio most strongly suggests:",
+      "answer": "Airflow obstruction",
+      "options": [
+        "A pure restrictive pattern",
+        "Normal spirometry in every case",
+        "Increased vital capacity"
+      ],
+      "explanation": "Obstruction disproportionately reduces forced expiratory volume in the first second."
+    },
+    {
+      "id": "PPQ258",
+      "topicIndex": 1,
+      "question": "Which urine finding may be expected after prolonged standing due to bacterial contamination?",
+      "answer": "Increased pH",
+      "options": [
+        "A guaranteed fall in specific gravity to 1.000",
+        "Complete disappearance of urea",
+        "A reliable increase in glucose"
+      ],
+      "explanation": "Bacterial growth can break down urea and make urine more alkaline."
+    },
+    {
+      "id": "PPQ259",
+      "topicIndex": 2,
+      "question": "The latent period of a muscle twitch is the interval between:",
+      "answer": "The stimulus and the start of contraction",
+      "options": [
+        "The peak and end of relaxation",
+        "The start and peak of contraction",
+        "Two successive action potentials in the heart"
+      ],
+      "explanation": "It is the delay between stimulation and detectable mechanical response."
+    },
+    {
+      "id": "PPQ260",
+      "topicIndex": 2,
+      "question": "A competitive antagonist usually reduces agonist action by:",
+      "answer": "Competing for the same receptor binding site",
+      "options": [
+        "Destroying all receptors permanently",
+        "Increasing agonist synthesis",
+        "Opening the receptor's ion channel directly"
+      ],
+      "explanation": "A competitive antagonist occupies receptor sites and can often be overcome by increasing agonist concentration."
+    },
+    {
+      "id": "PPQ261",
+      "topicIndex": 2,
+      "question": "A second stimulus delivered before a twitch has fully relaxed can cause:",
+      "answer": "Wave summation",
+      "options": [
+        "Complete loss of excitability",
+        "Immediate rigor mortis",
+        "A reduction in the first stimulus strength"
+      ],
+      "explanation": "Residual tension allows the second contraction to add to the first."
+    },
+    {
+      "id": "PPQ262",
+      "topicIndex": 2,
+      "question": "Which receptor detects stretch in skeletal muscle?",
+      "answer": "Muscle spindle",
+      "options": [
+        "Golgi tendon organ only",
+        "Nociceptor",
+        "Merkel disc"
+      ],
+      "explanation": "Muscle spindles detect muscle length and changes in length."
+    },
+    {
+      "id": "PPQ263",
+      "topicIndex": 3,
+      "question": "Pain and temperature from the body ascend mainly in the:",
+      "answer": "Spinothalamic tract",
+      "options": [
+        "Dorsal column only",
+        "Corticospinal tract",
+        "Optic radiation"
+      ],
+      "explanation": "The spinothalamic system carries pain and temperature information."
+    },
+    {
+      "id": "PPQ264",
+      "topicIndex": 3,
+      "question": "A positive Rinne test means:",
+      "answer": "Air conduction is better than bone conduction",
+      "options": [
+        "Bone conduction is better than air conduction",
+        "Weber lateralises to the affected ear",
+        "No sound is heard by either route"
+      ],
+      "explanation": "Normal hearing generally has air conduction greater than bone conduction."
+    },
+    {
+      "id": "PPQ265",
+      "topicIndex": 3,
+      "question": "Which structure is the effector in a withdrawal reflex?",
+      "answer": "Skeletal muscle",
+      "options": [
+        "Sensory receptor",
+        "Dorsal root ganglion",
+        "Spinal cord grey matter"
+      ],
+      "explanation": "The effector is the muscle that contracts in response to the motor output."
+    },
+    {
+      "id": "PPQ266",
+      "topicIndex": 3,
+      "question": "A Weber test lateralising to the affected ear is typical of:",
+      "answer": "Conductive hearing loss",
+      "options": [
+        "Sensorineural loss in that ear",
+        "Normal hearing only",
+        "Bilateral equal sensorineural loss"
+      ],
+      "explanation": "Conductive impairment can make bone-conducted sound seem louder in the affected ear."
+    },
+    {
+      "id": "PPQ267",
+      "topicIndex": 4,
+      "question": "A blank in colorimetry is used mainly to:",
+      "answer": "Correct for background absorbance from reagents and solvent",
+      "options": [
+        "Provide the unknown concentration",
+        "Replace the standard",
+        "Increase the sample's colour intensity"
+      ],
+      "explanation": "The blank accounts for non-analyte contributions to absorbance."
+    },
+    {
+      "id": "PPQ268",
+      "topicIndex": 4,
+      "question": "In the glucose oxidase method, glucose oxidase generates:",
+      "answer": "Hydrogen peroxide",
+      "options": [
+        "Urea",
+        "Ammonia",
+        "Lactate"
+      ],
+      "explanation": "Glucose oxidase produces hydrogen peroxide, which participates in the colour-forming reaction."
+    },
+    {
+      "id": "PPQ269",
+      "topicIndex": 4,
+      "question": "The Biuret reaction detects:",
+      "answer": "Peptide bonds",
+      "options": [
+        "Reducing sugars",
+        "Starch",
+        "Free fatty acids"
+      ],
+      "explanation": "Copper ions form a violet complex with peptide bonds in alkaline solution."
+    },
+    {
+      "id": "PPQ270",
+      "topicIndex": 4,
+      "question": "A test absorbance above the calibration range should be handled by:",
+      "answer": "Diluting and repeating within the validated range",
+      "options": [
+        "Extrapolating far beyond the highest standard",
+        "Reporting the highest standard as the exact result",
+        "Changing the sample identity"
+      ],
+      "explanation": "A validated dilution brings the measurement into range; apply the dilution factor to the result."
+    },
+    {
+      "id": "PPQ271",
+      "topicIndex": 5,
+      "question": "A broad-based gait and intention tremor suggest dysfunction of the:",
+      "answer": "Cerebellum",
+      "options": [
+        "Primary visual cortex",
+        "Renal medulla",
+        "Auditory ossicles"
+      ],
+      "explanation": "The cerebellum coordinates movement, posture and balance."
+    },
+    {
+      "id": "PPQ272",
+      "topicIndex": 5,
+      "question": "Why should a practical finding be documented before giving a diagnosis?",
+      "answer": "It separates the observed evidence from its interpretation",
+      "options": [
+        "It guarantees the diagnosis is correct",
+        "It removes the need for further examination",
+        "It avoids recording laterality"
+      ],
+      "explanation": "Recording the actual finding supports transparent and defensible interpretation."
+    },
+    {
+      "id": "PPQ273",
+      "topicIndex": 5,
+      "question": "Difficulty with rapid alternating hand movements is called:",
+      "answer": "Dysdiadochokinesia",
+      "options": [
+        "Agraphesthesia",
+        "Anosmia",
+        "Dysphagia"
+      ],
+      "explanation": "Dysdiadochokinesia is impaired rapid alternating movement, often associated with cerebellar dysfunction."
+    },
+    {
+      "id": "PPQ274",
+      "topicIndex": 5,
+      "question": "Comparing a reflex on both sides helps identify:",
+      "answer": "Asymmetry",
+      "options": [
+        "Blood group",
+        "Visual acuity",
+        "Urine concentration"
+      ],
+      "explanation": "Side-to-side comparison can reveal neurological asymmetry."
+    },
+    {
+      "id": "PPQ275",
+      "topicIndex": 6,
+      "question": "A nerve–muscle preparation contracts with direct muscle stimulation but not nerve stimulation. The likely problem is in:",
+      "answer": "Nerve conduction or neuromuscular transmission",
+      "options": [
+        "The muscle contractile proteins",
+        "The muscle's ability to respond to an electrical stimulus",
+        "The recording drum speed"
+      ],
+      "explanation": "Direct stimulation shows the muscle can contract, pointing to a defect upstream in nerve conduction or transmission."
+    },
+    {
+      "id": "PPQ276",
+      "topicIndex": 6,
+      "question": "The minimum stimulus strength that produces a detectable response is the:",
+      "answer": "Threshold stimulus",
+      "options": [
+        "Maximum stimulus",
+        "Latent period",
+        "Afterload"
+      ],
+      "explanation": "Threshold is the minimum effective stimulus under the test conditions."
+    },
+    {
+      "id": "PPQ277",
+      "topicIndex": 6,
+      "question": "A kymograph records:",
+      "answer": "Mechanical movement against time",
+      "options": [
+        "Blood oxygen saturation",
+        "Electrical resistance of plasma",
+        "Urine specific gravity"
+      ],
+      "explanation": "A moving recording surface captures mechanical changes over time."
+    },
+    {
+      "id": "PPQ278",
+      "topicIndex": 6,
+      "question": "A Stannius ligature is used in frog-heart experiments to investigate:",
+      "answer": "Pacemaker activity and conduction between cardiac regions",
+      "options": [
+        "Renal filtration",
+        "Pulmonary ventilation",
+        "Skeletal muscle fatigue only"
+      ],
+      "explanation": "The ligature interrupts conduction and helps demonstrate subsidiary pacemaker activity."
+    },
+    {
+      "id": "PPQ279",
+      "topicIndex": 7,
+      "question": "A violet ring in Molisch's test indicates the presence of:",
+      "answer": "Carbohydrate",
+      "options": [
+        "Protein",
+        "Chloride",
+        "Lipid only"
+      ],
+      "explanation": "Molisch's test is a general test for carbohydrates."
+    },
+    {
+      "id": "PPQ280",
+      "topicIndex": 7,
+      "question": "A blue-black colour with iodine solution indicates:",
+      "answer": "Starch",
+      "options": [
+        "Glucose",
+        "Albumin",
+        "Urea"
+      ],
+      "explanation": "Iodine forms a coloured complex with starch."
+    },
+    {
+      "id": "PPQ281",
+      "topicIndex": 7,
+      "question": "A brick-red precipitate with heated Benedict reagent suggests:",
+      "answer": "Reducing sugar",
+      "options": [
+        "Peptide bonds",
+        "Starch only",
+        "Chloride"
+      ],
+      "explanation": "Reducing sugars reduce copper(II) to copper(I) oxide."
+    },
+    {
+      "id": "PPQ282",
+      "topicIndex": 7,
+      "question": "Why should a separate dropper be used for each reagent?",
+      "answer": "To avoid cross-contamination",
+      "options": [
+        "To increase incubation temperature",
+        "To dilute every reagent equally",
+        "To prevent all chemical reactions"
+      ],
+      "explanation": "Reagent contamination can produce misleading test results."
+    },
+    {
+      "id": "PPQ283",
+      "topicIndex": 8,
+      "question": "The standard clearance equation is:",
+      "answer": "(Urine concentration × urine flow rate) ÷ plasma concentration",
+      "options": [
+        "Plasma concentration ÷ urine flow rate",
+        "Urine flow rate ÷ plasma concentration",
+        "Urine concentration + plasma concentration"
+      ],
+      "explanation": "Clearance equals U multiplied by V divided by P."
+    },
+    {
+      "id": "PPQ284",
+      "topicIndex": 8,
+      "question": "If urine flow doubles while U and P remain constant, clearance:",
+      "answer": "Doubles",
+      "options": [
+        "Halves",
+        "Remains unchanged",
+        "Falls to zero"
+      ],
+      "explanation": "Clearance is directly proportional to urine flow rate."
+    },
+    {
+      "id": "PPQ285",
+      "topicIndex": 8,
+      "question": "Inulin clearance is used as a reference estimate of:",
+      "answer": "Glomerular filtration rate",
+      "options": [
+        "Renal plasma glucose",
+        "Tubular secretion of potassium",
+        "Urine pH"
+      ],
+      "explanation": "Inulin is filtered and is not significantly reabsorbed or secreted."
+    },
+    {
+      "id": "PPQ286",
+      "topicIndex": 8,
+      "question": "A very dilute urine sample generally has:",
+      "answer": "Low specific gravity",
+      "options": [
+        "High specific gravity",
+        "No water",
+        "A fixed pH of 7"
+      ],
+      "explanation": "Low dissolved-solute concentration generally produces a lower specific gravity."
+    },
+    {
+      "id": "PPQ287",
+      "topicIndex": 9,
+      "question": "A 4 mmol/L glucose standard has absorbance 0.40. A test reads 0.60. What is its concentration?",
+      "answer": "6 mmol/L",
+      "options": [
+        "2.7 mmol/L",
+        "4 mmol/L",
+        "8 mmol/L"
+      ],
+      "explanation": "(0.60 ÷ 0.40) × 4 = 6 mmol/L."
+    },
+    {
+      "id": "PPQ288",
+      "topicIndex": 9,
+      "question": "Delayed separation of plasma from blood cells can cause glucose to be:",
+      "answer": "Falsely low",
+      "options": [
+        "Falsely high in every case",
+        "Unaffected by time",
+        "Converted into protein"
+      ],
+      "explanation": "Blood cells continue glycolysis and consume glucose after collection."
+    },
+    {
+      "id": "PPQ289",
+      "topicIndex": 9,
+      "question": "Which enzyme catalyses the first reaction in a glucose oxidase assay?",
+      "answer": "Glucose oxidase",
+      "options": [
+        "Urease",
+        "Amylase",
+        "Pepsin"
+      ],
+      "explanation": "Glucose oxidase oxidises glucose and generates hydrogen peroxide."
+    },
+    {
+      "id": "PPQ290",
+      "topicIndex": 9,
+      "question": "One volume of sample is mixed with three volumes of diluent. The dilution factor is:",
+      "answer": "4",
+      "options": [
+        "3",
+        "2",
+        "1"
+      ],
+      "explanation": "The final mixture contains four total volumes for each one volume of sample."
+    },
+    {
+      "id": "PPQ291",
+      "topicIndex": 10,
+      "question": "A transmittance of 10% corresponds to absorbance of:",
+      "answer": "1.0",
+      "options": [
+        "0.10",
+        "0.90",
+        "10.0"
+      ],
+      "explanation": "A = −log10(0.10) = 1.0."
+    },
+    {
+      "id": "PPQ292",
+      "topicIndex": 10,
+      "question": "In A = εlc, the symbol l represents:",
+      "answer": "Optical path length",
+      "options": [
+        "Wavelength",
+        "Concentration",
+        "Absorbance"
+      ],
+      "explanation": "The path length is the distance light travels through the absorbing solution."
+    },
+    {
+      "id": "PPQ293",
+      "topicIndex": 10,
+      "question": "Why measure near the wavelength of maximum absorbance?",
+      "answer": "It provides a strong signal and reduces sensitivity to small wavelength-setting errors",
+      "options": [
+        "It makes every substance absorb equally",
+        "It removes the need for a blank",
+        "It makes concentration independent of absorbance"
+      ],
+      "explanation": "Near lambda max, absorbance is high and small wavelength deviations have less effect."
+    },
+    {
+      "id": "PPQ294",
+      "topicIndex": 10,
+      "question": "A curved absorbance-concentration plot at high concentration suggests:",
+      "answer": "Departure from the linear working range",
+      "options": [
+        "Perfect Beer–Lambert linearity",
+        "A zero path length",
+        "Absence of analyte"
+      ],
+      "explanation": "High concentrations can cause non-linearity or instrumental limitations."
+    },
+    {
+      "id": "PPQ295",
+      "topicIndex": 11,
+      "question": "Ninhydrin primarily reacts with:",
+      "answer": "Free amino groups",
+      "options": [
+        "Peptide bonds only",
+        "Phosphate groups",
+        "Reducing sugars"
+      ],
+      "explanation": "Ninhydrin reacts with free amino groups and commonly produces a purple product."
+    },
+    {
+      "id": "PPQ296",
+      "topicIndex": 11,
+      "question": "A positive Millon's test is classically associated with:",
+      "answer": "Tyrosine",
+      "options": [
+        "Glycine",
+        "Alanine",
+        "Valine"
+      ],
+      "explanation": "Millon's reagent detects the phenolic group of tyrosine."
+    },
+    {
+      "id": "PPQ297",
+      "topicIndex": 11,
+      "question": "The xanthoproteic test detects:",
+      "answer": "Aromatic amino acid residues",
+      "options": [
+        "Sulphydryl groups only",
+        "Peptide bonds only",
+        "Reducing sugars"
+      ],
+      "explanation": "Nitration of aromatic rings produces the yellow xanthoproteic colour."
+    },
+    {
+      "id": "PPQ298",
+      "topicIndex": 11,
+      "question": "Proline gives a yellow ninhydrin product because it has a:",
+      "answer": "Secondary amino group",
+      "options": [
+        "Peptide bond only",
+        "Sulphydryl group",
+        "Phenolic ring"
+      ],
+      "explanation": "Proline's secondary amino group produces a yellow rather than the usual purple product."
+    },
+    {
+      "id": "PPQ299",
+      "topicIndex": 12,
+      "question": "The QRS complex represents:",
+      "answer": "Ventricular depolarisation",
+      "options": [
+        "Atrial depolarisation",
+        "Ventricular repolarisation",
+        "Atrial relaxation only"
+      ],
+      "explanation": "The QRS complex represents ventricular electrical activation."
+    },
+    {
+      "id": "PPQ300",
+      "topicIndex": 12,
+      "question": "The first Korotkoff sound indicates:",
+      "answer": "Systolic pressure",
+      "options": [
+        "Diastolic pressure",
+        "Mean arterial pressure",
+        "Pulse pressure"
+      ],
+      "explanation": "The first tapping sound during cuff deflation marks systolic pressure."
+    },
+    {
+      "id": "PPQ301",
+      "topicIndex": 12,
+      "question": "A blood pressure of 130/80 mmHg gives a pulse pressure of:",
+      "answer": "50 mmHg",
+      "options": [
+        "210 mmHg",
+        "80 mmHg",
+        "40 mmHg"
+      ],
+      "explanation": "Pulse pressure = systolic minus diastolic = 130 − 80 = 50 mmHg."
+    },
+    {
+      "id": "PPQ302",
+      "topicIndex": 12,
+      "question": "Lead II is commonly used for rhythm monitoring because it often shows:",
+      "answer": "P waves clearly",
+      "options": [
+        "Only the U wave",
+        "No ventricular activity",
+        "The aortic valve"
+      ],
+      "explanation": "Lead II often provides a clear view of atrial depolarisation and rhythm."
+    },
+    {
+      "id": "PPQ303",
+      "topicIndex": 13,
+      "question": "Residual volume cannot be measured directly by simple spirometry because it:",
+      "answer": "Remains in the lungs after maximal expiration",
+      "options": [
+        "Is exhaled during quiet breathing",
+        "Is equal to tidal volume",
+        "Contains no air"
+      ],
+      "explanation": "Residual volume does not leave the lungs and therefore is not recorded by simple spirometry."
+    },
+    {
+      "id": "PPQ304",
+      "topicIndex": 13,
+      "question": "A tidal volume of 400 mL at 15 breaths/min gives minute ventilation of:",
+      "answer": "6 L/min",
+      "options": [
+        "4 L/min",
+        "15 L/min",
+        "60 L/min"
+      ],
+      "explanation": "400 × 15 = 6,000 mL/min = 6 L/min."
+    },
+    {
+      "id": "PPQ305",
+      "topicIndex": 13,
+      "question": "A low peak expiratory flow reading may indicate:",
+      "answer": "Airflow limitation",
+      "options": [
+        "Increased red-cell production",
+        "High urine concentration",
+        "Increased visual acuity"
+      ],
+      "explanation": "Airway narrowing commonly reduces peak expiratory flow."
+    },
+    {
+      "id": "PPQ306",
+      "topicIndex": 13,
+      "question": "Vital capacity is the volume expired after:",
+      "answer": "A maximal inspiration",
+      "options": [
+        "A normal tidal expiration",
+        "A maximal expiration followed by quiet breathing",
+        "A breath hold at residual volume"
+      ],
+      "explanation": "Vital capacity is the maximum volume exhaled after taking the deepest possible breath."
+    },
+    {
+      "id": "PPQ307",
+      "topicIndex": 14,
+      "question": "A urinometer floats higher in a sample than in water because the sample is:",
+      "answer": "Denser than water",
+      "options": [
+        "Less dense than water",
+        "Free of solutes",
+        "At zero specific gravity"
+      ],
+      "explanation": "A denser liquid supports the urinometer at a higher level."
+    },
+    {
+      "id": "PPQ308",
+      "topicIndex": 14,
+      "question": "Missing one void during a 24-hour urine collection makes the total volume:",
+      "answer": "Falsely low",
+      "options": [
+        "Falsely high",
+        "Unaffected",
+        "Exactly twice the true value"
+      ],
+      "explanation": "A missed void reduces the measured collection volume and compromises the timed result."
+    },
+    {
+      "id": "PPQ309",
+      "topicIndex": 14,
+      "question": "The initial void in a timed 24-hour urine collection is usually:",
+      "answer": "Discarded to establish the start time",
+      "options": [
+        "Kept as the only sample",
+        "Mixed with the preservative before timing",
+        "Used to calibrate the urinometer"
+      ],
+      "explanation": "Discarding the initial void defines the start; all subsequent urine, including the final timed void, is collected."
+    },
+    {
+      "id": "PPQ310",
+      "topicIndex": 14,
+      "question": "A refractometer estimates urine specific gravity from its:",
+      "answer": "Refractive index",
+      "options": [
+        "Electrical pulse rate",
+        "Colour alone",
+        "Osmotic fragility"
+      ],
+      "explanation": "Dissolved substances alter the refractive index, which can be used to estimate specific gravity."
+    },
+    {
+      "id": "PPQ311",
+      "topicIndex": 15,
+      "question": "Incomplete tetanus occurs when repeated stimuli produce:",
+      "answer": "Summation with partial relaxation between contractions",
+      "options": [
+        "One isolated twitch only",
+        "No muscle tension",
+        "Permanent contracture in every case"
+      ],
+      "explanation": "The muscle partially relaxes between successive summated contractions."
+    },
+    {
+      "id": "PPQ312",
+      "topicIndex": 15,
+      "question": "In an isolated intestinal smooth-muscle experiment, the organ bath solution helps maintain:",
+      "answer": "Viable tissue and suitable ionic conditions",
+      "options": [
+        "Blood group antigens",
+        "Red-cell sedimentation",
+        "The kymograph paper speed"
+      ],
+      "explanation": "Physiological solution supports normal tissue function during the experiment."
+    },
+    {
+      "id": "PPQ313",
+      "topicIndex": 15,
+      "question": "An antagonist at a receptor generally:",
+      "answer": "Blocks or reduces the agonist response",
+      "options": [
+        "Always mimics the agonist fully",
+        "Destroys all smooth muscle",
+        "Raises the agonist concentration"
+      ],
+      "explanation": "An antagonist binds the receptor and prevents or reduces agonist activation."
+    },
+    {
+      "id": "PPQ314",
+      "topicIndex": 15,
+      "question": "A kymograph trace can be used to compare drug effects on contraction:",
+      "answer": "Amplitude and frequency",
+      "options": [
+        "Blood group and genotype",
+        "Urine colour and pH",
+        "Visual acuity"
+      ],
+      "explanation": "Changes in mechanical trace height and timing reflect contraction amplitude and frequency."
+    },
+    {
+      "id": "PPQ315",
+      "topicIndex": 16,
+      "question": "An extensor plantar response in an adult suggests a lesion affecting the:",
+      "answer": "Upper motor-neuron pathway",
+      "options": [
+        "Neuromuscular junction only",
+        "Sensory receptor in skin only",
+        "Cochlea"
+      ],
+      "explanation": "An extensor plantar response is a sign of corticospinal tract dysfunction."
+    },
+    {
+      "id": "PPQ316",
+      "topicIndex": 16,
+      "question": "The ankle jerk is elicited by tapping the:",
+      "answer": "Achilles tendon",
+      "options": [
+        "Patellar tendon",
+        "Biceps tendon",
+        "Triceps tendon"
+      ],
+      "explanation": "Tapping the Achilles tendon stretches the calf muscles and produces plantar flexion."
+    },
+    {
+      "id": "PPQ317",
+      "topicIndex": 16,
+      "question": "Inability to recognise a number traced on the palm is called:",
+      "answer": "Agraphesthesia",
+      "options": [
+        "Anosmia",
+        "Dysarthria",
+        "Ataxia"
+      ],
+      "explanation": "Agraphesthesia is impaired recognition of writing traced on the skin."
+    },
+    {
+      "id": "PPQ318",
+      "topicIndex": 16,
+      "question": "Pain and temperature fibres cross the midline mainly in the:",
+      "answer": "Spinal cord near their entry level",
+      "options": [
+        "Medulla only",
+        "Midbrain tectum",
+        "Cerebellar cortex"
+      ],
+      "explanation": "Spinothalamic fibres cross in the spinal cord shortly after entering."
+    },
+    {
+      "id": "PPQ319",
+      "topicIndex": 17,
+      "question": "The iris controls:",
+      "answer": "Pupil diameter",
+      "options": [
+        "Lens transparency",
+        "Retinal blood flow only",
+        "Tympanic membrane tension"
+      ],
+      "explanation": "The iris muscles constrict or dilate the pupil to regulate light entry."
+    },
+    {
+      "id": "PPQ320",
+      "topicIndex": 17,
+      "question": "Cones are responsible mainly for:",
+      "answer": "Colour vision and high acuity in bright light",
+      "options": [
+        "Night vision only",
+        "Hearing",
+        "Balance"
+      ],
+      "explanation": "Cones mediate colour discrimination and detailed vision in brighter conditions."
+    },
+    {
+      "id": "PPQ321",
+      "topicIndex": 17,
+      "question": "Ishihara plates screen mainly for:",
+      "answer": "Red-green colour vision deficiency",
+      "options": [
+        "Visual field loss",
+        "Cataract severity",
+        "Hearing impairment"
+      ],
+      "explanation": "Ishihara plates are designed to detect common red-green colour deficiencies."
+    },
+    {
+      "id": "PPQ322",
+      "topicIndex": 17,
+      "question": "The malleus, incus and stapes are located in the:",
+      "answer": "Middle ear",
+      "options": [
+        "Inner ear",
+        "External auditory canal",
+        "Nasopharynx"
+      ],
+      "explanation": "The three ossicles transmit vibration from the tympanic membrane to the oval window."
+    },
+    {
+      "id": "PPQ323",
+      "topicIndex": 18,
+      "question": "A calibration standard is used to:",
+      "answer": "Relate instrument response to known analyte concentrations",
+      "options": [
+        "Replace all quality-control samples",
+        "Identify the patient by name",
+        "Measure sample volume only"
+      ],
+      "explanation": "Known concentrations establish the calibration relationship for unknown samples."
+    },
+    {
+      "id": "PPQ324",
+      "topicIndex": 18,
+      "question": "An out-of-range quality-control result means the laboratory should:",
+      "answer": "Investigate before releasing affected patient results",
+      "options": [
+        "Ignore the control if patient values look normal",
+        "Change the control result manually",
+        "Release results and investigate next month"
+      ],
+      "explanation": "Quality control outside its acceptable range indicates that analytical performance may be unreliable."
+    },
+    {
+      "id": "PPQ325",
+      "topicIndex": 18,
+      "question": "Haemolysis can interfere with chemistry testing because it:",
+      "answer": "Releases intracellular substances into serum or plasma",
+      "options": [
+        "Removes all electrolytes",
+        "Makes every result falsely low",
+        "Prevents light from entering the laboratory"
+      ],
+      "explanation": "Cell contents such as potassium can leak into the sample and alter some measurements."
+    },
+    {
+      "id": "PPQ326",
+      "topicIndex": 18,
+      "question": "A unique specimen identifier is essential to:",
+      "answer": "Link the sample and result to the correct patient",
+      "options": [
+        "Determine the sample's pH",
+        "Increase assay sensitivity",
+        "Set the centrifuge speed"
+      ],
+      "explanation": "Traceability depends on unambiguous identification throughout processing."
+    },
+    {
+      "id": "PPQ327",
+      "topicIndex": 19,
+      "question": "A stethograph records:",
+      "answer": "Respiratory movement over time",
+      "options": [
+        "Blood pressure directly",
+        "ECG electrical activity",
+        "Urine flow"
+      ],
+      "explanation": "A stethograph records changes in chest or abdominal circumference during breathing."
+    },
+    {
+      "id": "PPQ328",
+      "topicIndex": 19,
+      "question": "During inspiration, the diaphragm normally:",
+      "answer": "Contracts and descends",
+      "options": [
+        "Relaxes and rises",
+        "Remains motionless",
+        "Closes the glottis"
+      ],
+      "explanation": "Diaphragm contraction increases thoracic volume and draws air into the lungs."
+    },
+    {
+      "id": "PPQ329",
+      "topicIndex": 19,
+      "question": "Hyperventilation lowers arterial carbon dioxide and can:",
+      "answer": "Delay the urge to breathe",
+      "options": [
+        "Increase carbon dioxide immediately",
+        "Stop oxygen transport permanently",
+        "Cause the lungs to lose all residual volume"
+      ],
+      "explanation": "Reduced CO2 delays the chemical drive to breathe; breath-holding after hyperventilation can be dangerous."
+    },
+    {
+      "id": "PPQ330",
+      "topicIndex": 19,
+      "question": "Minute ventilation increases when:",
+      "answer": "Tidal volume and/or respiratory rate increases",
+      "options": [
+        "Both tidal volume and rate decrease",
+        "Dead space becomes infinite",
+        "The diaphragm stops contracting"
+      ],
+      "explanation": "Minute ventilation is tidal volume multiplied by respiratory rate."
+    },
+    {
+      "id": "PPQ331",
+      "topicIndex": 20,
+      "question": "Routine pregnancy tests detect:",
+      "answer": "Human chorionic gonadotropin",
+      "options": [
+        "Insulin",
+        "Thyroxine",
+        "Progesterone only"
+      ],
+      "explanation": "Pregnancy tests detect hCG produced by trophoblastic tissue after implantation."
+    },
+    {
+      "id": "PPQ332",
+      "topicIndex": 20,
+      "question": "Sperm motility describes:",
+      "answer": "The movement of spermatozoa",
+      "options": [
+        "The volume of seminal plasma",
+        "The semen pH only",
+        "The sperm's chromosome number"
+      ],
+      "explanation": "Motility assesses the proportion and pattern of moving sperm."
+    },
+    {
+      "id": "PPQ333",
+      "topicIndex": 20,
+      "question": "Why record abstinence duration before semen analysis?",
+      "answer": "It can influence semen volume and sperm concentration",
+      "options": [
+        "It determines blood group",
+        "It proves fertility",
+        "It replaces the need for microscopy"
+      ],
+      "explanation": "Abstinence duration affects semen parameters and is needed for standardised interpretation."
+    },
+    {
+      "id": "PPQ334",
+      "topicIndex": 20,
+      "question": "Semen liquefaction time refers to the time required for semen to:",
+      "answer": "Become less gel-like after ejaculation",
+      "options": [
+        "Become alkaline before ejaculation",
+        "Lose all sperm cells",
+        "Develop a positive pregnancy test"
+      ],
+      "explanation": "Semen normally liquefies after ejaculation; delayed liquefaction can affect analysis."
+    },
+    {
+      "id": "PPQ335",
+      "topicIndex": 21,
+      "question": "An isotonic solution helps preserve red-cell volume because it:",
+      "answer": "Minimises net osmotic water movement",
+      "options": [
+        "Causes rapid haemolysis",
+        "Removes haemoglobin",
+        "Prevents antigen-antibody binding"
+      ],
+      "explanation": "An isotonic medium has an effective osmotic pressure similar to plasma."
+    },
+    {
+      "id": "PPQ336",
+      "topicIndex": 21,
+      "question": "A scale bar on a microscopy image is used to estimate:",
+      "answer": "Actual specimen dimensions",
+      "options": [
+        "Blood pressure",
+        "Cell metabolic rate",
+        "Staining time"
+      ],
+      "explanation": "A scale bar provides a known reference length."
+    },
+    {
+      "id": "PPQ337",
+      "topicIndex": 21,
+      "question": "When asked to identify an unknown specimen, first:",
+      "answer": "Describe the visible features that support identification",
+      "options": [
+        "Guess from the station number",
+        "State a function without naming it",
+        "Wait for the examiner to identify it"
+      ],
+      "explanation": "Feature-based identification is more reliable than guessing."
+    },
+    {
+      "id": "PPQ338",
+      "topicIndex": 21,
+      "question": "A clear physiological solution should be identified using:",
+      "answer": "Its label, preparation record or validated test",
+      "options": [
+        "Its appearance alone",
+        "Its smell by direct inhalation",
+        "Taste"
+      ],
+      "explanation": "Many solutions look alike; use documented composition or safe validated identification."
+    },
+    {
+      "id": "PPQ339",
+      "topicIndex": 22,
+      "question": "Reticulocytes are immature red cells that contain residual:",
+      "answer": "RNA",
+      "options": [
+        "Nuclear DNA",
+        "Platelet granules",
+        "Myelin"
+      ],
+      "explanation": "Reticulocytes retain ribosomal RNA, which can be demonstrated with supravital stains."
+    },
+    {
+      "id": "PPQ340",
+      "topicIndex": 22,
+      "question": "A sickling test exposes red cells to conditions of reduced:",
+      "answer": "Oxygen tension",
+      "options": [
+        "Glucose concentration",
+        "Temperature only",
+        "Plasma protein"
+      ],
+      "explanation": "Deoxygenation promotes HbS polymerisation and sickling."
+    },
+    {
+      "id": "PPQ341",
+      "topicIndex": 22,
+      "question": "The Arneth count classifies neutrophils by their:",
+      "answer": "Number of nuclear lobes",
+      "options": [
+        "Cell diameter",
+        "Granule colour only",
+        "Haemoglobin concentration"
+      ],
+      "explanation": "Arneth classification is based on neutrophil nuclear segmentation."
+    },
+    {
+      "id": "PPQ342",
+      "topicIndex": 22,
+      "question": "Low haemoglobin with a raised mean cell volume is a:",
+      "answer": "Macrocytic anaemia pattern",
+      "options": [
+        "Microcytic anaemia pattern",
+        "Normocytic pattern",
+        "Thrombocytopenia"
+      ],
+      "explanation": "A raised MCV indicates macrocytosis, which can occur with B12 or folate deficiency among other causes."
+    },
+    {
+      "id": "PPQ343",
+      "topicIndex": 23,
+      "question": "The rotating drum of a kymograph provides the:",
+      "answer": "Moving recording surface",
+      "options": [
+        "Electrical stimulus",
+        "Physiological solution",
+        "Muscle preparation"
+      ],
+      "explanation": "The drum carries the recording surface past the writing lever."
+    },
+    {
+      "id": "PPQ344",
+      "topicIndex": 23,
+      "question": "A writing lever transfers:",
+      "answer": "Mechanical movement to the recording surface",
+      "options": [
+        "Electrical current to the nerve",
+        "Heat to the organ bath",
+        "Blood to the muscle"
+      ],
+      "explanation": "The lever converts movement of the preparation into a trace."
+    },
+    {
+      "id": "PPQ345",
+      "topicIndex": 23,
+      "question": "Increasing kymograph paper speed makes a fixed time interval occupy:",
+      "answer": "A greater horizontal distance",
+      "options": [
+        "A smaller horizontal distance",
+        "No distance",
+        "A vertical line"
+      ],
+      "explanation": "At higher speed, more paper passes the stylus during the same interval."
+    },
+    {
+      "id": "PPQ346",
+      "topicIndex": 23,
+      "question": "A time marker helps determine:",
+      "answer": "The duration of recorded events",
+      "options": [
+        "The specimen's blood group",
+        "The concentration of glucose",
+        "The muscle's fibre type"
+      ],
+      "explanation": "Time marks provide a reference for measuring event duration."
+    },
+    {
+      "id": "PPQ347",
+      "topicIndex": 24,
+      "question": "Ammonium sulphate precipitates proteins by:",
+      "answer": "Salting out and reducing protein solubility",
+      "options": [
+        "Breaking all peptide bonds",
+        "Oxidising amino acids to glucose",
+        "Staining proteins purple"
+      ],
+      "explanation": "High salt concentration competes for water and reduces protein solubility."
+    },
+    {
+      "id": "PPQ348",
+      "topicIndex": 24,
+      "question": "A buffer resists changes in:",
+      "answer": "pH",
+      "options": [
+        "Pressure",
+        "Volume",
+        "Wavelength"
+      ],
+      "explanation": "A weak acid/base pair in a buffer limits pH change when small amounts of acid or base are added."
+    },
+    {
+      "id": "PPQ349",
+      "topicIndex": 24,
+      "question": "The osazone test is used to demonstrate characteristic crystals formed by:",
+      "answer": "Reducing sugars",
+      "options": [
+        "Proteins",
+        "Triglycerides",
+        "Chloride salts"
+      ],
+      "explanation": "Reducing sugars react with phenylhydrazine to form characteristic osazone crystals."
+    },
+    {
+      "id": "PPQ350",
+      "topicIndex": 24,
+      "question": "Acid value of a fat is expressed as the amount of which alkali needed to neutralise free fatty acids?",
+      "answer": "Potassium hydroxide",
+      "options": [
+        "Sodium chloride",
+        "Hydrochloric acid",
+        "Ammonium chloride"
+      ],
+      "explanation": "Acid value is milligrams of KOH required to neutralise free fatty acids in one gram of fat."
     }
   ]
 }
