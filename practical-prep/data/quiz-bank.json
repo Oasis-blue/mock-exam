@@ -18,11 +18,11 @@
       "id": "PPQ002",
       "topicIndex": 0,
       "question": "A red cell is placed in a hypotonic solution. What is likely to happen?",
-      "answer": "It swells and may haemolyse",
+      "answer": "Cell swelling and lysis",
       "options": [
-        "It shrinks by losing water",
-        "It becomes crenated",
-        "It remains unchanged"
+        "Cell shrinkage caused by water loss",
+        "Cell crenation after losing water",
+        "No significant change in cell volume"
       ],
       "explanation": "Water enters the cell by osmosis. Excessive swelling can rupture the membrane and release haemoglobin."
     },
@@ -34,7 +34,7 @@
       "options": [
         "P wave",
         "T wave",
-        "PR segment"
+        "PR interval"
       ],
       "explanation": "The QRS complex represents ventricular depolarisation. The P wave represents atrial depolarisation and the T wave ventricular repolarisation."
     },
@@ -42,11 +42,11 @@
       "id": "PPQ004",
       "topicIndex": 1,
       "question": "Which Korotkoff phase usually marks diastolic pressure in adults?",
-      "answer": "Phase V: disappearance of sounds",
+      "answer": "Phase V: sound disappearance",
       "options": [
-        "Phase I: first tapping sound",
-        "Phase II: softening sounds",
-        "Phase IV: muffling of sounds"
+        "Phase I: initial tapping sounds",
+        "Phase II: softer tapping sounds",
+        "Phase IV: muffled sounds"
       ],
       "explanation": "The first tapping sound marks systolic pressure. Disappearance of sounds (phase V) usually marks diastolic pressure."
     },
@@ -102,11 +102,11 @@
       "id": "PPQ009",
       "topicIndex": 4,
       "question": "What does a reagent blank correct for in spectrophotometry?",
-      "answer": "Background absorbance from reagents and instrument",
+      "answer": "Reagent and instrument baseline",
       "options": [
-        "The unknown sample concentration",
-        "The cuvette path length",
-        "The reaction incubation temperature"
+        "Unknown analyte concentration in sample",
+        "Optical path length of sample cuvette",
+        "Temperature during reaction incubation"
       ],
       "explanation": "A blank contains reagents without analyte. Its reading accounts for background absorbance and allows correction of the sample signal."
     },
@@ -126,10 +126,10 @@
       "id": "PPQ011",
       "topicIndex": 5,
       "question": "Which practice best prevents cross-contamination between specimens?",
-      "answer": "Use a fresh sterile applicator for each sample",
+      "answer": "Use a new sterile applicator per sample",
       "options": [
-        "Reuse an applicator after wiping it",
-        "Return unused reagent to its stock bottle",
+        "Reuse an applicator after surface wiping",
+        "Return unused reagent to its original stock",
         "Place used pipettes beside clean equipment"
       ],
       "explanation": "Fresh sterile applicators prevent material from one specimen being transferred to another."
@@ -150,11 +150,11 @@
       "id": "PPQ013",
       "topicIndex": 6,
       "question": "What is the main purpose of a student stimulator in a nerve–muscle experiment?",
-      "answer": "Deliver controlled electrical stimuli",
+      "answer": "Deliver electrical pulses at set intervals",
       "options": [
-        "Measure blood oxygen content",
-        "Magnify the muscle preparation",
-        "Record bath temperature"
+        "Measure blood oxygen saturation continuously",
+        "Magnify the isolated muscle preparation",
+        "Record bath temperature at fixed intervals"
       ],
       "explanation": "A stimulator delivers electrical pulses with controlled timing and intensity to excite a nerve or muscle preparation."
     },
@@ -162,11 +162,11 @@
       "id": "PPQ014",
       "topicIndex": 6,
       "question": "What does a kymograph record in a muscle experiment?",
-      "answer": "Movement or contraction against time",
+      "answer": "A mechanical trace plotted against time",
       "options": [
-        "Electrical resistance of tissue",
-        "Blood group of a sample",
-        "Oxygen saturation of blood"
+        "Changes in electrical resistance of tissue",
+        "Blood-group antigens on red cells",
+        "Arterial oxygen saturation over time"
       ],
       "explanation": "A kymograph records a moving trace over time, showing contraction amplitude and timing."
     },
@@ -224,9 +224,9 @@
       "question": "In a glucose oxidase–peroxidase assay, which intermediate helps generate the coloured product?",
       "answer": "Hydrogen peroxide",
       "options": [
-        "Carbon dioxide",
-        "Urea",
-        "Oxyhaemoglobin"
+        "Carbon dioxide released during respiration",
+        "Urea produced by the hepatic urea cycle",
+        "Oxyhaemoglobin formed in red blood cells"
       ],
       "explanation": "Glucose oxidase generates hydrogen peroxide. Peroxidase uses it to produce a coloured compound proportional to glucose concentration."
     },
@@ -282,11 +282,11 @@
       "id": "PPQ024",
       "topicIndex": 11,
       "question": "Which test detects aromatic amino acids through nitration of aromatic rings?",
-      "answer": "Xanthoproteic test",
+      "answer": "Xanthoproteic test for aromatic amino acids",
       "options": [
-        "Biuret test",
-        "Benedict test",
-        "Molisch test"
+        "Biuret test for peptide bonds",
+        "Benedict test for reducing sugars",
+        "Molisch test for carbohydrates"
       ],
       "explanation": "Concentrated nitric acid nitrates aromatic rings, producing yellow colour that may deepen to orange in alkaline conditions."
     },
@@ -344,9 +344,9 @@
       "question": "Where does most filtered water reabsorption occur in the nephron?",
       "answer": "Proximal convoluted tubule",
       "options": [
-        "Collecting duct",
+        "Collecting duct segment",
         "Distal convoluted tubule",
-        "Thin ascending limb"
+        "Thin ascending limb of loop"
       ],
       "explanation": "The proximal convoluted tubule reabsorbs the largest fraction of filtered water and solutes, largely iso-osmotically."
     },
@@ -354,9 +354,9 @@
       "id": "PPQ030",
       "topicIndex": 14,
       "question": "Which hormone increases collecting-duct water permeability through aquaporin-2?",
-      "answer": "Antidiuretic hormone (vasopressin)",
+      "answer": "Antidiuretic hormone",
       "options": [
-        "Aldosterone",
+        "Aldosterone hormone",
         "Atrial natriuretic peptide",
         "Parathyroid hormone"
       ],
@@ -390,9 +390,9 @@
       "id": "PPQ033",
       "topicIndex": 16,
       "question": "Which reflex is elicited by tapping a tendon to briefly stretch its muscle?",
-      "answer": "Stretch (myotatic) reflex",
+      "answer": "Stretch reflex (myotatic reflex)",
       "options": [
-        "Withdrawal reflex",
+        "Withdrawal reflex to painful stimuli",
         "Crossed extensor reflex",
         "Golgi tendon reflex"
       ],
@@ -402,11 +402,11 @@
       "id": "PPQ034",
       "topicIndex": 16,
       "question": "What characterises an extensor plantar response in an adult?",
-      "answer": "Upward great-toe movement with toe fanning",
+      "answer": "Great toe extends and other toes fan",
       "options": [
-        "Downward flexion of all toes",
+        "All toes flex downward on stimulation",
         "Knee flexion with ankle clonus",
-        "Loss of sensation over the sole"
+        "Sole sensation becomes reduced"
       ],
       "explanation": "An extensor plantar response (Babinski sign) can indicate corticospinal tract dysfunction in an adult."
     },
@@ -438,7 +438,7 @@
       "id": "PPQ037",
       "topicIndex": 18,
       "question": "Which reagent is commonly used in the Biuret method for total protein estimation?",
-      "answer": "Alkaline copper sulphate reagent",
+      "answer": "Alkaline copper reagent",
       "options": [
         "Sodium nitroprusside reagent",
         "Benedict copper citrate reagent",
@@ -450,11 +450,11 @@
       "id": "PPQ038",
       "topicIndex": 18,
       "question": "Why is a standard solution included in a colorimetric assay?",
-      "answer": "To relate signal to a known concentration",
+      "answer": "Provide a known reference signal",
       "options": [
-        "To remove analyte from the test sample",
-        "To make every sample absorb no light",
-        "To replace the blank in every method"
+        "Remove analyte from the test sample",
+        "Make every sample absorb no light",
+        "Replace the reagent blank in every method"
       ],
       "explanation": "A standard has a known concentration. Comparing its absorbance with the test estimates the unknown when response is proportional."
     },
@@ -462,11 +462,11 @@
       "id": "PPQ039",
       "topicIndex": 19,
       "question": "What commonly increases minute ventilation during exercise?",
-      "answer": "Breathing rate and tidal volume can both rise",
+      "answer": "Breathing frequency and tidal volume rise",
       "options": [
-        "Only residual volume increases",
-        "Tidal volume always falls",
-        "Alveolar ventilation stops changing"
+        "Only residual volume increases during exercise",
+        "Tidal volume falls as exercise intensity rises",
+        "Alveolar ventilation remains unchanged"
       ],
       "explanation": "During exercise, breathing frequency and tidal volume rise to match oxygen uptake and carbon-dioxide production."
     },
@@ -486,7 +486,7 @@
       "id": "PPQ041",
       "topicIndex": 20,
       "question": "Which hormone is detected by most routine pregnancy tests?",
-      "answer": "Human chorionic gonadotropin (hCG)",
+      "answer": "Human chorionic gonadotropin",
       "options": [
         "Progesterone",
         "Oestrogen",
@@ -498,11 +498,11 @@
       "id": "PPQ042",
       "topicIndex": 20,
       "question": "What normally happens to semen after initial coagulation following ejaculation?",
-      "answer": "It becomes more fluid through liquefaction",
+      "answer": "Semen liquefies after ejaculation",
       "options": [
-        "It remains a firm gel indefinitely",
-        "It loses all sperm cells",
-        "Its pH rises above 10"
+        "Semen remains a firm gel indefinitely",
+        "Sperm cells are all destroyed",
+        "The pH rises above ten"
       ],
       "explanation": "Enzymes, largely from the prostate, liquefy initially coagulated semen within a relatively short period."
     },
@@ -570,11 +570,11 @@
       "id": "PPQ048",
       "topicIndex": 23,
       "question": "Why is a frog nerve–muscle preparation kept moist during an experiment?",
-      "answer": "To prevent drying and preserve tissue responsiveness",
+      "answer": "Prevent drying and preserve viability",
       "options": [
-        "To increase blood glucose in the specimen",
-        "To stop all electrical excitability",
-        "To convert skeletal muscle into smooth muscle"
+        "Raise blood glucose in the preparation",
+        "Abolish electrical excitability in the tissue",
+        "Change skeletal muscle into smooth muscle"
       ],
       "explanation": "An appropriate physiological solution maintains ionic conditions and prevents desiccation, helping preserve tissue viability."
     },
