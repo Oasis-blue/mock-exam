@@ -11,6 +11,7 @@ This is the first-pass mapping of the existing page into the proposed student jo
 | Apparatus and cells picture identification | Physiology / practical skills | Learn | Practise, Simulator (integrated 60-second spotter) |
 | Anatomy stations and station questions | Anatomy | Learn | Simulator (integrated 60-second round) |
 | Physiology picture galleries | Physiology | Learn | Practise |
+| Past-paper blood-film identification image | Physiology / haematology | Learn | Practise, Simulator |
 | Topic flashcards | Relevant subject/topic | Practise | Study |
 | Topic multiple-choice quizzes | Relevant subject/topic | Practise | Study |
 | Mock physiology examination and applied questions | Physiology | Simulator (30 timed stations + 4 untimed applied questions) | Study, Learn |
@@ -63,7 +64,7 @@ Not every topic needs all four actions. For example, a topic with no practical s
 ## Implemented in the current preview
 
 - Study and topic-based flashcards/quizzes use the extracted 25 topic records.
-- Learn renders the 24-slide histology atlas, 21 anatomy stations, 14 apparatus/cell items, four galleries and the past-paper blood-film visual.
-- Simulator runs the 30 timed mock stations, four untimed applied questions, 24-item histology steeplechase, 21 anatomy stations and 14 apparatus/cell spotters.
+- Learn renders the 24-slide histology atlas, 21 anatomy stations, 15 apparatus/cell items, four galleries and the past-paper blood-film visual.
+- Simulator runs the 30 timed mock stations, four untimed applied questions, 24-item histology steeplechase, 21 anatomy stations and 15 apparatus/cell spotters.
 - All 158 extracted JPEG files are accounted for in the visual data and image manifest.
 - Six separate physiology simulators remain on-demand links; their source files are not copied into the new preview.
