@@ -284,9 +284,9 @@
       "question": "Which test detects aromatic amino acids through nitration of aromatic rings?",
       "answer": "Xanthoproteic test for aromatic amino acids",
       "options": [
-        "Biuret test for peptide bonds",
-        "Benedict test for reducing sugars",
-        "Molisch test for carbohydrates"
+        "Biuret reaction for detecting peptide bonds in proteins",
+        "Benedict reaction for detecting reducing sugars",
+        "Molisch reaction for detecting carbohydrate compounds"
       ],
       "explanation": "Concentrated nitric acid nitrates aromatic rings, producing yellow colour that may deepen to orange in alkaline conditions."
     },
@@ -380,9 +380,9 @@
       "question": "Which phase follows the latent period in a single skeletal-muscle twitch?",
       "answer": "Contraction phase",
       "options": [
-        "Relaxation phase",
-        "Summation phase",
-        "Fatigue phase"
+        "Relaxation phase after the muscle twitch peak",
+        "Summation phase from repeated stimuli",
+        "Fatigue phase after prolonged stimulation"
       ],
       "explanation": "Cross-bridge cycling generates tension during contraction. Relaxation follows as calcium is pumped back into the sarcoplasmic reticulum."
     },
@@ -740,9 +740,9 @@
       "question": "Where is the primary visual cortex located?",
       "answer": "Occipital lobe",
       "options": [
-        "Frontal lobe",
-        "Temporal lobe",
-        "Parietal lobe"
+        "Frontal lobe of the cerebral hemisphere",
+        "Temporal lobe of the cerebral hemisphere",
+        "Parietal lobe of the cerebral hemisphere"
       ],
       "explanation": "Visual information from the lateral geniculate nucleus reaches the primary visual cortex in the occipital lobe."
     },
@@ -788,9 +788,9 @@
       "question": "Which action is most appropriate before measuring a patient's blood pressure?",
       "answer": "Allow the patient to rest quietly for several minutes",
       "options": [
-        "Measure immediately after brisk walking",
-        "Keep the arm unsupported below heart level",
-        "Ask the patient to talk throughout the reading"
+        "Measure the pressure immediately after brisk walking",
+        "Leave the patient's arm unsupported below heart level",
+        "Ask the patient to keep talking throughout the reading"
       ],
       "explanation": "Recent activity and conversation can raise blood pressure. Quiet rest and a supported arm at heart level improve measurement reliability."
     },
@@ -884,9 +884,9 @@
       "question": "Which result is expected when a non-reducing sugar is tested with Benedict reagent before hydrolysis?",
       "answer": "No characteristic reducing-sugar precipitate",
       "options": [
-        "Immediate brick-red precipitate",
-        "Violet ring at the liquid interface",
-        "Blue-black colour throughout"
+        "An immediate brick-red copper precipitate",
+        "A violet reaction ring at the liquid interface",
+        "A blue-black colour throughout the test tube"
       ],
       "explanation": "Non-reducing sugars do not reduce Benedict reagent unless first hydrolysed into reducing monosaccharides."
     },
@@ -920,9 +920,9 @@
       "question": "What does a raised plasma urea concentration most directly reflect?",
       "answer": "Altered urea production or renal excretion",
       "options": [
-        "Increased haemoglobin oxygen affinity",
-        "Reduced platelet adhesion",
-        "Increased bile pigment conjugation"
+        "Increased oxygen affinity of circulating haemoglobin",
+        "Reduced adhesion and aggregation of platelets",
+        "Increased conjugation of bile pigments in the liver"
       ],
       "explanation": "Urea rises with reduced renal clearance and can also be influenced by hydration, protein intake, catabolism and liver urea synthesis."
     },
@@ -932,9 +932,9 @@
       "question": "Why is a glucose standard processed alongside patient samples?",
       "answer": "To calibrate the relationship between absorbance and concentration",
       "options": [
-        "To remove glucose from the reagent blank",
-        "To convert glucose into glycogen",
-        "To correct the patient's haematocrit"
+        "To remove glucose from the reagent blank before reading",
+        "To convert the glucose in the sample into stored glycogen",
+        "To correct the patient's haematocrit before the assay"
       ],
       "explanation": "A standard with known glucose concentration provides a reference signal for calculating unknown sample concentration under the same assay conditions."
     },
@@ -968,9 +968,9 @@
       "question": "What does the wavelength of maximum absorbance (lambda max) represent?",
       "answer": "The wavelength at which the substance absorbs most strongly",
       "options": [
-        "The wavelength at which all light is transmitted",
-        "The wavelength at which concentration becomes zero",
-        "The wavelength that gives the shortest cuvette path"
+        "The wavelength at which all incident light passes through",
+        "The wavelength at which the analyte concentration becomes zero",
+        "The wavelength that produces the shortest optical path"
       ],
       "explanation": "At lambda max, absorbance is greatest for the absorbing species, often improving sensitivity and reducing the effect of small wavelength-setting errors."
     },
@@ -980,9 +980,9 @@
       "question": "Why should the same cuvette orientation be maintained during repeated absorbance readings?",
       "answer": "To keep optical differences between cuvette faces consistent",
       "options": [
-        "To increase the concentration of the analyte",
-        "To prevent the lamp from warming up",
-        "To make the blank absorb more than the sample"
+        "To increase the analyte concentration in each cuvette",
+        "To prevent the spectrophotometer lamp from warming up",
+        "To make the blank absorb more light than the sample"
       ],
       "explanation": "Cuvette faces can differ slightly in scratches or optical properties. Consistent orientation reduces variation between measurements."
     },
@@ -992,9 +992,9 @@
       "question": "What is transmittance in spectrophotometry?",
       "answer": "The fraction of incident light that passes through a sample",
       "options": [
-        "The fraction of light absorbed by the sample",
-        "The concentration of the absorbing molecule",
-        "The distance light travels through the cuvette"
+        "The fraction of incident light absorbed by the sample",
+        "The concentration of the light-absorbing chemical species",
+        "The distance travelled by light inside the sample cuvette"
       ],
       "explanation": "Transmittance is transmitted light divided by incident light. Absorbance is related to it by A = -log10(T)."
     },
@@ -1028,9 +1028,9 @@
       "question": "What is the main chemical basis of the ninhydrin reaction with most alpha-amino acids?",
       "answer": "Reaction with free amino groups to produce a purple product",
       "options": [
-        "Formation of a copper-peptide complex",
-        "Reduction of copper ions by an aldehyde group",
-        "Nitration of aromatic side chains"
+        "Formation of a violet copper complex with peptide bonds",
+        "Reduction of copper ions by an aldehyde-containing group",
+        "Nitration of aromatic rings within amino-acid side chains"
       ],
       "explanation": "Ninhydrin reacts with free amino groups, usually producing Ruhemann's purple with most alpha-amino acids."
     },
@@ -1124,9 +1124,9 @@
       "question": "What is the main role of aldosterone in the distal nephron?",
       "answer": "Increase sodium reabsorption and potassium secretion",
       "options": [
-        "Increase glucose filtration at the glomerulus",
-        "Block water reabsorption in the collecting duct",
-        "Convert urea into ammonia"
+        "Increase glucose filtration across the glomerular capillaries",
+        "Block water movement through collecting-duct aquaporins",
+        "Convert filtered urea into ammonia within the nephron"
       ],
       "explanation": "Aldosterone acts on distal nephron principal cells, increasing sodium reabsorption and potassium secretion; water may follow sodium when permeability allows."
     },
@@ -1148,9 +1148,9 @@
       "question": "What is the role of ATP in the cross-bridge cycle of skeletal muscle?",
       "answer": "Bind to myosin and permit detachment from actin",
       "options": [
-        "Bind to troponin and expose actin sites",
-        "Directly split tropomyosin into amino acids",
-        "Keep calcium permanently inside the cytosol"
+        "Bind to troponin and expose myosin-binding sites on actin",
+        "Break down tropomyosin into separate amino-acid molecules",
+        "Keep free calcium inside the muscle-cell cytoplasm"
       ],
       "explanation": "ATP binding to myosin reduces its affinity for actin, allowing cross-bridge detachment. ATP hydrolysis then re-cocks the myosin head."
     },
@@ -1160,9 +1160,9 @@
       "question": "What causes skeletal-muscle relaxation after stimulation ends?",
       "answer": "Calcium is pumped back into the sarcoplasmic reticulum",
       "options": [
-        "Calcium remains bound to troponin indefinitely",
-        "Myosin permanently attaches to actin",
-        "Acetylcholine release continues without interruption"
+        "Calcium remains attached to troponin after stimulation ends",
+        "Myosin remains permanently attached to actin filaments",
+        "Acetylcholine continues to be released without interruption"
       ],
       "explanation": "Calcium ATPases return calcium to the sarcoplasmic reticulum. Cytosolic calcium falls, tropomyosin again blocks actin sites and tension declines."
     },
@@ -1172,9 +1172,9 @@
       "question": "What is temporal summation in skeletal muscle?",
       "answer": "Repeated stimuli arrive before complete relaxation",
       "options": [
-        "Several motor units are recruited at once",
-        "A muscle fibre generates one isolated twitch",
-        "All neuromuscular transmission is blocked"
+        "Several separate motor units are recruited simultaneously",
+        "A single muscle fibre produces only one isolated twitch",
+        "Neuromuscular transmission becomes completely blocked"
       ],
       "explanation": "When stimuli arrive close together, calcium and tension have not fully returned to baseline, so successive twitches add to produce greater force."
     },
@@ -1184,9 +1184,9 @@
       "question": "Which sensory pathway carries vibration and conscious proprioception from the limbs?",
       "answer": "Dorsal column–medial lemniscus pathway",
       "options": [
-        "Spinothalamic pathway",
-        "Corticospinal tract",
-        "Reticulospinal pathway"
+        "Spinothalamic pathway for pain and temperature sensation",
+        "Corticospinal tract for voluntary motor control",
+        "Reticulospinal pathway for posture and muscle tone"
       ],
       "explanation": "The dorsal column–medial lemniscus system carries vibration, fine touch and conscious proprioception to the brain."
     },
@@ -1196,9 +1196,9 @@
       "question": "Which finding is typical of a lower motor neurone lesion?",
       "answer": "Reduced tone with muscle wasting and fasciculations",
       "options": [
-        "Increased tone with brisk reflexes",
-        "An extensor plantar response",
-        "Spastic weakness with clonus"
+        "Increased muscle tone with exaggerated tendon reflexes",
+        "An extensor plantar response with an upgoing great toe",
+        "Spastic weakness accompanied by sustained ankle clonus"
       ],
       "explanation": "Lower motor neurone damage interrupts the final pathway to muscle, causing flaccid weakness, reduced reflexes, atrophy and sometimes fasciculations."
     },
@@ -1244,9 +1244,9 @@
       "question": "Which structure converts sound vibrations into electrical signals in the inner ear?",
       "answer": "Hair cells in the organ of Corti",
       "options": [
-        "Ossicles of the middle ear",
-        "Tympanic membrane",
-        "Eustachian tube"
+        "Ossicles transmitting vibrations through the middle ear",
+        "Tympanic membrane vibrating in response to sound waves",
+        "Eustachian tube equalising pressure across the eardrum"
       ],
       "explanation": "Movement of cochlear fluid bends hair-cell stereocilia in the organ of Corti, generating receptor potentials that influence auditory nerve firing."
     },
@@ -1316,9 +1316,9 @@
       "question": "What is the main purpose of measuring chest expansion at the bedside?",
       "answer": "Assess symmetry and movement of the thoracic cage",
       "options": [
-        "Estimate haemoglobin concentration",
-        "Measure residual lung volume directly",
-        "Determine the oxygen content of arterial blood"
+        "Estimate the haemoglobin concentration in circulating blood",
+        "Measure the residual lung volume after maximal expiration",
+        "Determine the oxygen content of an arterial blood sample"
       ],
       "explanation": "Comparing chest expansion on both sides can reveal reduced or asymmetric thoracic movement, although it does not directly measure lung volumes."
     },
@@ -1340,9 +1340,9 @@
       "question": "Why is a semen sample usually collected after a defined period of sexual abstinence?",
       "answer": "To standardise factors affecting semen volume and sperm measurements",
       "options": [
-        "To remove all seminal plasma proteins",
-        "To guarantee a normal sperm concentration",
-        "To prevent semen from liquefying"
+        "To remove all proteins from the seminal plasma before testing",
+        "To guarantee that sperm concentration is within normal limits",
+        "To prevent the semen sample from undergoing liquefaction"
       ],
       "explanation": "Abstinence duration affects semen volume and sperm concentration. A defined interval improves comparability between samples."
     },
@@ -1352,9 +1352,9 @@
       "question": "What does sperm motility assessment describe?",
       "answer": "The proportion of sperm moving and the quality of their movement",
       "options": [
-        "The number of seminal leukocytes only",
-        "The acidity of seminal plasma alone",
-        "The percentage of sperm with a normal chromosome number"
+        "The number of white blood cells present in the semen sample",
+        "The acidity or alkalinity of the seminal plasma alone",
+        "The proportion of sperm with a normal chromosome complement"
       ],
       "explanation": "Motility assessment records how many sperm move and whether movement is progressive, non-progressive or absent."
     },
@@ -1400,9 +1400,9 @@
       "question": "Which blood component is primarily responsible for oxygen transport?",
       "answer": "Red blood cells",
       "options": [
-        "Platelets",
-        "Plasma albumin",
-        "Neutrophils"
+        "Platelets involved in primary haemostasis and clot formation",
+        "Plasma albumin responsible for much of oncotic pressure",
+        "Neutrophils involved in phagocytosis during acute infection"
       ],
       "explanation": "Red cells contain haemoglobin, which binds oxygen reversibly and transports it from lungs to tissues."
     },
@@ -1424,9 +1424,9 @@
       "question": "What is the principle of the erythrocyte sedimentation rate test?",
       "answer": "Measure how far red cells settle in a vertical tube over time",
       "options": [
-        "Count red cells passing through a laser beam",
-        "Measure haemoglobin absorbance at 540 nm",
-        "Determine the time required for plasma to clot"
+        "Count red cells passing individually through a laser beam",
+        "Measure haemoglobin absorbance at a wavelength of 540 nm",
+        "Determine the time needed for plasma to form a stable clot"
       ],
       "explanation": "ESR measures red-cell settling over a specified period. Increased fibrinogen and other plasma proteins can promote rouleaux and faster sedimentation."
     },
@@ -1436,9 +1436,9 @@
       "question": "Why is a lever system sometimes used with a muscle preparation on a kymograph?",
       "answer": "To transmit and magnify muscle movement onto the recording surface",
       "options": [
-        "To measure the electrical potential of a motor neurone",
-        "To keep the stimulating electrodes sterile",
-        "To calculate the oxygen saturation of the bath"
+        "Measure the electrical potential generated by a motor neurone",
+        "Keep the stimulating electrodes sterile during the experiment",
+        "Calculate oxygen saturation within the physiological bath"
       ],
       "explanation": "A lever transfers small muscle movements to a writing point, making contraction amplitude visible on the moving recording surface."
     },
@@ -1461,8 +1461,8 @@
       "answer": "A period when another action potential is impossible or more difficult to trigger",
       "options": [
         "A period when the cell permanently loses its resting potential",
-        "A period when all ATP production stops",
-        "A period when every ion channel is permanently open"
+        "A period when cellular ATP production stops completely",
+        "A period when every voltage-gated ion channel remains open"
       ],
       "explanation": "During the absolute refractory period another action potential cannot be initiated; during the relative period a stronger-than-usual stimulus may be needed."
     },
@@ -1496,9 +1496,9 @@
       "question": "Why is a calibration curve prepared using several standard concentrations?",
       "answer": "To establish the assay response across a concentration range",
       "options": [
-        "To determine the unknown sample's blood group",
-        "To remove interfering proteins from every sample",
-        "To make the instrument wavelength constant"
+        "To determine the ABO and Rh blood group of an unknown sample",
+        "To remove interfering proteins from every patient sample",
+        "To keep the instrument's selected wavelength unchanged"
       ],
       "explanation": "A series of standards shows how instrument response varies with known concentration and helps identify the range in which unknowns can be estimated reliably."
     }
