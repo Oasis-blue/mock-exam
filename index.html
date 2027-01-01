@@ -203,7 +203,7 @@ function join(){
   <label>Nickname${isNew?' (shown on the leaderboard)':''}<input id="k" maxlength="20" autocomplete="username"></label>
   <label>PIN (4 to 8 digits)<input id="p" type="password" inputmode="numeric" maxlength="8"></label>
   ${isNew?'<p class="mute">Remember your nickname and PIN. You need them on another phone or browser.</p>':''}
-  <button id="go" style="width:100%">${isNew?'Register':'Log in'}</button></div>${CONFIG.dxdrill?'<footer><a href="'+esc(CONFIG.dxdrill)+'" style="color:var(--acc)">Practise more on DxDrill →</a></footer>':''}`;
+  <button id="go" style="width:100%">${isNew?'Register':'Log in'}</button></div>${CONFIG.dxdrill?'<footer><a href="'+esc(CONFIG.dxdrill)+'" style="color:var(--acc)">Practise more on DxDrill →</a></footer>':''}<footer><a href="#admin" style="color:inherit">Organiser</a></footer>`;
   app.onclick=async e=>{
     if(e.target.dataset.m){joinMode=e.target.dataset.m;join()}
     else if(e.target.id==='go'){try{const d=await rpc('mock_join',{p_name:$('#n')?.value||'',p_nick:$('#k').value,p_pin:$('#p').value});token=d.token;store.set('mock_token',token);location.hash='home';route()}
@@ -223,6 +223,7 @@ async function home(){
     return `<div class="card sec ${a?.submitted?'done':''}"><div class="head">${ICONS[k]}<div><h2>${NAMES[k]}</h2><span class="mute">${info[k]}${p.mode!=='together'&&s[k+'_close']&&!a?.submitted?' · closes '+when(end):''}</span></div></div>${a?.submitted?'<b class="good">✓ Submitted</b>':
     early?`<span class="warn">Opens ${when(start)}</span>`:shut?'<span class="bad">Closed</span>':`<button data-s="${k}">${a?'Resume':'Start'}</button>`}</div>`}).join('')+
   `<div class="row"><a class="btn grow" href="#results">My results</a><a class="btn ghost grow" href="#board">Leaderboard</a></div><p><a class="btn ghost" style="width:100%" href="#past">Past exams</a></p>`+(CONFIG.credit?'<footer>'+esc(CONFIG.credit)+'</footer>':'')+(CONFIG.dxdrill?'<footer><a href="'+esc(CONFIG.dxdrill)+'" style="color:var(--acc)">Practise more on DxDrill →</a></footer>':'');
+  app.insertAdjacentHTML('beforeend','<footer><a href="#admin" style="color:inherit">Organiser</a></footer>');
   app.querySelectorAll('[data-s]').forEach(b=>b.onclick=async()=>{
     const k=b.dataset.s;
     if(b.textContent==='Start'&&!await ask('Start '+NAMES[k]+'?',k==='practical'?'Each station is timed and you cannot go back. The clock keeps running if you leave.':'The timer starts now and keeps running if you leave.','Start now'))return;
