@@ -52,7 +52,7 @@ Keep these as independent, on-demand tools initially; link them from the relevan
 - The main `index.html` is approximately 66 KB.
 - The six standalone physiology tools total approximately 64 KB.
 - The repository currently contains static HTML/JS files. No `package.json`, Vite/Next configuration, Wrangler configuration, or GitHub Actions workflow was found in the repository tree.
-- Cloudflare Pages can serve a static site, but the repository alone does not establish whether this repository is currently connected to a Cloudflare Pages project or what its build/output settings are. Verify the Pages project settings before changing deployment structure.
+- Deployment clarification supplied by the project owner: the site is hosted with GitHub Pages; Cloudflare is used for DNS, with the repository's `CNAME` pointing to `mock.alexokoh.com.ng`. Do not introduce Cloudflare Pages or a build pipeline for this redesign. Keep the replacement static-friendly and verify the GitHub Pages publishing source before any production merge.
 
 ## Architecture recommendation
 
@@ -83,8 +83,15 @@ Before replacing the current page, document how progress, remembered flashcards,
 4. Build the new responsive navigation and topic experience on this branch.
 5. Integrate the existing simulators through contextual links.
 6. Test mobile layout, keyboard/accessibility, navigation, scoring, persistence and loading performance.
-7. Verify Cloudflare Pages build/deploy settings and preview deployment.
+7. Verify the GitHub Pages publishing branch/folder and confirm the redesigned page is tested from a safe preview before production merge.
 8. Only merge to the default branch after review and regression checks.
+
+## Current implementation progress
+
+- A detailed source inventory is recorded in `PRACTICAL-PREP-DETAILED-INVENTORY.md`.
+- The 25 Physiology/Biochemistry topic records have been extracted without rewriting their lesson or question text into `practical-prep/data/topics.json` (79 lesson sections and 224 question/answer pairs).
+- A first interactive, static preview exists at `practical-prep-preview/index.html`. It provides Study and Practise views over the extracted topic data, links to the current visual library and existing standalone physiology tools, and keeps the existing flashcard/theme storage keys. The visual atlas, anatomy stations, spotters and mock exam are still linked to the original page; they have not yet been migrated into the preview.
+- The preview is not the production Practical Prep page and has not been published to the live GitHub Pages site.
 
 ## Safety boundary
 
