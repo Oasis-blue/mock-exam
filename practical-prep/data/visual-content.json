@@ -813,9 +813,9 @@
       "items": [
         {
           "name": "Mercury sphygmomanometer",
-          "description": "Manual blood-pressure apparatus. Identify the mercury column, cuff, tubing and inflation bulb.",
+          "description": "Manual mercury-column blood-pressure apparatus used with an inflatable cuff and stethoscope.",
           "images": [
-            "Screenshot_20270101_094637_ChatGPT.jpg"
+            "Screenshot_20270101_094423_ChatGPT.jpg"
           ]
         },
         {
@@ -940,6 +940,13 @@
           "description": "A water-seal spirometer with a floating bell, water tank, hose and volume indicator.",
           "images": [
             "Screenshot_20270101_094438_ChatGPT.jpg"
+          ]
+        },
+        {
+          "name": "Wright respirometer",
+          "description": "A mechanical respirometer used to measure expired air volume per unit time (minute ventilation).",
+          "images": [
+            "Screenshot_20270101_094637_ChatGPT.jpg"
           ]
         }
       ]
