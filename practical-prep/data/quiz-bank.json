@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "description": "Authored multiple-choice questions with plausible same-topic distractors. All answer options are shuffled at runtime.",
+  "questions": [
+    {
+      "id": "PPQ001",
+      "topicIndex": 0,
+      "question": "Which blood component forms the initial platelet plug?",
+      "answer": "Platelets",
+      "options": [
+        "Erythrocytes",
+        "Neutrophils",
+        "Reticulocytes"
+      ],
+      "explanation": "Platelets adhere to damaged endothelium and aggregate to form the primary haemostatic plug. Fibrin later stabilises it."
+    },
+    {
+      "id": "PPQ002",
+      "topicIndex": 0,
+      "question": "A red cell is placed in a hypotonic solution. What is likely to happen?",
+      "answer": "It swells and may haemolyse",
+      "options": [
+        "It shrinks by losing water",
+        "It becomes crenated",
+        "It remains unchanged"
+      ],
+      "explanation": "Water enters the cell by osmosis. Excessive swelling can rupture the membrane and release haemoglobin."
+    },
+    {
+      "id": "PPQ003",
+      "topicIndex": 1,
+      "question": "Which ECG component represents ventricular depolarisation?",
+      "answer": "QRS complex",
+      "options": [
+        "P wave",
+        "T wave",
+        "PR segment"
+      ],
+      "explanation": "The QRS complex represents ventricular depolarisation. The P wave represents atrial depolarisation and the T wave ventricular repolarisation."
+    },
+    {
+      "id": "PPQ004",
+      "topicIndex": 1,
+      "question": "Which Korotkoff phase usually marks diastolic pressure in adults?",
+      "answer": "Phase V: disappearance of sounds",
+      "options": [
+        "Phase I: first tapping sound",
+        "Phase II: softening sounds",
+        "Phase IV: muffling of sounds"
+      ],
+      "explanation": "The first tapping sound marks systolic pressure. Disappearance of sounds (phase V) usually marks diastolic pressure."
+    },
+    {
+      "id": "PPQ005",
+      "topicIndex": 2,
+      "question": "Which protein binds calcium to initiate skeletal-muscle contraction?",
+      "answer": "Troponin C",
+      "options": [
+        "Tropomyosin",
+        "Myosin light-chain kinase",
+        "Actin"
+      ],
+      "explanation": "Calcium binds troponin C, shifting tropomyosin away from myosin-binding sites on actin."
+    },
+    {
+      "id": "PPQ006",
+      "topicIndex": 2,
+      "question": "Which neurotransmitter is released at the skeletal neuromuscular junction?",
+      "answer": "Acetylcholine",
+      "options": [
+        "Noradrenaline",
+        "Dopamine",
+        "Glycine"
+      ],
+      "explanation": "Motor neurones release acetylcholine, which binds nicotinic receptors on the motor end plate and produces an end-plate potential."
+    },
+    {
+      "id": "PPQ007",
+      "topicIndex": 3,
+      "question": "Which receptor detects changes in muscle length during the stretch reflex?",
+      "answer": "Muscle spindle",
+      "options": [
+        "Golgi tendon organ",
+        "Pacinian corpuscle",
+        "Free nerve ending"
+      ],
+      "explanation": "Muscle spindles detect muscle stretch and its rate. Their sensory fibres help activate the stretched muscle."
+    },
+    {
+      "id": "PPQ008",
+      "topicIndex": 3,
+      "question": "Which cranial nerve carries most taste from the anterior two-thirds of the tongue?",
+      "answer": "Facial nerve (VII)",
+      "options": [
+        "Glossopharyngeal nerve (IX)",
+        "Vagus nerve (X)",
+        "Trigeminal nerve (V)"
+      ],
+      "explanation": "Taste from the anterior two-thirds travels mainly with the chorda tympani branch of the facial nerve."
+    },
+    {
+      "id": "PPQ009",
+      "topicIndex": 4,
+      "question": "What does a reagent blank correct for in spectrophotometry?",
+      "answer": "Background absorbance from reagents and instrument",
+      "options": [
+        "The unknown sample concentration",
+        "The cuvette path length",
+        "The reaction incubation temperature"
+      ],
+      "explanation": "A blank contains reagents without analyte. Its reading accounts for background absorbance and allows correction of the sample signal."
+    },
+    {
+      "id": "PPQ010",
+      "topicIndex": 4,
+      "question": "Which bond links amino acids in a polypeptide chain?",
+      "answer": "Peptide bond",
+      "options": [
+        "Glycosidic bond",
+        "Phosphodiester bond",
+        "Hydrogen bond"
+      ],
+      "explanation": "A peptide bond forms between the carboxyl group of one amino acid and the amino group of another, releasing water."
+    },
+    {
+      "id": "PPQ011",
+      "topicIndex": 5,
+      "question": "Which practice best prevents cross-contamination between specimens?",
+      "answer": "Use a fresh sterile applicator for each sample",
+      "options": [
+        "Reuse an applicator after wiping it",
+        "Return unused reagent to its stock bottle",
+        "Place used pipettes beside clean equipment"
+      ],
+      "explanation": "Fresh sterile applicators prevent material from one specimen being transferred to another."
+    },
+    {
+      "id": "PPQ012",
+      "topicIndex": 5,
+      "question": "What should precede a physical examination?",
+      "answer": "Explain the procedure and obtain consent",
+      "options": [
+        "Begin palpation without an introduction",
+        "Record findings before taking a history",
+        "Ask the patient to interpret the findings"
+      ],
+      "explanation": "Explaining the examination and obtaining consent respects autonomy and allows the patient to agree to the procedure."
+    },
+    {
+      "id": "PPQ013",
+      "topicIndex": 6,
+      "question": "What is the main purpose of a student stimulator in a nerve–muscle experiment?",
+      "answer": "Deliver controlled electrical stimuli",
+      "options": [
+        "Measure blood oxygen content",
+        "Magnify the muscle preparation",
+        "Record bath temperature"
+      ],
+      "explanation": "A stimulator delivers electrical pulses with controlled timing and intensity to excite a nerve or muscle preparation."
+    },
+    {
+      "id": "PPQ014",
+      "topicIndex": 6,
+      "question": "What does a kymograph record in a muscle experiment?",
+      "answer": "Movement or contraction against time",
+      "options": [
+        "Electrical resistance of tissue",
+        "Blood group of a sample",
+        "Oxygen saturation of blood"
+      ],
+      "explanation": "A kymograph records a moving trace over time, showing contraction amplitude and timing."
+    },
+    {
+      "id": "PPQ015",
+      "topicIndex": 7,
+      "question": "What may a strongly positive Benedict test produce after heating with reducing sugar?",
+      "answer": "Brick-red precipitate",
+      "options": [
+        "Deep blue solution",
+        "Violet solution",
+        "Emerald-green solution"
+      ],
+      "explanation": "Reducing sugars reduce copper(II) ions to copper(I) oxide. High concentrations can produce a brick-red precipitate."
+    },
+    {
+      "id": "PPQ016",
+      "topicIndex": 7,
+      "question": "What does a positive Biuret test indicate?",
+      "answer": "Peptide bonds in proteins or polypeptides",
+      "options": [
+        "A reducing sugar",
+        "A free aldehyde group",
+        "Starch granules"
+      ],
+      "explanation": "Copper ions form a violet complex with peptide bonds in alkaline solution. The test detects proteins and longer peptides."
+    },
+    {
+      "id": "PPQ017",
+      "topicIndex": 8,
+      "question": "Which substance is normally absent from healthy adult urine in significant amounts?",
+      "answer": "Glucose",
+      "options": [
+        "Urea",
+        "Creatinine",
+        "Uric acid"
+      ],
+      "explanation": "Filtered glucose is normally almost completely reabsorbed in the proximal tubule. Glycosuria occurs when this capacity is exceeded or tubular function is impaired."
+    },
+    {
+      "id": "PPQ018",
+      "topicIndex": 8,
+      "question": "Which nitrogenous waste is formed mainly from amino-acid breakdown in humans?",
+      "answer": "Urea",
+      "options": [
+        "Bilirubin",
+        "Creatine phosphate",
+        "Lactate"
+      ],
+      "explanation": "Ammonia from amino-acid metabolism is converted to urea in the liver through the urea cycle."
+    },
+    {
+      "id": "PPQ019",
+      "topicIndex": 9,
+      "question": "In a glucose oxidase–peroxidase assay, which intermediate helps generate the coloured product?",
+      "answer": "Hydrogen peroxide",
+      "options": [
+        "Carbon dioxide",
+        "Urea",
+        "Oxyhaemoglobin"
+      ],
+      "explanation": "Glucose oxidase generates hydrogen peroxide. Peroxidase uses it to produce a coloured compound proportional to glucose concentration."
+    },
+    {
+      "id": "PPQ020",
+      "topicIndex": 9,
+      "question": "Test absorbance is half the standard absorbance under identical conditions. What is the test concentration?",
+      "answer": "Half the standard concentration",
+      "options": [
+        "Equal to the standard concentration",
+        "Twice the standard concentration",
+        "Four times the standard concentration"
+      ],
+      "explanation": "Under Beer–Lambert conditions, absorbance is proportional to concentration, so half the absorbance indicates half the concentration."
+    },
+    {
+      "id": "PPQ021",
+      "topicIndex": 10,
+      "question": "Beer–Lambert absorbance is proportional to which pair when other conditions are fixed?",
+      "answer": "Concentration and path length",
+      "options": [
+        "Wavelength and temperature",
+        "Transmittance and cuvette width",
+        "Molecular mass and solution volume"
+      ],
+      "explanation": "The relationship A = εlc shows absorbance is proportional to concentration and optical path length."
+    },
+    {
+      "id": "PPQ022",
+      "topicIndex": 10,
+      "question": "What is the usual shape of absorbance plotted against concentration within the linear range?",
+      "answer": "A straight line",
+      "options": [
+        "A horizontal line",
+        "A circular curve",
+        "A vertical line"
+      ],
+      "explanation": "Within the linear range, absorbance increases in direct proportion to concentration."
+    },
+    {
+      "id": "PPQ023",
+      "topicIndex": 11,
+      "question": "Which amino acid contains sulphur in a side-chain sulphydryl group?",
+      "answer": "Cysteine",
+      "options": [
+        "Glycine",
+        "Alanine",
+        "Phenylalanine"
+      ],
+      "explanation": "Cysteine contains a sulphydryl group. Under suitable test conditions, sulphur can form dark lead sulphide with lead ions."
+    },
+    {
+      "id": "PPQ024",
+      "topicIndex": 11,
+      "question": "Which test detects aromatic amino acids through nitration of aromatic rings?",
+      "answer": "Xanthoproteic test",
+      "options": [
+        "Biuret test",
+        "Benedict test",
+        "Molisch test"
+      ],
+      "explanation": "Concentrated nitric acid nitrates aromatic rings, producing yellow colour that may deepen to orange in alkaline conditions."
+    },
+    {
+      "id": "PPQ025",
+      "topicIndex": 12,
+      "question": "How is pulse pressure calculated?",
+      "answer": "Systolic pressure minus diastolic pressure",
+      "options": [
+        "Diastolic pressure minus systolic pressure",
+        "Mean pressure divided by heart rate",
+        "Systolic pressure plus diastolic pressure"
+      ],
+      "explanation": "Pulse pressure is the difference between systolic and diastolic arterial pressure. A reading of 120/80 mmHg gives 40 mmHg."
+    },
+    {
+      "id": "PPQ026",
+      "topicIndex": 12,
+      "question": "Which event produces the first heart sound (S1)?",
+      "answer": "Closure of mitral and tricuspid valves",
+      "options": [
+        "Closure of aortic and pulmonary valves",
+        "Opening of semilunar valves",
+        "Rapid ventricular filling"
+      ],
+      "explanation": "S1 is produced mainly by closure and tensing of the atrioventricular valves at the beginning of ventricular systole."
+    },
+    {
+      "id": "PPQ027",
+      "topicIndex": 13,
+      "question": "Which spirometric finding is characteristic of obstructive lung disease?",
+      "answer": "Reduced FEV1/FVC ratio",
+      "options": [
+        "Increased FEV1/FVC ratio",
+        "Normal ratio with increased FEV1",
+        "Increased residual volume with no ratio change in every case"
+      ],
+      "explanation": "Airway narrowing reduces the volume forcibly expired in the first second more than total forced vital capacity, lowering the ratio."
+    },
+    {
+      "id": "PPQ028",
+      "topicIndex": 13,
+      "question": "Which lung volume cannot be measured directly by simple spirometry?",
+      "answer": "Residual volume",
+      "options": [
+        "Tidal volume",
+        "Inspiratory reserve volume",
+        "Expiratory reserve volume"
+      ],
+      "explanation": "Residual volume remains after maximal expiration and cannot be exhaled into a spirometer."
+    },
+    {
+      "id": "PPQ029",
+      "topicIndex": 14,
+      "question": "Where does most filtered water reabsorption occur in the nephron?",
+      "answer": "Proximal convoluted tubule",
+      "options": [
+        "Collecting duct",
+        "Distal convoluted tubule",
+        "Thin ascending limb"
+      ],
+      "explanation": "The proximal convoluted tubule reabsorbs the largest fraction of filtered water and solutes, largely iso-osmotically."
+    },
+    {
+      "id": "PPQ030",
+      "topicIndex": 14,
+      "question": "Which hormone increases collecting-duct water permeability through aquaporin-2?",
+      "answer": "Antidiuretic hormone (vasopressin)",
+      "options": [
+        "Aldosterone",
+        "Atrial natriuretic peptide",
+        "Parathyroid hormone"
+      ],
+      "explanation": "Antidiuretic hormone acts on V2 receptors and promotes aquaporin-2 insertion in collecting-duct principal cells."
+    },
+    {
+      "id": "PPQ031",
+      "topicIndex": 15,
+      "question": "Which ion binds troponin to expose actin's myosin-binding sites?",
+      "answer": "Calcium",
+      "options": [
+        "Sodium",
+        "Chloride",
+        "Potassium"
+      ],
+      "explanation": "Calcium binds troponin C, moving tropomyosin and allowing actin–myosin cross-bridge formation."
+    },
+    {
+      "id": "PPQ032",
+      "topicIndex": 15,
+      "question": "Which phase follows the latent period in a single skeletal-muscle twitch?",
+      "answer": "Contraction phase",
+      "options": [
+        "Relaxation phase",
+        "Summation phase",
+        "Fatigue phase"
+      ],
+      "explanation": "Cross-bridge cycling generates tension during contraction. Relaxation follows as calcium is pumped back into the sarcoplasmic reticulum."
+    },
+    {
+      "id": "PPQ033",
+      "topicIndex": 16,
+      "question": "Which reflex is elicited by tapping a tendon to briefly stretch its muscle?",
+      "answer": "Stretch (myotatic) reflex",
+      "options": [
+        "Withdrawal reflex",
+        "Crossed extensor reflex",
+        "Golgi tendon reflex"
+      ],
+      "explanation": "The tendon tap activates muscle spindles. Their Ia afferents excite alpha motor neurones supplying the same muscle."
+    },
+    {
+      "id": "PPQ034",
+      "topicIndex": 16,
+      "question": "What characterises an extensor plantar response in an adult?",
+      "answer": "Upward great-toe movement with toe fanning",
+      "options": [
+        "Downward flexion of all toes",
+        "Knee flexion with ankle clonus",
+        "Loss of sensation over the sole"
+      ],
+      "explanation": "An extensor plantar response (Babinski sign) can indicate corticospinal tract dysfunction in an adult."
+    },
+    {
+      "id": "PPQ035",
+      "topicIndex": 17,
+      "question": "Which chart screens for common red–green colour vision deficiency?",
+      "answer": "Ishihara plates",
+      "options": [
+        "Snellen chart",
+        "Amsler grid",
+        "Jaeger near-vision chart"
+      ],
+      "explanation": "Ishihara pseudoisochromatic plates use coloured-dot patterns to screen for common red–green deficiencies."
+    },
+    {
+      "id": "PPQ036",
+      "topicIndex": 17,
+      "question": "What does Rinne's test compare?",
+      "answer": "Air conduction with bone conduction",
+      "options": [
+        "Right-ear hearing with left-ear hearing",
+        "High-frequency with low-frequency hearing",
+        "Speech recognition with sound localisation"
+      ],
+      "explanation": "Rinne's test compares air and bone conduction using a tuning fork. Normally, air conduction is heard longer."
+    },
+    {
+      "id": "PPQ037",
+      "topicIndex": 18,
+      "question": "Which reagent is commonly used in the Biuret method for total protein estimation?",
+      "answer": "Alkaline copper sulphate reagent",
+      "options": [
+        "Sodium nitroprusside reagent",
+        "Benedict copper citrate reagent",
+        "Ninhydrin reagent"
+      ],
+      "explanation": "Copper(II) ions form a violet complex with peptide bonds in alkaline conditions; absorbance estimates total protein."
+    },
+    {
+      "id": "PPQ038",
+      "topicIndex": 18,
+      "question": "Why is a standard solution included in a colorimetric assay?",
+      "answer": "To relate signal to a known concentration",
+      "options": [
+        "To remove analyte from the test sample",
+        "To make every sample absorb no light",
+        "To replace the blank in every method"
+      ],
+      "explanation": "A standard has a known concentration. Comparing its absorbance with the test estimates the unknown when response is proportional."
+    },
+    {
+      "id": "PPQ039",
+      "topicIndex": 19,
+      "question": "What commonly increases minute ventilation during exercise?",
+      "answer": "Breathing rate and tidal volume can both rise",
+      "options": [
+        "Only residual volume increases",
+        "Tidal volume always falls",
+        "Alveolar ventilation stops changing"
+      ],
+      "explanation": "During exercise, breathing frequency and tidal volume rise to match oxygen uptake and carbon-dioxide production."
+    },
+    {
+      "id": "PPQ040",
+      "topicIndex": 19,
+      "question": "What does peak expiratory flow measure?",
+      "answer": "Maximum speed of forced expiration",
+      "options": [
+        "Total volume remaining after expiration",
+        "Oxygen diffusion across the alveolus",
+        "Volume inhaled in one quiet breath"
+      ],
+      "explanation": "Peak expiratory flow is the highest flow during forceful expiration. It is effort-dependent and can monitor variable airflow limitation."
+    },
+    {
+      "id": "PPQ041",
+      "topicIndex": 20,
+      "question": "Which hormone is detected by most routine pregnancy tests?",
+      "answer": "Human chorionic gonadotropin (hCG)",
+      "options": [
+        "Progesterone",
+        "Oestrogen",
+        "Follicle-stimulating hormone"
+      ],
+      "explanation": "Trophoblastic tissue produces hCG after implantation. Urine and serum tests detect it using immunoassays."
+    },
+    {
+      "id": "PPQ042",
+      "topicIndex": 20,
+      "question": "What normally happens to semen after initial coagulation following ejaculation?",
+      "answer": "It becomes more fluid through liquefaction",
+      "options": [
+        "It remains a firm gel indefinitely",
+        "It loses all sperm cells",
+        "Its pH rises above 10"
+      ],
+      "explanation": "Enzymes, largely from the prostate, liquefy initially coagulated semen within a relatively short period."
+    },
+    {
+      "id": "PPQ043",
+      "topicIndex": 21,
+      "question": "A blood film shows a bilobed nucleus and large orange-red granules. Which cell is it?",
+      "answer": "Eosinophil",
+      "options": [
+        "Neutrophil",
+        "Lymphocyte",
+        "Monocyte"
+      ],
+      "explanation": "Eosinophils have a bilobed nucleus and prominent orange-red granules and participate in parasite defence and allergic inflammation."
+    },
+    {
+      "id": "PPQ044",
+      "topicIndex": 21,
+      "question": "Which feature best identifies a typical small lymphocyte on a blood film?",
+      "answer": "Large round nucleus with a thin cytoplasmic rim",
+      "options": [
+        "Multilobed nucleus with fine granules",
+        "Bilobed nucleus with orange granules",
+        "Kidney-shaped nucleus with abundant grey cytoplasm"
+      ],
+      "explanation": "A small lymphocyte has a dense round nucleus occupying most of the cell, with only a narrow rim of cytoplasm."
+    },
+    {
+      "id": "PPQ045",
+      "topicIndex": 22,
+      "question": "Which white cell is a major phagocyte in acute bacterial infection?",
+      "answer": "Neutrophil",
+      "options": [
+        "Basophil",
+        "Eosinophil",
+        "Small lymphocyte"
+      ],
+      "explanation": "Neutrophils are rapidly recruited innate immune cells and major phagocytes in acute bacterial infections."
+    },
+    {
+      "id": "PPQ046",
+      "topicIndex": 22,
+      "question": "Which plasma protein is converted into fibrin during coagulation?",
+      "answer": "Fibrinogen",
+      "options": [
+        "Albumin",
+        "Transferrin",
+        "Immunoglobulin G"
+      ],
+      "explanation": "Thrombin cleaves fibrinogen to form fibrin, which polymerises and is cross-linked to stabilise the clot."
+    },
+    {
+      "id": "PPQ047",
+      "topicIndex": 23,
+      "question": "What does a kymograph record in a muscle practical?",
+      "answer": "A mechanical trace over time",
+      "options": [
+        "Electrical activity of the cerebral cortex",
+        "Glucose concentration in plasma",
+        "Arterial oxygen saturation"
+      ],
+      "explanation": "A kymograph provides a time-based mechanical record of movement or tension changes."
+    },
+    {
+      "id": "PPQ048",
+      "topicIndex": 23,
+      "question": "Why is a frog nerve–muscle preparation kept moist during an experiment?",
+      "answer": "To prevent drying and preserve tissue responsiveness",
+      "options": [
+        "To increase blood glucose in the specimen",
+        "To stop all electrical excitability",
+        "To convert skeletal muscle into smooth muscle"
+      ],
+      "explanation": "An appropriate physiological solution maintains ionic conditions and prevents desiccation, helping preserve tissue viability."
+    },
+    {
+      "id": "PPQ049",
+      "topicIndex": 24,
+      "question": "What may a positive Molisch test for carbohydrates produce?",
+      "answer": "A violet ring at the interface",
+      "options": [
+        "A brick-red precipitate throughout",
+        "A blue-black solution",
+        "A persistent green fluorescence"
+      ],
+      "explanation": "Acid dehydrates carbohydrates to furfural derivatives, which react with alpha-naphthol to form a violet ring."
+    },
+    {
+      "id": "PPQ050",
+      "topicIndex": 24,
+      "question": "Which test is commonly used to detect ketone bodies in urine?",
+      "answer": "Nitroprusside reaction",
+      "options": [
+        "Biuret reaction",
+        "Xanthoproteic reaction",
+        "Millon's reaction"
+      ],
+      "explanation": "The nitroprusside reaction detects acetoacetate and, in some formulations, acetone by producing a purple colour. It does not reliably detect beta-hydroxybutyrate."
+    }
+  ]
+}
