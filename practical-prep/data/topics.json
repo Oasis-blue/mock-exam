@@ -52,12 +52,12 @@
           "Hayem's fluid or Gower's fluid, diluting the blood 200 times. Men have more red cells because the hormone testosterone increases red cell production, and women lose blood during menstruation."
         ],
         [
-          "Red cells clump with anti-A and anti-Rh, but not with anti-B. What is the blood group?",
+          "Red cells clump with anti-A and anti-Rh (Rhesus factor) (Rhesus blood group factor), but not with anti-B. What is the blood group?",
           "A positive. Clumping shows that an antigen is present: the A antigen and the Rhesus antigen are there, and the B antigen is not."
         ],
         [
           "State Landsteiner's law. What antigens and antibodies are in blood group AB?",
-          "The law: if an antigen is on the red cells, the matching antibody is absent from the plasma, and if the antigen is absent, the antibody is present. The second part is true for the ABO system. Group AB has both A and B antigens, and no anti-A or anti-B antibodies."
+          "The law: if an antigen is on the red cells, the matching antibody is absent from the plasma, and if the antigen is absent, the antibody is present. The second part is true for the ABO (ABO blood group system (A, B and O)) system. Group AB has both A and B antigens, and no anti-A or anti-B antibodies."
         ],
         [
           "What is Leishman stain made of?",
@@ -131,7 +131,7 @@
         ],
         [
           "Blood grouping",
-          "What it is for\nTo match blood before a transfusion, and to check the Rhesus (Rh) type in pregnancy.\n\nWhat you need\nA white tile or slide, three antisera (anti-A, anti-B and anti-D, each a liquid containing one antibody) and separate stirrers.\n\nSteps\n1. Put three separate drops of blood on the tile.\n2. Add one antiserum to each drop.\n3. Mix each with its own stirrer and look for clumps.\n\nReading the result\nClumping with anti-A means the A antigen is present.\nClumping with anti-B means the B antigen is present.\nClumping with both means group AB.\nNo clumping with anti-A or anti-B means group O.\nClumping with anti-D means Rhesus positive; no clumping means Rhesus negative.\n\nWhy it works\nAn antigen is a marker on the surface of the red cell. An antibody that matches it sticks the cells together. So clumping shows which markers are there.\n\nMistakes to avoid\nNever use one stirrer for two drops. It carries antiserum across and can cause false clumping.",
+          "What it is for\nTo match blood before a transfusion, and to check the Rhesus (Rh (Rhesus factor) (Rhesus blood group factor)) type in pregnancy.\n\nWhat you need\nA white tile or slide, three antisera (anti-A, anti-B and anti-D, each a liquid containing one antibody) and separate stirrers.\n\nSteps\n1. Put three separate drops of blood on the tile.\n2. Add one antiserum to each drop.\n3. Mix each with its own stirrer and look for clumps.\n\nReading the result\nClumping with anti-A means the A antigen is present.\nClumping with anti-B means the B antigen is present.\nClumping with both means group AB.\nNo clumping with anti-A or anti-B means group O.\nClumping with anti-D means Rhesus positive; no clumping means Rhesus negative.\n\nWhy it works\nAn antigen is a marker on the surface of the red cell. An antibody that matches it sticks the cells together. So clumping shows which markers are there.\n\nMistakes to avoid\nNever use one stirrer for two drops. It carries antiserum across and can cause false clumping.",
           null
         ],
         [
@@ -144,11 +144,11 @@
     },
     {
       "n": "Heart, lungs and urine",
-      "i": "Learn how to measure blood pressure, understand an ECG, test breathing, and follow the stages of one heartbeat. Urine formation is covered in the Urine and body fluids topic.",
+      "i": "Learn how to measure blood pressure, understand an ECG (electrocardiogram), test breathing, and follow the stages of one heartbeat. Urine formation is covered in the Urine and body fluids topic.",
       "q": [
         [
-          "How do you check an electrocardiogram machine before use, and what do the PR and R-R intervals tell you?",
-          "1 mV = 10 mm, speed 25 mm/s. PR 0.12-0.20 s. R-R gives heart rate and regularity."
+          "How do you check an electrocardiogram machine before use, and what do the PR (PR interval (time from the start of the P wave to the start of the QRS complex) (time from the start of the P wave to the start of the QRS complex (electrical activation of the ventricles)), the time from the start of the P wave to the start of the QRS complex) and R-R (interval between successive R waves on an electrocardiogram) intervals tell you?",
+          "1 mV = 10 mm, speed 25 mm/s. PR (PR interval (time from the start of the P wave to the start of the QRS complex) (time from the start of the P wave to the start of the QRS complex (electrical activation of the ventricles)), the time from the start of the P wave to the start of the QRS complex) 0.12-0.20 s. R-R (interval between successive R waves on an electrocardiogram) gives heart rate and regularity."
         ],
         [
           "When measuring blood pressure, which sounds mark the systolic and diastolic readings?",
@@ -156,7 +156,7 @@
         ],
         [
           "Why is lead II used to study the heart's rhythm?",
-          "It lies near the heart's axis, so P waves and QRS are clearest."
+          "It lies near the heart's axis, so P waves and QRS (QRS complex (electrical activation of the ventricles), the electrical activation of the ventricles) are clearest."
         ],
         [
           "Name five places where you can feel a pulse.",
@@ -175,15 +175,15 @@
           "Rate, rhythm, volume, character, vessel wall, radio-radial or radio-femoral delay."
         ],
         [
-          "What affects peak expiratory flow rate? A patient blows 250 L/min when 500 is expected: how severe is this?",
-          "Expected peak flow = 500 L/min; measured peak flow = 250 L/min.\n\nPercentage of expected = (measured ÷ expected) × 100\n= (250 ÷ 500) × 100\n= 50%.\n\nThis is 50% of the expected value. Severity categories vary between guidelines, so use the classification specified by your course or clinical protocol rather than assuming one universal scale."
+          "What affects peak expiratory flow rate? A patient blows 250 L/min (litres per minute) when 500 is expected: how severe is this?",
+          "Expected peak flow = 500 L/min (litres per minute); measured peak flow = 250 L/min.\n\nPercentage of expected = (measured ÷ expected) × 100\n= (250 ÷ 500) × 100\n= 50%.\n\nThis is 50% of the expected value. Severity categories vary between guidelines, so use the classification specified by your course or clinical protocol rather than assuming one universal scale."
         ],
         [
           "What precautions do you take when using a peak flow meter?",
           "Stand, zero the pointer, tight lip seal, keep fingers off the scale; best of three."
         ],
         [
-          "Which lung volume can a simple spirometer not measure, and what is the FEV1/FVC ratio in obstructive and restrictive disease?",
+          "Which lung volume can a simple spirometer not measure, and what is the FEV1 (forced expiratory volume in one second)/FVC (forced vital capacity) ratio in obstructive and restrictive disease?",
           "Residual volume. Obstructive: below 70%. Restrictive: 70% or above (normal or raised)."
         ],
         [
@@ -196,7 +196,7 @@
         ],
         [
           "What physical features of urine do you examine, and what does protein in urine suggest?",
-          "Colour, clarity, odour, volume, specific gravity (SG). Protein suggests kidney (glomerular) disease."
+          "Colour, clarity, odour, volume, specific gravity (SG (specific gravity (density compared with water))). Protein suggests kidney (glomerular) disease."
         ],
         [
           "What is the formula for the specific gravity of urine?",
@@ -206,19 +206,19 @@
       "l": [
         [
           "Blood pressure",
-          "## What you are measuring\nBlood pressure has two numbers. Systolic is the pressure when the ventricles squeeze blood out. Diastolic is the pressure while the heart relaxes and fills.\n## Korotkoff sounds (what you hear)\nAs the cuff slowly deflates, blood starts forcing its way through the compressed artery and makes tapping sounds. The FIRST tapping sound (Korotkoff phase I) is the systolic pressure. When the sounds disappear (phase V) is the diastolic pressure in most adults.\n## Steps\n1. Let the person rest, seated, with the arm supported at heart level.\n2. Wrap the correct cuff size around the upper arm.\n3. Place the stethoscope over the brachial artery, just below the cuff.\n4. Inflate the cuff until the pulse/sound is no longer heard, then a little higher.\n5. Deflate slowly. Note the pressure at the first tapping sound and when the sounds disappear.\n## Example\nIf the first sound is heard at 120 mmHg and the sounds disappear at 80 mmHg, record 120/80 mmHg. Pulse pressure = 120 − 80 = 40 mmHg. Mean arterial pressure is approximately 80 + (40 ÷ 3) = 93 mmHg."
+          "## What you are measuring\nBlood pressure has two numbers. Systolic is the pressure when the ventricles squeeze blood out. Diastolic is the pressure while the heart relaxes and fills.\n## Korotkoff sounds (what you hear)\nAs the cuff slowly deflates, blood starts forcing its way through the compressed artery and makes tapping sounds. The FIRST tapping sound (Korotkoff phase I) is the systolic pressure. When the sounds disappear (phase V) is the diastolic pressure in most adults.\n## Steps\n1. Let the person rest, seated, with the arm supported at heart level.\n2. Wrap the correct cuff size around the upper arm.\n3. Place the stethoscope over the brachial artery, just below the cuff.\n4. Inflate the cuff until the pulse/sound is no longer heard, then a little higher.\n5. Deflate slowly. Note the pressure at the first tapping sound and when the sounds disappear.\n## Example\nIf the first sound is heard at 120 mmHg (millimetres of mercury (a pressure unit)) and the sounds disappear at 80 mmHg, record 120/80 mmHg. Pulse pressure = 120 − 80 = 40 mmHg. Mean arterial pressure is approximately 80 + (40 ÷ 3) = 93 mmHg."
         ],
         [
-          "Reading an ECG",
-          "## What an ECG records\nAn electrocardiogram (ECG) is a tracing of the heart's electrical activity. It does not directly record the pumping force or blood flow. Electrical signals happen first and trigger the muscle contraction.\n\n## The three main waves\n- **P wave:** the atria are electrically activated (atrial depolarisation). This is followed by atrial contraction.\n- **QRS complex:** the ventricles are electrically activated (ventricular depolarisation). This is followed by ventricular contraction. Atrial recovery occurs at about the same time and is hidden by this larger complex.\n- **T wave:** the ventricles recover electrically (ventricular repolarisation) as they prepare for the next beat.\n\n## Intervals and segments\nThe **PR interval** runs from the start of the P wave to the start of the QRS complex. It represents the time taken for the impulse to travel from the atria through the AV node and into the ventricular conduction system; a typical adult value is 0.12–0.20 seconds.\nAn **interval** includes one or more waves; a **segment** is the portion between waves.\n\n## Heart rate from the trace\nAt the standard paper speed of 25 mm/s:\n- If the rhythm is regular, heart rate = 300 divided by the number of large squares between successive R waves.\n- Alternatively, heart rate = 1,500 divided by the number of small squares between successive R waves.\nThese quick methods are not reliable for an irregular rhythm; use a longer strip and count the QRS complexes.\n\n## Before recording\nThe usual calibration is 10 mm = 1 mV and paper speed 25 mm/s. Attach electrodes to clean, dry skin, ask the person to relax and keep still, and check that the trace is not affected by movement or poor electrode contact.\n\n## How to read it systematically\nCheck the rate, rhythm, P waves, PR interval, QRS width and shape, ST segment and T waves. Compare the tracing with the person's symptoms and clinical context; a single feature should not be interpreted in isolation.\n\nIn plain language\nThink of the ECG as the heart's electrical timetable: P is the atria switching on, QRS is the ventricles switching on, and T is the ventricles resetting. The squeeze follows the electrical signal; the ECG records the signal, not the squeeze itself."
+          "Reading an ECG (electrocardiogram)",
+          "## What an ECG (electrocardiogram) records\nAn electrocardiogram (ECG) is a tracing of the heart's electrical activity. It does not directly record the pumping force or blood flow. Electrical signals happen first and trigger the muscle contraction.\n\n## The three main waves\n- **P wave:** the atria are electrically activated (atrial depolarisation). This is followed by atrial contraction.\n- **QRS complex (electrical activation of the ventricles):** the ventricles are electrically activated (ventricular depolarisation). This is followed by ventricular contraction. Atrial recovery occurs at about the same time and is hidden by this larger complex.\n- **T wave:** the ventricles recover electrically (ventricular repolarisation) as they prepare for the next beat.\n\n## Intervals and segments\nThe **PR interval (time from the start of the P wave to the start of the QRS complex)** runs from the start of the P wave to the start of the QRS complex. It represents the time taken for the impulse to travel from the atria through the AV (atrioventricular) (atrioventricular) node and into the ventricular conduction system; a typical adult value is 0.12–0.20 seconds.\nAn **interval** includes one or more waves; a **segment** is the portion between waves.\n\n## Heart rate from the trace\nAt the standard paper speed of 25 mm/s:\n- If the rhythm is regular, heart rate = 300 divided by the number of large squares between successive R waves.\n- Alternatively, heart rate = 1,500 divided by the number of small squares between successive R waves.\nThese quick methods are not reliable for an irregular rhythm; use a longer strip and count the QRS complexes.\n\n## Before recording\nThe usual calibration is 10 mm = 1 mV and paper speed 25 mm/s. Attach electrodes to clean, dry skin, ask the person to relax and keep still, and check that the trace is not affected by movement or poor electrode contact.\n\n## How to read it systematically\nCheck the rate, rhythm, P waves, PR interval, QRS width and shape, ST (ST segment on an electrocardiogram, between the QRS complex and T wave) segment and T waves. Compare the tracing with the person's symptoms and clinical context; a single feature should not be interpreted in isolation.\n\nIn plain language\nThink of the ECG as the heart's electrical timetable: P is the atria switching on, QRS is the ventricles switching on, and T is the ventricles resetting. The squeeze follows the electrical signal; the ECG records the signal, not the squeeze itself."
         ],
         [
           "Obstruction or restriction",
-          "## What the test shows\nA peak flow meter measures peak expiratory flow: how fast air can be blown out after taking the deepest breath possible. It is not the same as FEV₁ or FVC.\n## Steps\n1. Stand upright and set the pointer to zero.\n2. Breathe in as deeply as possible.\n3. Seal your lips around the mouthpiece.\n4. Blow out once, as hard and fast as possible.\n5. Repeat three times and record the highest reliable reading.\n## What affects the reading\nAge, sex, height, effort, technique and the person's airway narrowing."
+          "## What the test shows\nA peak flow meter measures peak expiratory flow: how fast air can be blown out after taking the deepest breath possible. It is not the same as FEV₁ or FVC (forced vital capacity).\n## Steps\n1. Stand upright and set the pointer to zero.\n2. Breathe in as deeply as possible.\n3. Seal your lips around the mouthpiece.\n4. Blow out once, as hard and fast as possible.\n5. Repeat three times and record the highest reliable reading.\n## What affects the reading\nAge, sex, height, effort, technique and the person's airway narrowing."
         ],
         [
           "Phases of the cardiac cycle",
-          "## What is one cardiac cycle?\nOne cardiac cycle is one complete heartbeat: the atria and ventricles contract and relax in a coordinated sequence. At a heart rate of about 75 beats per minute, one cycle lasts roughly 0.8 seconds.\n## The three main phases\n1. **Atrial systole (about 0.1 s):** the atria contract and push the remaining blood into the relaxed ventricles. The atrioventricular valves (mitral and tricuspid) are open; the aortic and pulmonary valves are closed.\n2. **Ventricular systole (about 0.3 s):** the ventricles contract. At first all valves are briefly closed while pressure rises (isovolumetric contraction). When ventricular pressure exceeds the pressure in the aorta and pulmonary artery, the semilunar valves open and blood is ejected. The AV valves remain closed.\n3. **Complete cardiac diastole (about 0.4 s):** the atria and ventricles relax. At first all valves are briefly closed while the ventricles relax (isovolumetric relaxation). When ventricular pressure falls below atrial pressure, the AV valves open and the ventricles fill.\n## How to remember it\nAtria top up the ventricles → ventricles pump blood out → all chambers relax and refill. The phases overlap in a continuous cycle; the durations change when the heart rate changes."
+          "## What is one cardiac cycle?\nOne cardiac cycle is one complete heartbeat: the atria and ventricles contract and relax in a coordinated sequence. At a heart rate of about 75 beats per minute, one cycle lasts roughly 0.8 seconds.\n## The three main phases\n1. **Atrial systole (about 0.1 s):** the atria contract and push the remaining blood into the relaxed ventricles. The atrioventricular valves (mitral and tricuspid) are open; the aortic and pulmonary valves are closed.\n2. **Ventricular systole (about 0.3 s):** the ventricles contract. At first all valves are briefly closed while pressure rises (isovolumetric contraction). When ventricular pressure exceeds the pressure in the aorta and pulmonary artery, the semilunar valves open and blood is ejected. The AV (atrioventricular) (atrioventricular) valves remain closed.\n3. **Complete cardiac diastole (about 0.4 s):** the atria and ventricles relax. At first all valves are briefly closed while the ventricles relax (isovolumetric relaxation). When ventricular pressure falls below atrial pressure, the AV valves open and the ventricles fill.\n## How to remember it\nAtria top up the ventricles → ventricles pump blood out → all chambers relax and refill. The phases overlap in a continuous cycle; the durations change when the heart rate changes."
         ]
       ],
       "g": "Physiology"
@@ -241,7 +241,7 @@
         ],
         [
           "What do acetylcholine and adrenaline do to the smooth muscle of the gut, and through which receptors?",
-          "acetylcholine (ACh): muscarinic M3, contraction. Adrenaline: alpha and beta, relaxation."
+          "acetylcholine (ACh): muscarinic M3 (muscarinic type 3 receptor), contraction. Adrenaline: alpha and beta, relaxation."
         ],
         [
           "Do acetylcholine, adrenaline, calcium chloride and histamine strengthen or weaken the heartbeat?",
@@ -338,8 +338,8 @@
       "i": "Beer-Lambert: absorbance is proportional to concentration, so Ctest = (ODtest / ODstd) x Cstd.",
       "q": [
         [
-          "A glucose test reads 0.011 and the 1 mg/ml standard reads 0.031. What is the glucose concentration in mg/ml, mg/dL, mg/L and mmol/L?",
-          "Step 1: Find the concentration in the test sample.\n\nCtest = (ODtest ÷ ODstd) × Cstd\n= (0.011 ÷ 0.031) × 1 mg/mL\n= 0.3548 mg/mL, which rounds to 0.355 mg/mL.\n\nWhat the symbols mean:\n- Ctest = concentration of glucose in the unknown test sample.\n- ODtest = optical density (absorbance) of the test sample. It measures how much light the coloured sample absorbs.\n- ODstd = optical density (absorbance) of the standard sample, whose concentration is known.\n- Cstd = concentration of the standard sample, here 1 mg/mL.\n\nStep 2: Convert to mg/dL.\n1 dL = 100 mL, so 0.3548 mg/mL × 100 = 35.48 mg/dL, or 35.5 mg/dL.\n\nStep 3: Convert to mg/L.\n1 L = 1,000 mL, so 0.3548 mg/mL × 1,000 = 354.8 mg/L, or 355 mg/L.\n\nStep 4: Convert to mmol/L.\nThe molar mass of glucose is about 180.16 mg per mmol. Therefore, 354.8 mg/L ÷ 180.16 mg/mmol = 1.97 mmol/L.\n\nFinal answers: 0.355 mg/mL; 35.5 mg/dL; 355 mg/L; 1.97 mmol/L."
+          "A glucose test reads 0.011 and the 1 mg/ml standard reads 0.031. What is the glucose concentration in mg/ml, mg/dL (milligrams per decilitre), mg/L and mmol/L (millimoles per litre)?",
+          "Step 1: Find the concentration in the test sample.\n\nCtest = (ODtest ÷ ODstd) × Cstd\n= (0.011 ÷ 0.031) × 1 mg/mL\n= 0.3548 mg/mL, which rounds to 0.355 mg/mL.\n\nWhat the symbols mean:\n- Ctest = concentration of glucose in the unknown test sample.\n- ODtest = optical density (absorbance) of the test sample. It measures how much light the coloured sample absorbs.\n- ODstd = optical density (absorbance) of the standard sample, whose concentration is known.\n- Cstd = concentration of the standard sample, here 1 mg/mL.\n\nStep 2: Convert to mg/dL (milligrams per decilitre).\n1 dL = 100 mL, so 0.3548 mg/mL × 100 = 35.48 mg/dL, or 35.5 mg/dL.\n\nStep 3: Convert to mg/L.\n1 L = 1,000 mL, so 0.3548 mg/mL × 1,000 = 354.8 mg/L, or 355 mg/L.\n\nStep 4: Convert to mmol/L (millimoles per litre).\nThe molar mass of glucose is about 180.16 mg per mmol. Therefore, 354.8 mg/L ÷ 180.16 mg/mmol = 1.97 mmol/L.\n\nFinal answers: 0.355 mg/mL; 35.5 mg/dL; 355 mg/L; 1.97 mmol/L."
         ],
         [
           "Why does Biuret reagent turn purple with protein but not with a single amino acid?",
@@ -347,23 +347,23 @@
         ],
         [
           "What is the Henderson-Hasselbalch equation?",
-          "pH = pKa + log([base]/[acid])."
+          "pH (measure of how acidic or alkaline a solution is) = pKa (negative logarithm of the acid dissociation constant) + log([base]/[acid])."
         ],
         [
           "How do you work out that glucose concentration, step by step?",
-          "Use the same glucose example and show every step:\n\n1. Concentration = (test optical density ÷ standard optical density) × standard concentration.\n2. = (0.011 ÷ 0.031) × 1 mg/mL = 0.355 mg/mL.\n3. To convert mg/mL to mg/dL, multiply by 100: 0.355 × 100 = 35.5 mg/dL.\n4. To convert mg/mL to mg/L, multiply by 1,000: 0.355 × 1,000 = 355 mg/L.\n5. To convert mg/L to mmol/L for glucose, divide by its molar mass (180.16 mg/mmol): 355 ÷ 180.16 = 1.97 mmol/L.\n\nRemember: mg/mL, mg/dL and mg/L are different ways of expressing mass per volume. mmol/L expresses the amount of substance per litre."
+          "Use the same glucose example and show every step:\n\n1. Concentration = (test optical density ÷ standard optical density) × standard concentration.\n2. = (0.011 ÷ 0.031) × 1 mg/mL = 0.355 mg/mL.\n3. To convert mg/mL to mg/dL (milligrams per decilitre), multiply by 100: 0.355 × 100 = 35.5 mg/dL.\n4. To convert mg/mL to mg/L, multiply by 1,000: 0.355 × 1,000 = 355 mg/L.\n5. To convert mg/L to mmol/L (millimoles per litre) for glucose, divide by its molar mass (180.16 mg/mmol): 355 ÷ 180.16 = 1.97 mmol/L.\n\nRemember: mg/mL, mg/dL and mg/L are different ways of expressing mass per volume. mmol/L expresses the amount of substance per litre."
         ],
         [
-          "What is pH, and which instrument measures it?",
-          "Negative log of hydrogen ion concentration. pH meter."
+          "What is pH (measure of how acidic or alkaline a solution is), and which instrument measures it?",
+          "Negative log of hydrogen ion concentration. pH (measure of how acidic or alkaline a solution is) meter."
         ],
         [
-          "Why does pH matter in biochemical reactions?",
-          "Enzymes work best at set pH; protein charge and shape depend on it."
+          "Why does pH (measure of how acidic or alkaline a solution is) matter in biochemical reactions?",
+          "Enzymes work best at set pH (measure of how acidic or alkaline a solution is); protein charge and shape depend on it."
         ],
         [
           "Name two buffers, with the acid and base in each.",
-          "Bicarbonate: H2CO3 / HCO3-. Phosphate: H2PO4- / HPO4 2-."
+          "Bicarbonate: H2CO3 (carbonic acid) / HCO3 (bicarbonate ion)-. Phosphate: H2PO4 (dihydrogen phosphate ion)- / HPO4 (hydrogen phosphate ion) 2-."
         ],
         [
           "Name five carbohydrate tests and what each one identifies.",
@@ -375,7 +375,7 @@
         ],
         [
           "Which chemicals tell saturated compounds from unsaturated ones?",
-          "Bromine water and cold alkaline KMnO4; unsaturated compounds decolorise them."
+          "Bromine water and cold alkaline KMnO4 (potassium permanganate); unsaturated compounds decolorise them."
         ],
         [
           "What is protein denaturation, and what two things can cause it?",
@@ -383,15 +383,15 @@
         ],
         [
           "What is normal saline, and how do you prepare 500 mL of it?",
-          "0.9% NaCl. Dissolve 4.5 g in some distilled water, then make up to 500 mL."
+          "0.9% NaCl (sodium chloride). Dissolve 4.5 g in some distilled water, then make up to 500 mL."
         ],
         [
-          "Which chemicals would push a neutral solution (pH 7) to be very acidic or very alkaline?",
-          "Acids: HCl, H2SO4, HNO3. Bases: NaOH, KOH, Ca(OH)2."
+          "Which chemicals would push a neutral solution (pH (measure of how acidic or alkaline a solution is) 7) to be very acidic or very alkaline?",
+          "Acids: HCl (hydrochloric acid), H2SO4 (sulphuric acid), HNO3 (nitric acid). Bases: NaOH (sodium hydroxide), KOH (potassium hydroxide), Ca (calcium)(OH)2."
         ],
         [
           "What do hypoglycaemia and hyperglycaemia mean?",
-          "Blood glucose below normal (under 70 mg/dL) or above it (fasting 126 or more suggests diabetes)."
+          "Blood glucose below normal (under 70 mg/dL (milligrams per decilitre)) or above it (fasting 126 or more suggests diabetes)."
         ],
         [
           "How can you tell whether a solid or a liquid is pure?",
@@ -424,7 +424,7 @@
         ],
         [
           "How do you test vibration?",
-          "128 Hz tuning fork on a bony point; subject says when it stops."
+          "128 Hz (hertz (cycles per second)) tuning fork on a bony point; subject says when it stops."
         ],
         [
           "Pain and temperature testing",
@@ -492,7 +492,7 @@
         ],
         [
           "Causes of fatigue",
-          "Acetylcholine depletion at the junction, fall in ATP and glycogen, build-up of metabolites. It recovers with rest."
+          "Acetylcholine depletion at the junction, fall in ATP (adenosine triphosphate) and glycogen, build-up of metabolites. It recovers with rest."
         ],
         [
           "Effect of warmth and cold",
@@ -516,7 +516,7 @@
         ],
         [
           "Components of frog Ringer",
-          "NaCl about 0.65%, KCl, CaCl2, NaHCO3, water."
+          "NaCl (sodium chloride) about 0.65%, KCl (potassium chloride), CaCl2 (calcium chloride), NaHCO3 (sodium bicarbonate), water."
         ],
         [
           "Frog heart chambers and pacemaker",
@@ -528,15 +528,15 @@
         ],
         [
           "Second Stannius ligature",
-          "At the atrioventricular groove: ventricle stops or beats slowly, mimicking AV block."
+          "At the atrioventricular groove: ventricle stops or beats slowly, mimicking AV (atrioventricular) (atrioventricular) block."
         ],
         [
           "Absolute vs relative refractory period",
           "Absolute: no second stimulus works. Relative: a strong one can."
         ],
         [
-          "ACh, adrenaline, atropine, Ca and K on the heart",
-          "acetylcholine (ACh) slows; adrenaline speeds and strengthens; atropine blocks ACh; excess Ca arrests in systole; excess K arrests in diastole."
+          "ACh (acetylcholine), adrenaline, atropine, Ca (calcium) and K (potassium) on the heart",
+          "acetylcholine (ACh) slows; adrenaline speeds and strengthens; atropine blocks ACh; excess Ca (calcium) arrests in systole; excess K (potassium) arrests in diastole."
         ]
       ]
     },
@@ -612,7 +612,7 @@
           "Cholesterol: green; and red chloroform layer."
         ],
         [
-          "Rf value in chromatography",
+          "Rf (retention factor in chromatography) value in chromatography",
           "Distance moved by substance / distance moved by solvent."
         ]
       ]
@@ -624,7 +624,7 @@
       "l": [
         [
           "One formula for most tests",
-          "Test concentration = (optical density (the colour reading) (OD) test - OD blank) / (OD standard - OD blank) x standard concentration.\n\nIn plain language\nThe blank corrects for background colour from the reagents and cuvette. The standard is a sample with a known concentration. Comparing the test absorbance with the standard estimates the unknown concentration, provided the readings are in the method's linear range and the blank has been subtracted consistently."
+          "Test concentration = (optical density (the colour reading) (OD (optical density (absorbance))) test - OD blank) / (OD standard - OD blank) x standard concentration.\n\nIn plain language\nThe blank corrects for background colour from the reagents and cuvette. The standard is a sample with a known concentration. Comparing the test absorbance with the standard estimates the unknown concentration, provided the readings are in the method's linear range and the blank has been subtracted consistently."
         ],
         [
           "Clearance",
@@ -634,15 +634,15 @@
       "q": [
         [
           "Which method measures creatinine, and what is the normal level?",
-          "Jaffe alkaline picrate, orange; about 0.6-1.2 mg/dL."
+          "Jaffe alkaline picrate, orange; about 0.6-1.2 mg/dL (milligrams per decilitre)."
         ],
         [
           "Which methods measure urea, and what is the normal level?",
-          "Diacetyl monoxime or urease; about 15-40 mg/dL."
+          "Diacetyl monoxime or urease; about 15-40 mg/dL (milligrams per decilitre)."
         ],
         [
           "What is the normal uric acid level, and in which disease is it high?",
-          "Men 3.4-7.0, women 2.4-6.0 mg/dL; high in gout."
+          "Men 3.4-7.0, women 2.4-6.0 mg/dL (milligrams per decilitre); high in gout."
         ],
         [
           "What are the normal total protein, albumin and albumin-to-globulin ratio?",
@@ -650,11 +650,11 @@
         ],
         [
           "What total cholesterol level is desirable?",
-          "Below 200 mg/dL."
+          "Below 200 mg/dL (milligrams per decilitre)."
         ],
         [
           "What is the normal level of phosphate in serum?",
-          "About 2.5-4.5 mg/dL in adults."
+          "About 2.5-4.5 mg/dL (milligrams per decilitre) in adults."
         ],
         [
           "In which conditions is the enzyme amylase raised in the blood?",
@@ -674,12 +674,12 @@
         ],
         [
           "How to do it",
-          "What you need\nWater bath, test tubes, pipettes, colorimeter, glucose standard (100 mg/dL), O-toluidine reagent. Collect the blood in a fluoride tube.\n\nSteps\n1. Label three tubes: Blank, Standard and Test.\n2. Put 5 mL of O-toluidine reagent in each.\n3. Add 0.1 mL serum or plasma to Test, 0.1 mL glucose standard to Standard, and 0.1 mL distilled water to Blank.\n4. Mix and heat at 100°C for exactly 12 minutes.\n5. Cool in cold water for 5 minutes.\n6. Read at 630 nanometres.",
+          "What you need\nWater bath, test tubes, pipettes, colorimeter, glucose standard (100 mg/dL (milligrams per decilitre)), O-toluidine reagent. Collect the blood in a fluoride tube.\n\nSteps\n1. Label three tubes: Blank, Standard and Test.\n2. Put 5 mL of O-toluidine reagent in each.\n3. Add 0.1 mL serum or plasma to Test, 0.1 mL glucose standard to Standard, and 0.1 mL distilled water to Blank.\n4. Mix and heat at 100°C for exactly 12 minutes.\n5. Cool in cold water for 5 minutes.\n6. Read at 630 nanometres.",
           null
         ],
         [
           "Calculating the result",
-          "Formula\nGlucose (mg/dL) = optical density of Test ÷ optical density of Standard × 100\n\nWatch out\nYour sheet also allows 0.5 mL of protein-free filtrate (0.1 mL blood in 0.9 mL acid). That holds only half as much blood as the Standard, so the formula above would give about half the true value. Ask your lecturer how to correct it.\n\nSafety\nO-toluidine can cause cancer. Wear gloves and never pipette it by mouth.",
+          "Formula\nGlucose (mg/dL (milligrams per decilitre)) = optical density of Test ÷ optical density of Standard × 100\n\nWatch out\nYour sheet also allows 0.5 mL of protein-free filtrate (0.1 mL blood in 0.9 mL acid). That holds only half as much blood as the Standard, so the formula above would give about half the true value. Ask your lecturer how to correct it.\n\nSafety\nO-toluidine can cause cancer. Wear gloves and never pipette it by mouth.",
           null
         ]
       ],
@@ -714,7 +714,7 @@
         ],
         [
           "What is the normal fasting blood glucose?",
-          "About 70 to 100 mg/dL."
+          "About 70 to 100 mg/dL (milligrams per decilitre)."
         ]
       ]
     },
@@ -808,15 +808,15 @@
     {
       "n": "Heart, pulse and blood pressure",
       "g": "Physiology",
-      "i": "ECG, pulse, heart sounds and blood pressure.",
+      "i": "ECG (electrocardiogram), pulse, heart sounds and blood pressure.",
       "l": [
         [
-          "Electrocardiogram (ECG)",
-          "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS complex: the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR interval: time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.\n\nIn plain language\nThe ECG does not record the mechanical squeeze directly; it records electrical changes that trigger it. The P wave represents atrial depolarisation, the QRS complex ventricular depolarisation, and the T wave ventricular repolarisation. Atrial repolarisation is usually hidden by the much larger QRS complex.",
+          "electrocardiogram (ECG)",
+          "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS complex (electrical activation of the ventricles): the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR interval (time from the start of the P wave to the start of the QRS complex): time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.\n\nIn plain language\nThe ECG (electrocardiogram) does not record the mechanical squeeze directly; it records electrical changes that trigger it. The P wave represents atrial depolarisation, the QRS complex ventricular depolarisation, and the T wave ventricular repolarisation. Atrial repolarisation is usually hidden by the much larger QRS complex.",
           null
         ],
         [
-          "ECG leads",
+          "ECG (electrocardiogram) leads",
           "## Limb leads (two electrodes)\nLead I: left arm compared with right arm.\nLead II: left leg compared with right arm.\nLead III: left leg compared with left arm.\nThese three form Einthoven's triangle.\n## Augmented leads\naVR (right arm), aVL (left arm), aVF (left leg). Each compares one limb with the other two.\n## Chest leads\nV1: 4th space between the ribs, right edge of breastbone.\nV2: 4th space, left edge.\nV3: halfway between V2 and V4.\nV4: 5th space, middle of the collarbone line.\nV5: front fold of the armpit, level with V4.\nV6: middle of the armpit, level with V4.\n\nIn plain language\nA lead is a particular electrical viewpoint of the heart, created by comparing electrode potentials. Different leads look at the same electrical event from different directions, which is why a wave can look upright in one lead and downward in another. The electrodes are not all separate leads; the lead is the view created by their arrangement.",
           null
         ],
@@ -827,30 +827,30 @@
         ],
         [
           "Blood pressure",
-          "## What you need\nA sphygmomanometer (cuff and pressure gauge) and a stethoscope.\n## Reading\nThe first tapping sound is the systolic pressure. The point where sounds disappear is the diastolic pressure.\nNormal is about 120/80 mmHg.\n## Calculations\nPulse pressure = systolic minus diastolic.\nMean arterial pressure = diastolic plus one third of the pulse pressure.\n\nIn plain language\nThe cuff temporarily compresses the brachial artery. While cuff pressure is above systolic pressure, the artery is closed and no sound is heard. As pressure falls below systolic, blood spurts through and creates Korotkoff sounds. When cuff pressure falls below diastolic, flow becomes smooth and the sounds disappear.",
+          "## What you need\nA sphygmomanometer (cuff and pressure gauge) and a stethoscope.\n## Reading\nThe first tapping sound is the systolic pressure. The point where sounds disappear is the diastolic pressure.\nNormal is about 120/80 mmHg (millimetres of mercury (a pressure unit)).\n## Calculations\nPulse pressure = systolic minus diastolic.\nMean arterial pressure = diastolic plus one third of the pulse pressure.\n\nIn plain language\nThe cuff temporarily compresses the brachial artery. While cuff pressure is above systolic pressure, the artery is closed and no sound is heard. As pressure falls below systolic, blood spurts through and creates Korotkoff sounds. When cuff pressure falls below diastolic, flow becomes smooth and the sounds disappear.",
           null
         ]
       ],
       "q": [
         [
-          "What does the PR interval represent, and what is its normal length?",
+          "What does the PR interval (time from the start of the P wave to the start of the QRS complex) (time from the start of the P wave to the start of the QRS complex (electrical activation of the ventricles)) represent, and what is its normal length?",
           "The time taken for the signal to pass from the atria to the ventricles. Normal is 0.12 to 0.20 seconds."
         ],
         [
           "There are 23 small squares between two R waves. What is the heart rate?",
-          "There are 23 small squares between the R waves. At the standard ECG paper speed of 25 mm/second, use:\n\nHeart rate = 1,500 ÷ number of small squares between R waves\n= 1,500 ÷ 23\n= 65.2 beats per minute.\n\nSo the heart rate is approximately 65 beats per minute. The R–R interval is the time between two successive R waves; comparing several intervals also helps you decide whether the rhythm is regular."
+          "There are 23 small squares between the R waves. At the standard ECG (electrocardiogram) paper speed of 25 mm/second, use:\n\nHeart rate = 1,500 ÷ number of small squares between R waves\n= 1,500 ÷ 23\n= 65.2 beats per minute.\n\nSo the heart rate is approximately 65 beats per minute. The R–R interval is the time between two successive R waves; comparing several intervals also helps you decide whether the rhythm is regular."
         ],
         [
           "Which limbs form lead II?",
           "Right arm and left leg."
         ],
         [
-          "Why is gel used during an ECG?",
+          "Why is gel used during an ECG (electrocardiogram)?",
           "It lowers the resistance between skin and electrode, giving a clear tracing."
         ],
         [
-          "A blood pressure is 160/100 mmHg. What does it mean, and what are the pulse pressure and mean arterial pressure?",
-          "Blood pressure = 160/100 mmHg (systolic/diastolic).\n\n1. Pulse pressure = systolic pressure − diastolic pressure = 160 − 100 = 60 mmHg.\n2. Mean arterial pressure (MAP) ≈ diastolic pressure + one third of pulse pressure = 100 + (60 ÷ 3) = 120 mmHg.\n\nThe reading is high and needs clinical assessment. MAP is an estimate of the average pressure driving blood through the circulation during one heartbeat."
+          "A blood pressure is 160/100 mmHg (millimetres of mercury (a pressure unit)). What does it mean, and what are the pulse pressure and mean arterial pressure?",
+          "Blood pressure = 160/100 mmHg (millimetres of mercury (a pressure unit)) (systolic/diastolic).\n\n1. Pulse pressure = systolic pressure − diastolic pressure = 160 − 100 = 60 mmHg.\n2. mean arterial pressure (MAP) ≈ diastolic pressure + one third of pulse pressure = 100 + (60 ÷ 3) = 120 mmHg.\n\nThe reading is high and needs clinical assessment. MAP is an estimate of the average pressure driving blood through the circulation during one heartbeat."
         ],
         [
           "Which sounds mark systolic and diastolic pressure?",
@@ -882,7 +882,7 @@
         ],
         [
           "Forced breathing",
-          "## Terms\nFEV1: the volume forced out in the first second.\nFVC: the total volume forced out after a full breath in.\n## Reading the ratio (FEV1 divided by FVC)\nObstructive disease (asthma, COPD): the ratio is low, below about 70 to 75%. Air has trouble getting out.\nRestrictive disease (lung fibrosis, kyphoscoliosis): FVC is small but the ratio is normal or high. The lungs cannot expand fully.\n\nIn plain language\nFEV1 is the amount expelled in the first second of a forced breath out; FVC is the total amount expelled during that forced manoeuvre. In obstructive disease, narrowed airways slow the first second disproportionately, lowering the ratio. In restriction, total volume is reduced, but the ratio is often preserved or raised. A low FVC alone does not prove restriction; confirmation may require measuring total lung capacity.",
+          "## Terms\nFEV1 (forced expiratory volume in one second): the volume forced out in the first second.\nFVC (forced vital capacity): the total volume forced out after a full breath in.\n## Reading the ratio (FEV1 divided by FVC)\nObstructive disease (asthma, COPD (chronic obstructive pulmonary disease)): the ratio is low, below about 70 to 75%. Air has trouble getting out.\nRestrictive disease (lung fibrosis, kyphoscoliosis): FVC is small but the ratio is normal or high. The lungs cannot expand fully.\n\nIn plain language\nFEV1 is the amount expelled in the first second of a forced breath out; FVC is the total amount expelled during that forced manoeuvre. In obstructive disease, narrowed airways slow the first second disproportionately, lowering the ratio. In restriction, total volume is reduced, but the ratio is often preserved or raised. A low FVC alone does not prove restriction; confirmation may require measuring total lung capacity.",
           null
         ],
         [
@@ -909,12 +909,12 @@
           "Inspiratory capacity = tidal volume + inspiratory reserve volume.\n= 500 mL + 3,300 mL\n= 3,800 mL (or 3.8 L).\n\nTidal volume is the air moved in a normal quiet breath. Inspiratory reserve volume is the extra air you can breathe in after that normal breath."
         ],
         [
-          "An FEV1/FVC ratio is 55%. What does it show? Name two causes.",
-          "An obstructive defect. Asthma and COPD."
+          "An FEV1 (forced expiratory volume in one second)/FVC (forced vital capacity) ratio is 55%. What does it show? Name two causes.",
+          "An obstructive defect. Asthma and COPD (chronic obstructive pulmonary disease)."
         ],
         [
           "How does the ratio look in restrictive disease?",
-          "Normal or high, because both FEV1 and FVC are reduced."
+          "Normal or high, because both FEV1 (forced expiratory volume in one second) and FVC (forced vital capacity) are reduced."
         ],
         [
           "Name two things that affect a peak flow result.",
@@ -934,7 +934,7 @@
         ],
         [
           "Urine volume",
-          "## How urine is formed: three processes\n1. **Filtration:** blood pressure pushes water and small dissolved substances from the glomerular capillaries into Bowman's capsule. Blood cells and most large proteins stay in the blood.\n2. **Selective reabsorption:** useful substances such as all the glucose (normally), amino acids, needed salts and much of the water move from the kidney tubules back into the blood.\n3. **Tubular secretion:** the tubules move additional substances, such as hydrogen ions, potassium and some drugs, from the blood into the tubular fluid. This helps regulate pH and remove substances.\nThe fluid left in the tubule becomes urine and passes through collecting ducts, renal pelvis, ureter and bladder. Normal GFR in a healthy adult is roughly 125 mL/min; actual values vary with age and body size.\n\nIn plain language\nThe kidneys make urine by filtering plasma at the glomerulus, taking useful substances and much of the water back into the blood, and adding selected wastes or ions into the tubule. The amount of urine finally passed depends on how much water and solute the tubules reabsorb, which is influenced by hormones such as ADH.",
+          "## How urine is formed: three processes\n1. **Filtration:** blood pressure pushes water and small dissolved substances from the glomerular capillaries into Bowman's capsule. Blood cells and most large proteins stay in the blood.\n2. **Selective reabsorption:** useful substances such as all the glucose (normally), amino acids, needed salts and much of the water move from the kidney tubules back into the blood.\n3. **Tubular secretion:** the tubules move additional substances, such as hydrogen ions, potassium and some drugs, from the blood into the tubular fluid. This helps regulate pH (measure of how acidic or alkaline a solution is) and remove substances.\nThe fluid left in the tubule becomes urine and passes through collecting ducts, renal pelvis, ureter and bladder. Normal GFR (glomerular filtration rate) in a healthy adult is roughly 125 mL/min; actual values vary with age and body size.\n\nIn plain language\nThe kidneys make urine by filtering plasma at the glomerulus, taking useful substances and much of the water back into the blood, and adding selected wastes or ions into the tubule. The amount of urine finally passed depends on how much water and solute the tubules reabsorb, which is influenced by hormones such as ADH (antidiuretic hormone).",
           null
         ]
       ],
@@ -1034,7 +1034,7 @@
         ],
         [
           "Sensation",
-          "## Touch, position and vibration\nCarried in the dorsal column. Test with eyes closed so the person cannot guess by looking.\nVibration: use a 128 Hz tuning fork on a bony point.\n## Pain and temperature\nCarried in the lateral spinothalamic tract. Use a pin, not a needle, and tubes of warm and cold water. Compare both sides.\n## Romberg test\nThe person stands with feet together, eyes open then closed. Steady with eyes open but swaying with them closed is positive: position sense is faulty.\n\nIn plain language\nSensory examination asks whether a person can detect a stimulus and identify where it is. Test one modality at a time with the eyes closed, compare matching points on both sides, and avoid giving clues. Different modalities travel in different spinal pathways, so the pattern of loss can help locate a lesion.",
+          "## Touch, position and vibration\nCarried in the dorsal column. Test with eyes closed so the person cannot guess by looking.\nVibration: use a 128 Hz (hertz (cycles per second)) tuning fork on a bony point.\n## Pain and temperature\nCarried in the lateral spinothalamic tract. Use a pin, not a needle, and tubes of warm and cold water. Compare both sides.\n## Romberg test\nThe person stands with feet together, eyes open then closed. Steady with eyes open but swaying with them closed is positive: position sense is faulty.\n\nIn plain language\nSensory examination asks whether a person can detect a stimulus and identify where it is. Test one modality at a time with the eyes closed, compare matching points on both sides, and avoid giving clues. Different modalities travel in different spinal pathways, so the pattern of loss can help locate a lesion.",
           null
         ],
         [
@@ -1143,7 +1143,7 @@
         ],
         [
           "Other ways to measure glucose",
-          "## Enzyme methods\nGlucose oxidase-peroxidase (read at 505 nanometres), hexokinase and glucose dehydrogenase (read at 340 nanometres).\n## Benedict's test\nReducing sugars turn blue copper into a brick-red solid when heated.\n## Fasting values\nNormal: 70 to 100 mg/dL. Pre-diabetes: 100 to 125. Diabetes: 126 or more.\n\nIn plain language\nDifferent enzyme methods measure glucose through different chemical reactions and wavelengths. Glucose oxidase-peroxidase makes a coloured product; hexokinase measures a reaction linked to NAD(P)H change; glucose dehydrogenase uses a different enzyme reaction. Benedict's is a broad reducing-sugar test, not a specific quantitative glucose test.",
+          "## Enzyme methods\nGlucose oxidase-peroxidase (read at 505 nanometres), hexokinase and glucose dehydrogenase (read at 340 nanometres).\n## Benedict's test\nReducing sugars turn blue copper into a brick-red solid when heated.\n## Fasting values\nNormal: 70 to 100 mg/dL (milligrams per decilitre). Pre-diabetes: 100 to 125. Diabetes: 126 or more.\n\nIn plain language\nDifferent enzyme methods measure glucose through different chemical reactions and wavelengths. Glucose oxidase-peroxidase makes a coloured product; hexokinase measures a reaction linked to NAD (nicotinamide adenine dinucleotide)(P)H change; glucose dehydrogenase uses a different enzyme reaction. Benedict's is a broad reducing-sugar test, not a specific quantitative glucose test.",
           null
         ]
       ],
@@ -1245,10 +1245,10 @@
       "q": [
         [
           "Which hormone does a pregnancy test detect?",
-          "Human chorionic gonadotrophin (hCG)."
+          "human chorionic gonadotrophin (hCG)."
         ],
         [
-          "What is the main function of hCG?",
+          "What is the main function of hCG (human chorionic gonadotrophin)?",
           "It keeps the corpus luteum alive to go on making progesterone."
         ],
         [
@@ -1288,7 +1288,7 @@
       "q": [
         [
           "Haemoglobin is 8 g/100 mL and packed cell volume is 30%. What is the mean cell haemoglobin concentration?",
-          "Mean cell haemoglobin concentration (MCHC) = haemoglobin ÷ packed cell volume × 100.\n= 8 g/dL ÷ 30% × 100\n= 26.7 g/dL.\n\nHaemoglobin is the amount of oxygen-carrying protein in the blood. Packed cell volume (PCV, also called haematocrit) is the percentage of blood volume occupied by red blood cells. MCHC estimates how concentrated haemoglobin is inside those cells."
+          "Mean cell haemoglobin concentration (MCHC) = haemoglobin ÷ packed cell volume × 100.\n= 8 g/dL ÷ 30% × 100\n= 26.7 g/dL.\n\nHaemoglobin is the amount of oxygen-carrying protein in the blood. Packed cell volume (PCV (packed cell volume (haematocrit)), also called haematocrit) is the percentage of blood volume occupied by red blood cells. MCHC estimates how concentrated haemoglobin is inside those cells."
         ],
         [
           "Which agglutinogen (antigen) is found in blood group A?",
@@ -1299,8 +1299,8 @@
           "Anti-A and anti-B."
         ],
         [
-          "Calculate the mean arterial pressure for 130/80 mmHg.",
-          "Mean arterial pressure (MAP) ≈ diastolic pressure + one third of pulse pressure.\n\n1. Pulse pressure = 130 − 80 = 50 mmHg.\n2. MAP = 80 + (50 ÷ 3) = 96.7 mmHg.\n\nRounded answer: approximately 97 mmHg."
+          "Calculate the mean arterial pressure for 130/80 mmHg (millimetres of mercury (a pressure unit)).",
+          "mean arterial pressure (MAP) ≈ diastolic pressure + one third of pulse pressure.\n\n1. Pulse pressure = 130 − 80 = 50 mmHg (millimetres of mercury (a pressure unit)).\n2. MAP = 80 + (50 ÷ 3) = 96.7 mmHg.\n\nRounded answer: approximately 97 mmHg."
         ],
         [
           "What is vital capacity?",
@@ -1312,7 +1312,7 @@
         ],
         [
           "Name three procoagulants (things that help clotting).",
-          "Thrombin, thromboplastin and calcium (vitamin K helps the liver make clotting factors)."
+          "Thrombin, thromboplastin and calcium (vitamin K (potassium) helps the liver make clotting factors)."
         ],
         [
           "What is the main function of eosinophils?",
@@ -1320,7 +1320,7 @@
         ],
         [
           "Name four anticoagulants.",
-          "Heparin, EDTA, sodium citrate and oxalate."
+          "Heparin, EDTA (ethylenediaminetetraacetic acid, an anticoagulant), sodium citrate and oxalate."
         ],
         [
           "How do granulocytes differ from agranulocytes?",
@@ -1355,12 +1355,12 @@
       "l": [
         [
           "Reticulocyte count",
-          "## What it is\nReticulocytes are young red cells. Counting them shows how actively the bone marrow is making blood.\n## Method\nMix blood with a living-cell stain such as brilliant cresyl blue, wait, make a thin film and count reticulocytes among red cells.\n## Normal\nAbout 0.5 to 2% in adults. It rises after bleeding, or when treatment for anaemia starts working.\n\nIn plain language\nReticulocytes are newly released red cells that still contain traces of ribosomal RNA. A higher percentage can mean the bone marrow is responding to blood loss or red-cell destruction; a low response in someone with anaemia can suggest inadequate production. Interpret the percentage with the haemoglobin and, when appropriate, the corrected reticulocyte count.",
+          "## What it is\nReticulocytes are young red cells. Counting them shows how actively the bone marrow is making blood.\n## Method\nMix blood with a living-cell stain such as brilliant cresyl blue, wait, make a thin film and count reticulocytes among red cells.\n## Normal\nAbout 0.5 to 2% in adults. It rises after bleeding, or when treatment for anaemia starts working.\n\nIn plain language\nReticulocytes are newly released red cells that still contain traces of ribosomal RNA (ribonucleic acid). A higher percentage can mean the bone marrow is responding to blood loss or red-cell destruction; a low response in someone with anaemia can suggest inadequate production. Interpret the percentage with the haemoglobin and, when appropriate, the corrected reticulocyte count.",
           null
         ],
         [
           "Sickling test",
-          "## What it is\nA test for sickle haemoglobin.\n## Method\nMix a drop of blood with fresh 2% sodium metabisulphite, cover, seal and look under the microscope.\n## Result\nSickle-shaped cells mean sickle haemoglobin is present. It cannot tell a carrier from a person with sickle cell disease; electrophoresis does that.\n\nIn plain language\nThe sickling test creates conditions in which haemoglobin S loses oxygen and red cells may change shape. A positive screen suggests HbS is present, but it cannot distinguish sickle-cell trait from sickle-cell disease. Haemoglobin electrophoresis or a similar confirmatory method is needed.",
+          "## What it is\nA test for sickle haemoglobin.\n## Method\nMix a drop of blood with fresh 2% sodium metabisulphite, cover, seal and look under the microscope.\n## Result\nSickle-shaped cells mean sickle haemoglobin is present. It cannot tell a carrier from a person with sickle cell disease; electrophoresis does that.\n\nIn plain language\nThe sickling test creates conditions in which haemoglobin S loses oxygen and red cells may change shape. A positive screen suggests HbS (haemoglobin S, the sickle-cell form of haemoglobin) is present, but it cannot distinguish sickle-cell trait from sickle-cell disease. Haemoglobin electrophoresis or a similar confirmatory method is needed.",
           null
         ],
         [
@@ -1381,7 +1381,7 @@
         ],
         [
           "Name some substances that stop blood clotting.",
-          "Heparin, EDTA, sodium citrate and oxalates work in a tube. Warfarin works only inside the body."
+          "Heparin, EDTA (ethylenediaminetetraacetic acid, an anticoagulant), sodium citrate and oxalates work in a tube. Warfarin works only inside the body."
         ],
         [
           "Name three substances that help blood to clot (procoagulants).",
@@ -1438,7 +1438,7 @@
       "l": [
         [
           "Precipitating proteins",
-          "## The idea\nProteins come out of solution when their water covering or charge is removed.\n## Ways to do it\nStrong salt (ammonium sulphate), heavy metals, strong acids, alcohol or heat.\n## Isoelectric point\nThe pH at which a protein has no overall charge. It is least soluble there, so it settles out most easily.\n\nIn plain language\nA protein stays dissolved partly because it interacts with water and carries electrical charges. High salt, extreme pH, heat, alcohol or heavy metals can disrupt those interactions and make protein molecules aggregate and precipitate. Different proteins precipitate under different conditions.",
+          "## The idea\nProteins come out of solution when their water covering or charge is removed.\n## Ways to do it\nStrong salt (ammonium sulphate), heavy metals, strong acids, alcohol or heat.\n## Isoelectric point\nThe pH (measure of how acidic or alkaline a solution is) at which a protein has no overall charge. It is least soluble there, so it settles out most easily.\n\nIn plain language\nA protein stays dissolved partly because it interacts with water and carries electrical charges. High salt, extreme pH, heat, alcohol or heavy metals can disrupt those interactions and make protein molecules aggregate and precipitate. Different proteins precipitate under different conditions.",
           null
         ],
         [
@@ -1448,12 +1448,12 @@
         ],
         [
           "Making a buffer",
-          "## Method\nMix a weak acid with its salt in a chosen ratio, then check with a pH meter.\n## Formula\npH = pKa + log (salt ÷ acid). Equal amounts give a pH equal to the pKa.\n\nIn plain language\nA buffer resists sudden changes in pH because it contains a weak acid and its conjugate base. Added acid is partly absorbed by the base; added alkali is partly neutralised by the acid. The Henderson-Hasselbalch equation predicts the pH from their ratio.",
+          "## Method\nMix a weak acid with its salt in a chosen ratio, then check with a pH (measure of how acidic or alkaline a solution is) meter.\n## Formula\npH = pKa (negative logarithm of the acid dissociation constant) + log (salt ÷ acid). Equal amounts give a pH equal to the pKa.\n\nIn plain language\nA buffer resists sudden changes in pH because it contains a weak acid and its conjugate base. Added acid is partly absorbed by the base; added alkali is partly neutralised by the acid. The Henderson-Hasselbalch equation predicts the pH from their ratio.",
           null
         ],
         [
           "Titratable acidity of urine",
-          "## What it is\nThe amount of alkali needed to bring urine back to pH 7.4.\n## Method\nTitrate urine with 0.1 normal sodium hydroxide, using phenolphthalein, until a faint lasting pink appears.\n\nIn plain language\nTitratable acidity estimates the amount of base needed to bring urine to a chosen endpoint. It reflects acids buffered in urine, especially phosphate, rather than measuring every acid in the urine. It is one part of how the kidneys help regulate blood pH.",
+          "## What it is\nThe amount of alkali needed to bring urine back to pH (measure of how acidic or alkaline a solution is) 7.4.\n## Method\nTitrate urine with 0.1 normal sodium hydroxide, using phenolphthalein, until a faint lasting pink appears.\n\nIn plain language\nTitratable acidity estimates the amount of base needed to bring urine to a chosen endpoint. It reflects acids buffered in urine, especially phosphate, rather than measuring every acid in the urine. It is one part of how the kidneys help regulate blood pH.",
           null
         ],
         [
@@ -1470,7 +1470,7 @@
       "q": [
         [
           "What is the isoelectric point of a protein?",
-          "The pH where it has no overall charge and is least soluble."
+          "The pH (measure of how acidic or alkaline a solution is) where it has no overall charge and is least soluble."
         ],
         [
           "Name three things that precipitate proteins.",
@@ -1494,7 +1494,7 @@
         ],
         [
           "What is the titratable acidity of urine?",
-          "The alkali needed to bring urine back to pH 7.4."
+          "The alkali needed to bring urine back to pH (measure of how acidic or alkaline a solution is) 7.4."
         ],
         [
           "Why is creatinine clearance measured?",
