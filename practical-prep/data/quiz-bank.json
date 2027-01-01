@@ -932,8 +932,8 @@
       "question": "Why is a glucose standard processed alongside patient samples?",
       "answer": "To calibrate sample absorbance against known concentrations",
       "options": [
-        "To remove glucose from the reagent blank before reading",
-        "To convert glucose in the sample into stored glycogen",
+        "To remove glucose from the reagent blank before sample analysis",
+        "To convert the glucose in the sample into stored glycogen",
         "To correct the patient's haematocrit before the assay"
       ],
       "explanation": "A standard with known glucose concentration provides a reference signal for calculating unknown sample concentration under the same assay conditions."
@@ -992,7 +992,7 @@
       "question": "What is transmittance in spectrophotometry?",
       "answer": "The proportion of incident light transmitted through a sample",
       "options": [
-        "The fraction of incident light absorbed by the sample",
+        "The proportion of all incident light absorbed by the sample",
         "The concentration of the light-absorbing chemical species",
         "The distance travelled by light inside the sample cuvette"
       ],
