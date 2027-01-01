@@ -992,8 +992,8 @@
       "question": "What is transmittance in spectrophotometry?",
       "answer": "The proportion of incident light transmitted through a sample",
       "options": [
-        "The fraction of all incoming light absorbed by the sample",
-        "The concentration of the light-absorbing chemical species",
+        "The fraction of all incoming light absorbed by the sample itself",
+        "The concentration of the light-absorbing chemical species present",
         "The distance travelled by light inside the sample cuvette"
       ],
       "explanation": "Transmittance is transmitted light divided by incident light. Absorbance is related to it by A = -log10(T)."
