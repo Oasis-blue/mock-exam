@@ -188,9 +188,9 @@
       "question": "What does a positive Biuret test indicate?",
       "answer": "Peptide bonds in proteins or polypeptides",
       "options": [
-        "A reducing sugar",
-        "A free aldehyde group",
-        "Starch granules"
+        "A dark blue solution with no precipitate",
+        "A violet-coloured solution after heating",
+        "A green solution with no visible precipitate"
       ],
       "explanation": "Copper ions form a violet complex with peptide bonds in alkaline solution. The test detects proteins and longer peptides."
     },
