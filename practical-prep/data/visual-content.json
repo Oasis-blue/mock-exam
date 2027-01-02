@@ -827,56 +827,56 @@
           "name": "Mercury sphygmomanometer",
           "description": "Manual mercury-column blood-pressure apparatus used with an inflatable cuff and stethoscope.",
           "images": [
-            "Screenshot_20270101_094423_ChatGPT.jpg"
+            "image-140.jpg"
           ]
         },
         {
           "name": "Stethoscope",
           "description": "Instrument used to listen to heart, lung and bowel sounds.",
           "images": [
-            "Screenshot_20270101_094432_ChatGPT.jpg"
+            "image-143.jpg"
           ]
         },
         {
           "name": "Tuning forks",
           "description": "Different frequencies used in bedside hearing tests, including Rinne and Weber tests.",
           "images": [
-            "Screenshot_20270101_094446_ChatGPT.jpg"
+            "image-141.jpg"
           ]
         },
         {
           "name": "Reflex hammer set",
           "description": "Taylor, Buck and Queen Square patterns used to elicit tendon reflexes.",
           "images": [
-            "Screenshot_20270101_094451_ChatGPT.jpg"
+            "image-146.jpg"
           ]
         },
         {
           "name": "Snellen visual acuity chart",
           "description": "Tests distance visual acuity; read from the top line down at the prescribed distance.",
           "images": [
-            "Screenshot_20270101_094511_ChatGPT.jpg"
+            "image-149.jpg"
           ]
         },
         {
           "name": "Ishihara colour plates",
           "description": "Screens for red-green colour vision deficiency. The number shown depends on the plate.",
           "images": [
-            "Screenshot_20270101_094506_ChatGPT.jpg"
+            "image-144.jpg"
           ]
         },
         {
           "name": "Visual field chart",
           "description": "Shows the extent of the visual field and the blind spot.",
           "images": [
-            "Screenshot_20270101_094518_ChatGPT.jpg"
+            "image-148.jpg"
           ]
         },
         {
           "name": "Normal audiogram",
           "description": "Plots hearing threshold against sound frequency.",
           "images": [
-            "Screenshot_20270101_094524_ChatGPT.jpg"
+            "image-147.jpg"
           ]
         }
       ]
@@ -888,77 +888,77 @@
           "name": "ECG R-R interval and segments",
           "description": "Labels the P wave, QRS complex, T wave, intervals and segments; the R-R interval is used to estimate heart rate.",
           "images": [
-            "Screenshot_20270101_094500_ChatGPT.jpg"
+            "image-145.jpg"
           ]
         },
         {
           "name": "Einthoven's triangle",
           "description": "Shows the standard bipolar limb leads I, II and III.",
           "images": [
-            "Screenshot_20270101_094542_ChatGPT.jpg"
+            "image-150.jpg"
           ]
         },
         {
           "name": "Blood grouping reaction chart",
           "description": "Illustrates agglutination with anti-A, anti-B and anti-D sera for ABO and Rhesus typing.",
           "images": [
-            "Screenshot_20270101_094546_ChatGPT.jpg"
+            "image-154.jpg"
           ]
         },
         {
           "name": "Normal sinus rhythm tracing",
           "description": "Example ECG tracing with a regular rhythm and normal sinus pattern.",
           "images": [
-            "Screenshot_20270101_094602_ChatGPT.jpg"
+            "image-153.jpg"
           ]
         },
         {
           "name": "ECG waves and intervals",
           "description": "Identifies the P, Q, R, S and T waves, PR interval, ST segment and QT interval.",
           "images": [
-            "Screenshot_20270101_094631_ChatGPT.jpg"
+            "image-157.jpg"
           ]
         },
         {
           "name": "Lung volumes diagram",
           "description": "Illustrates tidal volume, inspiratory reserve, expiratory reserve, residual volume and capacities.",
           "images": [
-            "Screenshot_20270101_094529_ChatGPT.jpg"
+            "image-151.jpg"
           ]
         },
         {
           "name": "Spirogram with lung capacities",
           "description": "A second labelled spirogram showing lung volumes and capacities.",
           "images": [
-            "Screenshot_20270101_094626_ChatGPT.jpg"
+            "image-152.jpg"
           ]
         },
         {
           "name": "Spirometer tracing with volume values",
           "description": "Shows typical lung-volume measurements in millilitres on a spirometer tracing.",
           "images": [
-            "Screenshot_20270101_094634_ChatGPT.jpg"
+            "image-156.jpg"
           ]
         },
         {
           "name": "Oxygen-haemoglobin dissociation curve",
           "description": "Shows how oxygen saturation changes with partial pressure and how physiological factors shift the curve.",
           "images": [
-            "Screenshot_20270101_094534_ChatGPT.jpg"
+            "image-158.jpg"
           ]
         },
         {
           "name": "Water-seal spirometer",
           "description": "A water-seal spirometer with a floating bell, water tank, hose and volume indicator.",
           "images": [
-            "Screenshot_20270101_094438_ChatGPT.jpg"
+            "image-142.jpg"
           ]
         },
         {
           "name": "Wright respirometer",
           "description": "A mechanical respirometer used to measure expired air volume per unit time (minute ventilation).",
           "images": [
-            "Screenshot_20270101_094637_ChatGPT.jpg"
+            "image-155.jpg"
           ]
         }
       ]
