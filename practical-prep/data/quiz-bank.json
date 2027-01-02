@@ -4221,6 +4221,606 @@
         "Ammonium chloride"
       ],
       "explanation": "Acid value is milligrams of KOH required to neutralise free fatty acids in one gram of fat."
+    },
+    {
+      "id": "PPQ351",
+      "topicIndex": 0,
+      "question": "Which anticoagulant is preferred for routine coagulation tests such as PT and APTT?",
+      "answer": "Sodium citrate",
+      "options": [
+        "EDTA",
+        "Heparin",
+        "Potassium oxalate"
+      ],
+      "explanation": "Sodium citrate preserves coagulation factors and binds calcium reversibly at the correct blood-to-anticoagulant ratio."
+    },
+    {
+      "id": "PPQ352",
+      "topicIndex": 0,
+      "question": "Why should a tourniquet not be left on for a prolonged period before venepuncture?",
+      "answer": "It can cause haemoconcentration",
+      "options": [
+        "It causes immediate haemolysis in every sample",
+        "It prevents platelet formation",
+        "It sterilises the puncture site"
+      ],
+      "explanation": "Prolonged venous stasis concentrates cells and proteins, potentially altering measured results."
+    },
+    {
+      "id": "PPQ353",
+      "topicIndex": 1,
+      "question": "Which valve prevents backflow from the left ventricle into the left atrium during systole?",
+      "answer": "Mitral valve",
+      "options": [
+        "Aortic valve",
+        "Tricuspid valve",
+        "Pulmonary valve"
+      ],
+      "explanation": "The mitral valve closes when the left ventricle contracts, preventing regurgitation into the left atrium."
+    },
+    {
+      "id": "PPQ354",
+      "topicIndex": 1,
+      "question": "What is the usual effect of increased venous return on stroke volume in a healthy heart?",
+      "answer": "It increases stroke volume",
+      "options": [
+        "It decreases stroke volume to zero",
+        "It has no effect on ventricular filling",
+        "It immediately stops the sinoatrial node"
+      ],
+      "explanation": "By the Frank–Starling mechanism, greater ventricular filling generally produces a stronger contraction and larger stroke volume."
+    },
+    {
+      "id": "PPQ355",
+      "topicIndex": 2,
+      "question": "What is the motor unit of skeletal muscle?",
+      "answer": "One motor neuron and all the muscle fibres it supplies",
+      "options": [
+        "One muscle fibre and its tendon",
+        "All motor neurons supplying one limb",
+        "One sarcomere and its Z lines"
+      ],
+      "explanation": "A motor unit consists of a single alpha motor neuron and every skeletal-muscle fibre innervated by its branches."
+    },
+    {
+      "id": "PPQ356",
+      "topicIndex": 2,
+      "question": "Which band of a sarcomere contains thick filaments and remains constant in length during contraction?",
+      "answer": "A band",
+      "options": [
+        "I band",
+        "H zone",
+        "Z line"
+      ],
+      "explanation": "The A band corresponds to the length of the thick filaments and does not change during ordinary sarcomere shortening."
+    },
+    {
+      "id": "PPQ357",
+      "topicIndex": 3,
+      "question": "Which glial cell forms myelin in the central nervous system?",
+      "answer": "Oligodendrocyte",
+      "options": [
+        "Schwann cell",
+        "Astrocyte",
+        "Microglial cell"
+      ],
+      "explanation": "Oligodendrocytes myelinate axons in the brain and spinal cord; Schwann cells do so in peripheral nerves."
+    },
+    {
+      "id": "PPQ358",
+      "topicIndex": 3,
+      "question": "Which glial cell forms myelin in the peripheral nervous system?",
+      "answer": "Schwann cell",
+      "options": [
+        "Oligodendrocyte",
+        "Ependymal cell",
+        "Microglial cell"
+      ],
+      "explanation": "Schwann cells wrap peripheral axons to form myelin and support nerve regeneration."
+    },
+    {
+      "id": "PPQ359",
+      "topicIndex": 4,
+      "question": "Which condition is required for an enzyme to show its highest activity?",
+      "answer": "Suitable temperature and pH",
+      "options": [
+        "Complete absence of substrate",
+        "Any pH above 12",
+        "Continuous boiling"
+      ],
+      "explanation": "Enzyme activity depends on conditions that preserve its active-site structure and support effective substrate binding."
+    },
+    {
+      "id": "PPQ360",
+      "topicIndex": 4,
+      "question": "What is the effect of a competitive enzyme inhibitor?",
+      "answer": "It competes with substrate for the active site",
+      "options": [
+        "It permanently removes all enzyme molecules",
+        "It increases product without limit",
+        "It converts the enzyme into a substrate"
+      ],
+      "explanation": "A competitive inhibitor occupies the active site; increasing substrate concentration can often overcome its effect."
+    },
+    {
+      "id": "PPQ361",
+      "topicIndex": 5,
+      "question": "Which component of a stethoscope is best suited to hearing higher-frequency sounds?",
+      "answer": "Diaphragm",
+      "options": [
+        "Bell",
+        "Tubing connector",
+        "Ear tip"
+      ],
+      "explanation": "The diaphragm is generally used for higher-frequency sounds, while the bell is more suited to lower-frequency sounds when applied lightly."
+    },
+    {
+      "id": "PPQ362",
+      "topicIndex": 5,
+      "question": "Why is a patient's identity confirmed using approved identifiers before a procedure?",
+      "answer": "To ensure the correct procedure is performed on the correct person",
+      "options": [
+        "To replace the need for consent",
+        "To avoid documenting the procedure",
+        "To determine diagnosis without examination"
+      ],
+      "explanation": "Identity checks reduce wrong-patient errors and should use the institution's approved identifiers."
+    },
+    {
+      "id": "PPQ363",
+      "topicIndex": 6,
+      "question": "What is the rheobase in an excitability experiment?",
+      "answer": "The minimum current strength of very long duration that can excite tissue",
+      "options": [
+        "The shortest possible stimulus duration",
+        "The maximum muscle force",
+        "The time between two kymograph marks"
+      ],
+      "explanation": "Rheobase is the minimum stimulus intensity capable of exciting a tissue when applied for a sufficiently long duration."
+    },
+    {
+      "id": "PPQ364",
+      "topicIndex": 6,
+      "question": "What is chronaxie?",
+      "answer": "The minimum duration needed at twice the rheobase current",
+      "options": [
+        "The maximum duration of a muscle twitch",
+        "The distance travelled by a recording drum",
+        "The interval between heart sounds"
+      ],
+      "explanation": "Chronaxie is the stimulus duration required when current strength is twice rheobase."
+    },
+    {
+      "id": "PPQ365",
+      "topicIndex": 7,
+      "question": "Which reagent is commonly used to test for starch?",
+      "answer": "Iodine solution",
+      "options": [
+        "Benedict's reagent",
+        "Biuret reagent",
+        "Sudan III"
+      ],
+      "explanation": "Iodine forms a characteristic blue-black complex with starch, especially amylose."
+    },
+    {
+      "id": "PPQ366",
+      "topicIndex": 7,
+      "question": "Which test is commonly used to detect lipids by staining?",
+      "answer": "Sudan III test",
+      "options": [
+        "Molisch test",
+        "Benedict test",
+        "Ninhydrin test"
+      ],
+      "explanation": "Sudan III is a fat-soluble dye that stains lipid droplets orange-red."
+    },
+    {
+      "id": "PPQ367",
+      "topicIndex": 8,
+      "question": "What is the major nitrogenous waste excreted in human urine?",
+      "answer": "Urea",
+      "options": [
+        "Bilirubin",
+        "Creatine kinase",
+        "Albumin"
+      ],
+      "explanation": "The liver converts toxic ammonia from amino-acid metabolism into urea, which is excreted by the kidneys."
+    },
+    {
+      "id": "PPQ368",
+      "topicIndex": 8,
+      "question": "What is the usual effect of dehydration on urine specific gravity?",
+      "answer": "It tends to increase",
+      "options": [
+        "It always falls to zero",
+        "It remains fixed at 1.000",
+        "It becomes unrelated to dissolved solutes"
+      ],
+      "explanation": "Reduced water availability commonly leads to more concentrated urine and a higher specific gravity."
+    },
+    {
+      "id": "PPQ369",
+      "topicIndex": 9,
+      "question": "Which enzyme catalyses the first step of glycolysis by phosphorylating glucose?",
+      "answer": "Hexokinase",
+      "options": [
+        "Amylase",
+        "Lipase",
+        "Pepsin"
+      ],
+      "explanation": "Hexokinase uses ATP to phosphorylate glucose, trapping it within the cell as glucose-6-phosphate."
+    },
+    {
+      "id": "PPQ370",
+      "topicIndex": 9,
+      "question": "In a glucose oxidase assay, which substance is oxidised by glucose oxidase?",
+      "answer": "Glucose",
+      "options": [
+        "Urea",
+        "Albumin",
+        "Lactate"
+      ],
+      "explanation": "Glucose oxidase catalyses oxidation of glucose, producing gluconolactone and hydrogen peroxide."
+    },
+    {
+      "id": "PPQ371",
+      "topicIndex": 10,
+      "question": "What is the relationship between absorbance and transmittance?",
+      "answer": "Absorbance increases as transmittance decreases",
+      "options": [
+        "Both always increase together",
+        "Absorbance is independent of transmittance",
+        "Transmittance is the reciprocal of concentration"
+      ],
+      "explanation": "Absorbance is −log10(transmittance), so lower transmitted light corresponds to higher absorbance."
+    },
+    {
+      "id": "PPQ372",
+      "topicIndex": 10,
+      "question": "If transmittance is 100%, what is the absorbance?",
+      "answer": "Zero",
+      "options": [
+        "0.5",
+        "1.0",
+        "10"
+      ],
+      "explanation": "When all incident light is transmitted, T = 1 and A = −log10(1) = 0."
+    },
+    {
+      "id": "PPQ373",
+      "topicIndex": 11,
+      "question": "Which amino acid is basic because its side chain is positively charged at physiological pH?",
+      "answer": "Lysine",
+      "options": [
+        "Glutamate",
+        "Serine",
+        "Valine"
+      ],
+      "explanation": "Lysine has an amino-containing side chain that is positively charged at physiological pH."
+    },
+    {
+      "id": "PPQ374",
+      "topicIndex": 11,
+      "question": "Which amino acid contains an imidazole ring?",
+      "answer": "Histidine",
+      "options": [
+        "Glycine",
+        "Leucine",
+        "Aspartate"
+      ],
+      "explanation": "Histidine's imidazole side chain can accept or donate protons near physiological pH."
+    },
+    {
+      "id": "PPQ375",
+      "topicIndex": 12,
+      "question": "Which vessel carries oxygenated blood from the lungs to the left atrium?",
+      "answer": "Pulmonary veins",
+      "options": [
+        "Pulmonary arteries",
+        "Superior vena cava",
+        "Coronary sinus"
+      ],
+      "explanation": "Pulmonary veins return oxygenated blood from the lungs to the left atrium."
+    },
+    {
+      "id": "PPQ376",
+      "topicIndex": 12,
+      "question": "Which vessel carries deoxygenated blood from the right ventricle to the lungs?",
+      "answer": "Pulmonary artery",
+      "options": [
+        "Aorta",
+        "Pulmonary vein",
+        "Carotid artery"
+      ],
+      "explanation": "The pulmonary trunk and its branches carry blood from the right ventricle to the pulmonary circulation."
+    },
+    {
+      "id": "PPQ377",
+      "topicIndex": 13,
+      "question": "Which spirometric value is the volume forcibly expired in the first second of a forced vital capacity manoeuvre?",
+      "answer": "FEV1",
+      "options": [
+        "FVC",
+        "Tidal volume",
+        "Residual volume"
+      ],
+      "explanation": "FEV1 is the volume exhaled during the first second of a forced expiratory manoeuvre."
+    },
+    {
+      "id": "PPQ378",
+      "topicIndex": 13,
+      "question": "What does forced vital capacity (FVC) measure?",
+      "answer": "The total volume forcibly expired after a maximal inspiration",
+      "options": [
+        "The air remaining after maximal expiration",
+        "The volume inspired in one quiet breath",
+        "The volume of anatomical dead space"
+      ],
+      "explanation": "FVC is the total volume exhaled forcefully and completely after the deepest possible breath."
+    },
+    {
+      "id": "PPQ379",
+      "topicIndex": 14,
+      "question": "Which nephron segment is the main site of regulated water reabsorption under antidiuretic hormone control?",
+      "answer": "Collecting duct",
+      "options": [
+        "Glomerular capillary",
+        "Bowman's space",
+        "Thin ascending limb only"
+      ],
+      "explanation": "ADH increases water permeability in collecting ducts by promoting aquaporin-2 insertion into the apical membrane."
+    },
+    {
+      "id": "PPQ380",
+      "topicIndex": 14,
+      "question": "Which hormone promotes sodium reabsorption and potassium secretion in the distal nephron?",
+      "answer": "Aldosterone",
+      "options": [
+        "Insulin",
+        "Thyroxine",
+        "Calcitonin"
+      ],
+      "explanation": "Aldosterone acts on principal cells to increase sodium reabsorption and potassium secretion."
+    },
+    {
+      "id": "PPQ381",
+      "topicIndex": 15,
+      "question": "Which structural unit is repeated along a myofibril and bounded by two Z discs?",
+      "answer": "Sarcomere",
+      "options": [
+        "Motor unit",
+        "Neuromuscular junction",
+        "Myelin segment"
+      ],
+      "explanation": "The sarcomere is the basic contractile unit extending from one Z disc to the next."
+    },
+    {
+      "id": "PPQ382",
+      "topicIndex": 15,
+      "question": "Which protein forms the thick filaments in skeletal muscle?",
+      "answer": "Myosin",
+      "options": [
+        "Actin",
+        "Troponin",
+        "Tropomyosin"
+      ],
+      "explanation": "Myosin molecules assemble into thick filaments and form cross-bridges with actin during contraction."
+    },
+    {
+      "id": "PPQ383",
+      "topicIndex": 16,
+      "question": "Which spinal reflex is tested by tapping the patellar tendon?",
+      "answer": "Knee jerk",
+      "options": [
+        "Plantar reflex",
+        "Corneal reflex",
+        "Gag reflex"
+      ],
+      "explanation": "Patellar tendon stretch activates quadriceps muscle spindles and produces knee extension through spinal reflex pathways."
+    },
+    {
+      "id": "PPQ384",
+      "topicIndex": 16,
+      "question": "Which cranial nerve carries visual information from the retina?",
+      "answer": "Optic nerve (CN II)",
+      "options": [
+        "Oculomotor nerve (CN III)",
+        "Trigeminal nerve (CN V)",
+        "Facial nerve (CN VII)"
+      ],
+      "explanation": "The optic nerve carries retinal ganglion-cell axons towards the visual pathways."
+    },
+    {
+      "id": "PPQ385",
+      "topicIndex": 17,
+      "question": "Which chart is commonly used to measure distance visual acuity?",
+      "answer": "Snellen chart",
+      "options": [
+        "Ishihara plates",
+        "Jaeger near-vision card only",
+        "Amsler grid"
+      ],
+      "explanation": "The Snellen chart measures distance visual acuity using rows of progressively smaller optotypes."
+    },
+    {
+      "id": "PPQ386",
+      "topicIndex": 17,
+      "question": "Which part of the retina has the highest density of cones for detailed central vision?",
+      "answer": "Fovea centralis",
+      "options": [
+        "Optic disc",
+        "Peripheral ora serrata",
+        "Retinal pigment epithelium only"
+      ],
+      "explanation": "The fovea contains a high density of cones and supports sharp central vision."
+    },
+    {
+      "id": "PPQ387",
+      "topicIndex": 18,
+      "question": "What is the purpose of running a reagent blank in a colorimetric protein assay?",
+      "answer": "To correct for absorbance from reagents and the assay background",
+      "options": [
+        "To determine the patient's blood group",
+        "To measure the sample's clotting time",
+        "To replace calibration standards"
+      ],
+      "explanation": "The blank accounts for absorbance from reagents and other non-analyte components so the sample signal can be corrected."
+    },
+    {
+      "id": "PPQ388",
+      "topicIndex": 18,
+      "question": "Which anticoagulant is unsuitable for potassium measurement because it contains potassium?",
+      "answer": "Potassium EDTA",
+      "options": [
+        "Lithium heparin",
+        "Sodium citrate",
+        "Plain serum tube"
+      ],
+      "explanation": "Potassium EDTA can contaminate a specimen with potassium and produce a falsely high result."
+    },
+    {
+      "id": "PPQ389",
+      "topicIndex": 19,
+      "question": "What is the respiratory quotient (RQ)?",
+      "answer": "The ratio of carbon dioxide produced to oxygen consumed",
+      "options": [
+        "The ratio of tidal volume to residual volume",
+        "The ratio of pulse rate to respiratory rate",
+        "The ratio of dead space to vital capacity"
+      ],
+      "explanation": "RQ is carbon dioxide production divided by oxygen consumption and varies with the predominant fuel being oxidised."
+    },
+    {
+      "id": "PPQ390",
+      "topicIndex": 19,
+      "question": "Which approximate RQ is expected when carbohydrate is the main fuel being oxidised?",
+      "answer": "1.0",
+      "options": [
+        "0.7",
+        "0.5",
+        "1.5"
+      ],
+      "explanation": "Complete carbohydrate oxidation produces approximately equal volumes of carbon dioxide and oxygen consumption, giving an RQ near 1.0."
+    },
+    {
+      "id": "PPQ391",
+      "topicIndex": 20,
+      "question": "Which part of the early embryo secretes human chorionic gonadotrophin?",
+      "answer": "Syncytiotrophoblast",
+      "options": [
+        "Amnion",
+        "Yolk sac endoderm",
+        "Neural tube"
+      ],
+      "explanation": "The syncytiotrophoblast produces hCG, which helps maintain the corpus luteum in early pregnancy."
+    },
+    {
+      "id": "PPQ392",
+      "topicIndex": 20,
+      "question": "What is the usual reference interval for semen liquefaction time in a routine laboratory assessment?",
+      "answer": "Within about 60 minutes",
+      "options": [
+        "Within 5 seconds",
+        "After 12 hours",
+        "Only after refrigeration"
+      ],
+      "explanation": "Semen normally liquefies within approximately 15–60 minutes; delayed liquefaction should be documented."
+    },
+    {
+      "id": "PPQ393",
+      "topicIndex": 21,
+      "question": "Which white blood cell typically has a multilobed nucleus and fine pale granules?",
+      "answer": "Neutrophil",
+      "options": [
+        "Basophil",
+        "Small lymphocyte",
+        "Monocyte"
+      ],
+      "explanation": "Neutrophils usually have a segmented nucleus and pale cytoplasmic granules and are important in acute bacterial responses."
+    },
+    {
+      "id": "PPQ394",
+      "topicIndex": 21,
+      "question": "Which blood-film finding describes red cells arranged in stacks resembling coins?",
+      "answer": "Rouleaux formation",
+      "options": [
+        "Spherocytosis",
+        "Schistocytosis",
+        "Target-cell formation"
+      ],
+      "explanation": "Rouleaux is linear stacking of red cells and may occur when plasma proteins are increased."
+    },
+    {
+      "id": "PPQ395",
+      "topicIndex": 22,
+      "question": "Which plasma protein contributes most to maintaining colloid osmotic pressure?",
+      "answer": "Albumin",
+      "options": [
+        "Fibrinogen",
+        "Immunoglobulin M",
+        "Haemoglobin"
+      ],
+      "explanation": "Albumin is the most abundant plasma protein and is the major contributor to plasma oncotic pressure."
+    },
+    {
+      "id": "PPQ396",
+      "topicIndex": 22,
+      "question": "Which test is commonly used to monitor warfarin therapy?",
+      "answer": "Prothrombin time expressed as INR",
+      "options": [
+        "Bleeding time",
+        "Thrombin time only",
+        "Platelet count alone"
+      ],
+      "explanation": "Warfarin reduces vitamin K-dependent clotting factors, and PT/INR is used to monitor its anticoagulant effect."
+    },
+    {
+      "id": "PPQ397",
+      "topicIndex": 23,
+      "question": "Which instrument is used to deliver a measured small volume of liquid accurately?",
+      "answer": "Micropipette",
+      "options": [
+        "Centrifuge",
+        "Colorimeter",
+        "Kymograph"
+      ],
+      "explanation": "A micropipette is designed to measure and transfer small liquid volumes within its specified range."
+    },
+    {
+      "id": "PPQ398",
+      "topicIndex": 23,
+      "question": "Why should a pipette tip be changed between different samples?",
+      "answer": "To prevent sample carryover and cross-contamination",
+      "options": [
+        "To increase the volume delivered",
+        "To change the wavelength of the assay",
+        "To make the sample clot faster"
+      ],
+      "explanation": "Changing tips prevents material from one sample contaminating another."
+    },
+    {
+      "id": "PPQ399",
+      "topicIndex": 24,
+      "question": "Which test detects pentose sugars using orcinol reagent?",
+      "answer": "Bial's test",
+      "options": [
+        "Biuret test",
+        "Benedict's test",
+        "Sudan III test"
+      ],
+      "explanation": "Bial's orcinol test gives a blue-green colour with pentoses after acid treatment."
+    },
+    {
+      "id": "PPQ400",
+      "topicIndex": 24,
+      "question": "Which test is used to detect amino acids using a purple or blue-violet colour?",
+      "answer": "Ninhydrin test",
+      "options": [
+        "Molisch test",
+        "Iodine test",
+        "Seliwanoff test"
+      ],
+      "explanation": "Ninhydrin reacts with free amino groups in many amino acids to produce a purple-blue product."
     }
   ]
 }
