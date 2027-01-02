@@ -270,6 +270,11 @@
       "name": "Cells A to D",
       "description": "Past-paper blood cell identification image: A basophil, B lymphocyte, C red blood cells, D eosinophil.",
       "image": "image-084.jpg"
+    },
+    {
+      "name": "Pipette fillers",
+      "description": "Mechanical fillers used to draw up and dispense liquid through graduated pipettes without mouth pipetting.",
+      "image": "IMG-20260615-WA0013.jpg"
     }
   ],
   "anatomyStations": [
@@ -613,6 +618,13 @@
           "description": "Top: plasma. Thin middle layer: white cells and platelets. Bottom: red cells.",
           "images": [
             "image-108.jpg"
+          ]
+        },
+        {
+          "name": "Pipette fillers",
+          "description": "Mechanical fillers used to draw up and dispense liquid through graduated pipettes without mouth pipetting.",
+          "images": [
+            "IMG-20260615-WA0013.jpg"
           ]
         }
       ]
@@ -969,97 +981,97 @@
     {
       "sourceKey": "0",
       "file": "image-140.jpg",
-      "label": "Haemoglobin meter (haemoglobinometer)"
+      "label": "Mercury sphygmomanometer"
     },
     {
       "sourceKey": "1",
       "file": "image-141.jpg",
-      "label": "Red cell pipette"
+      "label": "Tuning forks"
     },
     {
       "sourceKey": "2",
       "file": "image-142.jpg",
-      "label": "Haemocytometer"
+      "label": "Water-seal spirometer"
     },
     {
       "sourceKey": "3",
       "file": "image-143.jpg",
-      "label": "Neutrophil"
+      "label": "Stethoscope"
     },
     {
       "sourceKey": "4",
       "file": "image-144.jpg",
-      "label": null
+      "label": "Ishihara colour plates"
     },
     {
       "sourceKey": "5",
       "file": "image-145.jpg",
-      "label": "Westergren stand"
+      "label": "ECG R–R interval and segments"
     },
     {
       "sourceKey": "6",
       "file": "image-146.jpg",
-      "label": "Microhaematocrit centrifuge"
+      "label": "Reflex hammer set"
     },
     {
       "sourceKey": "7",
       "file": "image-147.jpg",
-      "label": null
+      "label": "Normal audiogram"
     },
     {
       "sourceKey": "8",
       "file": "image-148.jpg",
-      "label": null
+      "label": "Visual field chart"
     },
     {
       "sourceKey": "9",
       "file": "image-149.jpg",
-      "label": null
+      "label": "Snellen visual acuity chart"
     },
     {
       "sourceKey": "10",
       "file": "image-150.jpg",
-      "label": null
+      "label": "Einthoven's triangle"
     },
     {
       "sourceKey": "11",
-      "file": "image-151.jpg",
-      "label": null
+      "file": "image-158.jpg",
+      "label": "Oxygen-haemoglobin dissociation curve"
     },
     {
       "sourceKey": "12",
-      "file": "image-152.jpg",
-      "label": null
+      "file": "image-151.jpg",
+      "label": "Lung volumes diagram"
     },
     {
       "sourceKey": "13",
-      "file": "image-153.jpg",
-      "label": null
+      "file": "image-152.jpg",
+      "label": "Spirogram with lung capacities"
     },
     {
       "sourceKey": "14",
-      "file": "image-154.jpg",
-      "label": null
+      "file": "image-153.jpg",
+      "label": "ECG tracing"
     },
     {
       "sourceKey": "15",
-      "file": "image-155.jpg",
-      "label": null
+      "file": "image-154.jpg",
+      "label": "Blood grouping reaction chart"
     },
     {
       "sourceKey": "16",
-      "file": "image-156.jpg",
-      "label": null
+      "file": "image-155.jpg",
+      "label": "Mercury sphygmomanometer close-up"
     },
     {
       "sourceKey": "17",
-      "file": "image-157.jpg",
-      "label": null
+      "file": "image-156.jpg",
+      "label": "Spirometer tracing with volume values"
     },
     {
       "sourceKey": "18",
-      "file": "image-158.jpg",
-      "label": "Peak flow meter"
+      "file": "image-157.jpg",
+      "label": "Normal sinus rhythm ECG"
     }
   ],
   "mockExam": {
@@ -1111,7 +1123,7 @@
         "answer": "A positive. Anti-B.",
         "questionImages": [],
         "answerImages": [
-          "image-155.jpg"
+          "image-154.jpg"
         ]
       },
       {
@@ -1151,7 +1163,7 @@
           "image-140.jpg"
         ],
         "answerImages": [
-          "image-156.jpg"
+          "image-155.jpg"
         ]
       },
       {
@@ -1168,11 +1180,11 @@
         "question": "A normal ECG is shown. How do you find the rate and interpret it?",
         "answer": "1,500 divided by small squares between R waves. 60 to 100 with regular P waves is normal sinus rhythm.",
         "questionImages": [
-          "image-154.jpg"
+          "image-153.jpg"
         ],
         "answerImages": [
           "image-145.jpg",
-          "image-158.jpg"
+          "image-157.jpg"
         ]
       },
       {
@@ -1228,9 +1240,9 @@
         "answer": "Show quiet tidal breathing, a full breath in (inspiratory reserve), a full breath out (expiratory reserve), and residual volume below, which the spirometer does not record.",
         "questionImages": [],
         "answerImages": [
+          "image-151.jpg",
           "image-152.jpg",
-          "image-153.jpg",
-          "image-157.jpg"
+          "image-156.jpg"
         ]
       },
       {
@@ -1256,7 +1268,7 @@
         "answer": "Haemoglobin releases oxygen more easily. More carbon dioxide or acid, higher temperature, more 2,3-BPG.",
         "questionImages": [],
         "answerImages": [
-          "image-151.jpg"
+          "image-158.jpg"
         ]
       },
       {
