@@ -270,6 +270,11 @@
       "name": "Cells A to D",
       "description": "Past-paper blood cell identification image: A basophil, B lymphocyte, C red blood cells, D eosinophil.",
       "image": "image-084.jpg"
+    },
+    {
+      "name": "Pipette fillers",
+      "description": "Mechanical fillers used to draw up and dispense liquid through graduated pipettes without mouth pipetting.",
+      "image": "IMG-20260615-WA0013.jpg"
     }
   ],
   "anatomyStations": [
@@ -613,6 +618,13 @@
           "description": "Top: plasma. Thin middle layer: white cells and platelets. Bottom: red cells.",
           "images": [
             "image-108.jpg"
+          ]
+        },
+        {
+          "name": "Pipette fillers",
+          "description": "Mechanical fillers used to draw up and dispense liquid through graduated pipettes without mouth pipetting.",
+          "images": [
+            "IMG-20260615-WA0013.jpg"
           ]
         }
       ]
