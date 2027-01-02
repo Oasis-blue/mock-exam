@@ -174,14 +174,15 @@ addEventListener("popstate",()=>{
  const control=ppOpenScreen();
  if(control){control.click();setTimeout(ppSyncPhoneBack,0)}
 });
-function openTool(index,opener){const item=tools[index];if(!item)return;toolOpener=opener;toolTitle.textContent=item[0];const url="../"+item[1];toolFrame.contentWindow.location.replace(new URL(url,location.href).href);toolDirect.href=url;toolModal.hidden=false;document.body.style.overflow="hidden";toolClose.focus()}
+function openTool(index,opener){const item=tools[index];if(!item)return;toolOpener=opener;toolTitle.textContent=item[0];const url="../"+item[1];toolFrame.contentWindow.location.replace(previewAsset(url));toolDirect.href=previewAsset(url);toolModal.hidden=false;document.body.style.overflow="hidden";toolClose.focus()}
 function closeTool(){if(toolModal.hidden)return;toolModal.hidden=true;toolFrame.contentWindow.location.replace("about:blank");document.body.style.overflow="";if(toolOpener)toolOpener.focus();toolOpener=null}
 document.addEventListener("click",e=>{const launch=e.target.closest("[data-tool]");if(launch){openTool(Number(launch.dataset.tool),launch);return}if(e.target===toolModal)closeTool()});
 toolClose.addEventListener("click",closeTool);document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!toolModal.hidden)closeTool()});
 let loadSlowTimer=null,loadAttempt=0;
 function loadingMessage(title,message,slow=false){const t=document.getElementById("load-title"),m=document.getElementById("load-message"),s=document.getElementById("load-slow");if(t)t.textContent=title;if(m)m.textContent=message;if(s)s.hidden=!slow}
+function previewAsset(path){const page=new URL(location.href);if(!page.pathname.endsWith("/"))page.pathname+="/";return new URL(path,page).href}
 function stopLoading(){clearTimeout(loadSlowTimer);loadSlowTimer=null;document.getElementById("splash")?.classList.add("done")}
-async function loadJson(path,label){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),18000);try{const url=new URL(path,location.href);url.searchParams.set("_",String(loadAttempt));const response=await fetch(url.href,{cache:"no-store",signal:controller.signal});if(!response.ok)throw Error(label+" returned an error ("+response.status+").");return await response.json()}catch(error){if(error.name==="AbortError")throw Error(label+" took too long to respond.");throw error}finally{clearTimeout(timer)}}
+async function loadJson(path,label){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),18000);try{const url=new URL(previewAsset(path));url.searchParams.set("_",String(loadAttempt));const response=await fetch(url.href,{cache:"no-store",signal:controller.signal});if(!response.ok)throw Error(label+" returned an error ("+response.status+").");return await response.json()}catch(error){if(error.name==="AbortError")throw Error(label+" took too long to respond.");throw error}finally{clearTimeout(timer)}}
 setTimeout(()=>document.getElementById("splash")?.classList.add("done"),950);
 async function loadContent(){
  loadAttempt++;clearTimeout(loadSlowTimer);loadingMessage("Getting your practical guides ready","Loading study guides, questions and visual resources…");
