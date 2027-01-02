@@ -86,6 +86,162 @@
         [
           "Why is mean cell haemoglobin concentration the most reliable red cell index?",
           "Because it is calculated from haemoglobin and packed cell volume only. It does not use the red cell count, which often has a large error."
+        ],
+        [
+          "What is Rh incompatibility in pregnancy, and how is it prevented?",
+          "An RhD-negative mother may form anti-D antibodies after exposure to RhD-positive fetal red cells. These antibodies can affect a later RhD-positive pregnancy. Anti-D immunoglobulin prevents sensitisation when given at the recommended times."
+        ],
+        [
+          "Who is the universal donor and who is the universal recipient?",
+          "For red-cell transfusion, group O negative is the usual universal donor and AB positive the usual universal recipient. Compatibility testing is still required."
+        ],
+        [
+          "What is cross-matching?",
+          "Testing donor red cells against recipient plasma in the laboratory to check for an incompatible reaction before transfusion."
+        ],
+        [
+          "What is haemophilia?",
+          "An inherited bleeding disorder caused by deficiency or dysfunction of a clotting factor. Haemophilia A involves factor VIII and B factor IX; routine platelet-related bleeding time is usually normal."
+        ],
+        [
+          "Why is clotting time longer than bleeding time?",
+          "A platelet plug can form quickly, while coagulation requires a sequence of clotting-factor reactions that produces fibrin."
+        ],
+        [
+          "What is the normal life span of a red cell, and where is it destroyed?",
+          "About 120 days. Old red cells are removed mainly by macrophages in the spleen, and also in the liver and bone marrow."
+        ],
+        [
+          "What is rouleaux formation?",
+          "Red cells arranged in stacks resembling a pile of coins."
+        ],
+        [
+          "Which hormone is the main stimulus for making red cells?",
+          "Erythropoietin, produced mainly by the kidneys in response to reduced oxygen delivery."
+        ],
+        [
+          "Name two causes of a low platelet count.",
+          "Examples include reduced bone-marrow production, dengue, disseminated intravascular coagulation, immune destruction and some medicines."
+        ],
+        [
+          "Why is the red cell dilution 1 in 200 and not 1 in 202?",
+          "Blood is drawn to the 0.5 mark and diluting fluid to 101. The effective dilution is based on the 100-part bulb volume; fluid in the stem is discarded before charging the chamber."
+        ],
+        [
+          "Why should a cell pipette not be shaken along its long axis?",
+          "Vigorous end-to-end shaking can introduce bubbles, disrupt the measured mixture or cause fluid to spill. Mix using the method specified for the pipette."
+        ],
+        [
+          "What does each part of Hayem's fluid do?",
+          "Sodium chloride helps maintain osmotic balance, sodium sulphate helps reduce cell aggregation, mercuric chloride acts as a preservative, and water is the solvent. Mercuric chloride is toxic and requires appropriate laboratory controls."
+        ],
+        [
+          "How do you tell red cells from dust on the counting chamber?",
+          "Red cells are fairly uniform round discs with a consistent appearance and central pallor; dust particles vary in shape, size and colour."
+        ],
+        [
+          "When is blood drawn to the 1 mark of the red cell pipette?",
+          "In some protocols for severe anaemia, blood is drawn to the 1 mark to make a 1:100 dilution. Follow the specified pipette method and calculation."
+        ],
+        [
+          "Which part of the capillary tube must not be included in the haematocrit reading?",
+          "The buffy coat, the thin layer of white blood cells and platelets between packed red cells and plasma."
+        ],
+        [
+          "How full should a haematocrit capillary tube be?",
+          "Approximately three-quarters full, then sealed securely at one end before centrifugation."
+        ],
+        [
+          "Why should the haematocrit be measured promptly after collection?",
+          "Storage can change red-cell volume and integrity, including swelling or haemolysis, which can distort the packed-cell-volume result. Follow the method's stated time limit."
+        ],
+        [
+          "In Sahli's method, why wait about 10 minutes after adding blood to the acid?",
+          "To allow haemoglobin to convert fully to brown acid haematin before colour matching."
+        ],
+        [
+          "Why is the stirrer kept in the tube but above the solution while matching colour?",
+          "Leaving it immersed can affect the apparent colour, while removing it may carry solution out. Keep it above the liquid as the method directs."
+        ],
+        [
+          "Which routine method of measuring haemoglobin is generally more accurate than Sahli's method?",
+          "A validated photometric method such as the cyanmethaemoglobin method is generally more precise than visual colour matching, although method-specific limitations apply."
+        ],
+        [
+          "Why is the Westergren method more sensitive than the Wintrobe method for sedimentation rate?",
+          "The longer Westergren column allows a larger distance of sedimentation to be observed, improving sensitivity to raised rates."
+        ],
+        [
+          "Does a high zeta potential raise or lower the sedimentation rate?",
+          "It lowers it. Greater surface charge increases repulsion between red cells, reducing rouleaux formation and slowing sedimentation."
+        ],
+        [
+          "Which plasma proteins raise the sedimentation rate?",
+          "Fibrinogen and globulins can promote rouleaux formation, increasing the erythrocyte sedimentation rate."
+        ],
+        [
+          "Name two conditions that can lower the sedimentation rate.",
+          "Examples include polycythaemia, sickle-cell disease, hereditary spherocytosis and low fibrinogen."
+        ],
+        [
+          "What does each part of Turk's fluid do?",
+          "Acetic acid lyses red cells, gentian violet stains white-cell nuclei, and water is the solvent."
+        ],
+        [
+          "What is the dilution for a total white cell count?",
+          "A 1:20 dilution: draw blood to the 0.5 mark and Turk's fluid to the 11 mark in the standard white-cell pipette."
+        ],
+        [
+          "What is the normal total white cell count?",
+          "About 4,000 to 11,000 cells per microlitre (mm³) of blood; reference intervals vary by laboratory and population."
+        ],
+        [
+          "What is leucopenia?",
+          "A white-cell count below the relevant reference range; a commonly used adult threshold is 4,000 cells per microlitre."
+        ],
+        [
+          "Why must the methyl alcohol in Leishman stain be free of acetone?",
+          "Acetone can damage cell morphology and interfere with reliable staining."
+        ],
+        [
+          "Why is a blood film left with undiluted Leishman stain first, then diluted?",
+          "Methanol in the stain fixes the cells first. Buffered water is then added to allow the dyes to stain cellular structures."
+        ],
+        [
+          "Which part of a blood film is best for counting white cells?",
+          "The monolayer just behind the feathered edge, where red cells are mostly separate and white cells can be assessed without excessive overlap."
+        ],
+        [
+          "What is the precursor cell of platelets?",
+          "The megakaryocyte, a large cell in the bone marrow that releases platelet fragments."
+        ],
+        [
+          "Which method of bleeding time is more standardised, Duke or Ivy?",
+          "The Ivy method is more standardised because a defined cuff pressure is applied, commonly 40 mmHg. Bleeding-time tests are now largely obsolete in clinical practice."
+        ],
+        [
+          "Which clotting factors are deficient in haemophilia A, B and C?",
+          "A: factor VIII. B: factor IX. C: factor XI."
+        ],
+        [
+          "Why is the first RhD-positive baby of an RhD-negative mother often not affected by anti-D disease?",
+          "Sensitisation commonly occurs when fetal red cells enter the maternal circulation late in pregnancy or at delivery, so clinically significant anti-D may develop after the first birth. This is not guaranteed; prevention is important."
+        ],
+        [
+          "Why does ABO mismatch between mother and baby rarely cause severe haemolytic disease?",
+          "Maternal anti-A and anti-B are often IgM, which does not cross the placenta. Some group O mothers have IgG antibodies, so mild or occasionally significant disease can still occur."
+        ],
+        [
+          "What is the difference between major and minor cross-matching?",
+          "Major: donor red cells are tested with recipient plasma. Minor: donor plasma is tested with recipient red cells; many modern protocols no longer perform routine minor cross-matching."
+        ],
+        [
+          "How is donated blood stored?",
+          "Red-cell units are refrigerated at about 2–6°C in an approved anticoagulant-preservative solution. Storage life depends on the solution and local blood-service standards; CPDA-1 commonly permits up to 35 days."
+        ],
+        [
+          "Which blood group system is linked to resistance to vivax malaria?",
+          "The Duffy blood-group system. Absence of Duffy antigen on red cells is associated with strong resistance to many Plasmodium vivax strains."
         ]
       ],
       "l": [
@@ -96,7 +252,7 @@
         ],
         [
           "Total white blood cell count",
-          "What it is for\nTo check for infection or a disease of the white blood cells.\n\nWhat you need\nA white cell pipette (it has a white bead inside), Turk's diluting fluid, a Neubauer counting chamber and a microscope.\n\nSteps\n1. Suck blood up to the 0.5 mark on the pipette.\n2. Suck Turk's fluid up to the 11 mark.\n3. Mix, throw away the first few drops, then fill the counting chamber.\n4. Using the 10x lens, count the white cells in the 4 large corner squares.\n\nReading the result\nMultiply the number you counted by 50. This gives white cells per microlitre of blood.\nNormal: 4,000 to 11,000.\n\nWhy it works\nTurk's fluid contains a weak acid that bursts the red cells, so they are out of the way. It also contains a violet dye that colours the white cells so you can see them.\n\nMistakes to avoid\nDo not overfill the counting chamber.\nUse the 10× objective to scan and count white cells in the four large corner squares. Follow the microscope and chamber protocol specified for the practical examination.\n\n## Connect it to theory\nWhite blood cells are part of innate and adaptive immunity. Turk's fluid removes red cells from view so the white cells can be counted, but the total count does not identify which cell type is increased or establish the cause of an abnormality. The differential count provides that extra information. A poor chamber fill, uneven cell distribution or incorrect dilution changes the number counted and therefore the calculated concentration.\n\n## Think it through\nIf the total white-cell count is high, what additional information does a differential count provide, and why can the total alone not identify the cause?",
+          "What it is for\nTo check for infection or a disease of the white blood cells.\n\nWhat you need\nA white cell pipette (it has a white bead inside), Turk's diluting fluid, a Neubauer counting chamber and a microscope.\n\nSteps\n1. Suck blood up to the 0.5 mark on the pipette.\n2. Suck Turk's fluid up to the 11 mark.\n3. Mix, throw away the first few drops, then fill the counting chamber.\n4. Using the 10x lens, count the white cells in the 4 large corner squares.\n\nReading the result\nMultiply the number you counted by 50. This gives white cells per microlitre of blood.\nNormal: 4,000 to 11,000.\n\nWhy it works\nTurk's fluid contains a weak acid that bursts the red cells, so they are out of the way. It also contains a violet dye that colours the white cells so you can see them.\n\nMistakes to avoid\nDo not overfill the counting chamber.\nUse the 10× objective to scan and count white cells in the four large corner squares. Follow the microscope and chamber protocol specified for the practical examination.\n\n## Connect it to theory\nWhite blood cells are part of innate and adaptive immunity. Turk's fluid removes red cells from view so the white cells can be counted, but the total count does not identify which cell type is increased or establish the cause of an abnormality. The differential count provides that extra information. A poor chamber fill, uneven cell distribution or incorrect dilution changes the number counted and therefore the calculated concentration.\n\n## Think it through\nIf the total white-cell count is high, what additional information does a differential count provide, and why can the total alone not identify the cause?\n\n## Microscope choice\nThe 10× objective is commonly used to scan and count the four large corner squares. Use the magnification specified by the validated chamber protocol.",
           2
         ],
         [
@@ -106,7 +262,7 @@
         ],
         [
           "Differential white blood cell count",
-          "What it is for\nTo find which type of white blood cell has gone up or down. This gives a clue to the cause of an illness.\n\nWhat you need\nGlass slides, a spreader slide, Leishman stain, buffered or distilled water, immersion oil and a microscope.\n\nSteps\n1. Spread a thin film of blood on a slide and let it dry.\n2. Cover it with Leishman stain for about 2 minutes. This fixes the cells.\n3. Add water and leave for about 8 minutes. This colours the cells.\n4. Rinse and let the slide dry.\n5. Add a drop of immersion oil, use the 100x lens, and count 100 white cells, noting the type of each one.\n\nReading the result\nBecause you count 100 cells, each number is already a percentage.\nNeutrophils: 50 to 70%.\nLymphocytes: 20 to 40%.\nMonocytes: 2 to 8%.\nEosinophils: 1 to 4%.\nBasophils: less than 1%.\n\nWhy it works\nThe alcohol in the stain first fixes the cells, which means it holds them in place and preserves their shape. Adding water then lets the dyes colour them.\n\nMistakes to avoid\nDo not make the film thick, or the cells overlap and their shapes are hidden. A good film gets thinner towards a soft, feathery end.\n\n## Connect it to theory\nThe differential count describes the relative proportions of the five main white-cell types. Neutrophils commonly rise in acute bacterial inflammation, eosinophils in some parasitic and allergic conditions, and lymphocytes in many viral responses, but none of these patterns is diagnostic alone. A percentage can be misleading when the total white-cell count is abnormal; the absolute cell count gives a more complete picture. Cell morphology and clinical context matter too.\n\n## Think it through\nWhy should you consider the absolute number of a cell type as well as its percentage when interpreting a differential count?",
+          "What it is for\nTo find which type of white blood cell has gone up or down. This gives a clue to the cause of an illness.\n\nWhat you need\nGlass slides, a spreader slide, Leishman stain, buffered or distilled water, immersion oil and a microscope.\n\nSteps\n1. Spread a thin film of blood on a slide and let it dry.\n2. Cover it with Leishman stain for about 2 minutes. This fixes the cells.\n3. Add water and leave for about 8 minutes. This colours the cells.\n4. Rinse and let the slide dry.\n5. Add a drop of immersion oil, use the 100x lens, and count 100 white cells, noting the type of each one.\n\nReading the result\nBecause you count 100 cells, each number is already a percentage.\nNeutrophils: 50 to 70%.\nLymphocytes: 20 to 40%.\nMonocytes: 2 to 8%.\nEosinophils: 1 to 4%.\nBasophils: less than 1%.\n\nWhy it works\nThe alcohol in the stain first fixes the cells, which means it holds them in place and preserves their shape. Adding water then lets the dyes colour them.\n\nMistakes to avoid\nDo not make the film thick, or the cells overlap and their shapes are hidden. A good film gets thinner towards a soft, feathery end.\n\n## Connect it to theory\nThe differential count describes the relative proportions of the five main white-cell types. Neutrophils commonly rise in acute bacterial inflammation, eosinophils in some parasitic and allergic conditions, and lymphocytes in many viral responses, but none of these patterns is diagnostic alone. A percentage can be misleading when the total white-cell count is abnormal; the absolute cell count gives a more complete picture. Cell morphology and clinical context matter too.\n\n## Think it through\nWhy should you consider the absolute number of a cell type as well as its percentage when interpreting a differential count?\n\n## Common adult reference proportions\nNeutrophils: about 50–70%; lymphocytes: 20–40%; monocytes: 2–8%; eosinophils: 1–4%; basophils: usually below 1%. Reference intervals vary by laboratory, age and population.",
           3
         ],
         [
@@ -136,7 +292,7 @@
         ],
         [
           "Bleeding time and clotting time",
-          "What it is for\nBleeding time checks the platelets and blood vessels. Clotting time checks the clotting proteins in the blood.\n\nWhat you need\nA sterile lancet, filter paper, capillary tubes and a stopwatch.\n\nSteps\n1. For bleeding time (Duke method): prick the ear lobe and start timing.\n2. Every 30 seconds, touch the drop with filter paper until the bleeding stops.\n3. For clotting time: prick, start timing and fill a capillary tube with blood.\n4. Every 30 seconds, break off a small piece of the tube until you see a thin thread joining the pieces.\n\nReading the result\nNormal bleeding time: about 1 to 5 minutes.\nNormal clotting time: approximately 5 to 11 minutes with the capillary-tube method; reference ranges vary with the method used.\n\nWhy it works\nA small wound stops bleeding when platelets form a plug. The thin thread in the tube is fibrin, and it shows that the blood has clotted.\n\nMistakes to avoid\nDo not squeeze or rub the wound.\nIn haemophilia (an inherited clotting disorder) clotting time is long, but bleeding time is normal.\n\n## Connect it to theory\nHaemostasis has linked stages: vessel constriction, platelet-plug formation and coagulation, which generates fibrin to stabilise the plug. Bleeding time mainly reflects platelet and small-vessel function, whereas clotting-time methods assess parts of the coagulation process. These older bedside tests are crude and have largely been replaced by more specific laboratory tests. Technique, wound depth, temperature and timing can all affect results.\n\n## Think it through\nWhich part of haemostasis is each test mainly examining, and why are bleeding time and clotting time not interchangeable?",
+          "What it is for\nBleeding time checks the platelets and blood vessels. Clotting time checks the clotting proteins in the blood.\n\nWhat you need\nA sterile lancet, filter paper, capillary tubes and a stopwatch.\n\nSteps\n1. For bleeding time (Duke method): prick the ear lobe and start timing.\n2. Every 30 seconds, touch the drop with filter paper until the bleeding stops.\n3. For clotting time: prick, start timing and fill a capillary tube with blood.\n4. Every 30 seconds, break off a small piece of the tube until you see a thin thread joining the pieces.\n\nReading the result\nNormal bleeding time: about 1 to 5 minutes.\nNormal clotting time: approximately 5 to 11 minutes with the capillary-tube method; reference ranges vary with the method used.\n\nWhy it works\nA small wound stops bleeding when platelets form a plug. The thin thread in the tube is fibrin, and it shows that the blood has clotted.\n\nMistakes to avoid\nDo not squeeze or rub the wound.\nIn haemophilia (an inherited clotting disorder) clotting time is long, but bleeding time is normal.\n\n## Connect it to theory\nHaemostasis has linked stages: vessel constriction, platelet-plug formation and coagulation, which generates fibrin to stabilise the plug. Bleeding time mainly reflects platelet and small-vessel function, whereas clotting-time methods assess parts of the coagulation process. These older bedside tests are crude and have largely been replaced by more specific laboratory tests. Technique, wound depth, temperature and timing can all affect results.\n\n## Think it through\nWhich part of haemostasis is each test mainly examining, and why are bleeding time and clotting time not interchangeable?\n\n## Reference ranges\nBleeding-time ranges depend on method: Duke is often quoted as under 3 minutes and Ivy as under 8 minutes. A capillary-tube clotting-time range of about 5–11 minutes is method-dependent. These older tests are not substitutes for modern coagulation investigations.",
           null
         ]
       ],
@@ -396,6 +552,18 @@
         [
           "How can you tell whether a solid or a liquid is pure?",
           "Sharp melting point for a solid; constant boiling point for a liquid."
+        ],
+        [
+          "What is pH, and which instrument measures it?",
+          "pH is the negative base-10 logarithm of hydrogen-ion activity and indicates how acidic or alkaline a solution is. A calibrated pH meter measures it."
+        ],
+        [
+          "Why does pH matter in biochemical reactions?",
+          "Enzyme activity depends on pH. A change can alter the ionisation, shape and binding properties of proteins and reduce reaction efficiency."
+        ],
+        [
+          "Which chemicals would make a neutral solution strongly acidic or strongly alkaline?",
+          "Strong acids such as hydrochloric or sulphuric acid lower pH. Strong alkalis such as sodium hydroxide or potassium hydroxide raise pH."
         ]
       ],
       "l": [
@@ -410,6 +578,21 @@
         [
           "Biuret",
           "Copper in alkali binds peptide bonds and turns violet.\n\nIn plain language\nProteins contain peptide bonds linking amino acids. In the alkaline Biuret reaction, copper ions form a violet complex with these bonds. More peptide bonds in the sample generally produce a deeper violet colour, which can be measured against a standard.\n\n## Connect it to theory\nThe Biuret reaction detects peptide bonds, which link amino acids in peptides and proteins. Under alkaline conditions, copper ions form a violet complex with these bonds. Free amino acids do not provide the same peptide-bond response, so the test is used for proteins and larger peptides rather than as a general test for every amino acid.\n\n## Think it through\nA deeper colour usually indicates more protein only when the reaction conditions and measurement range are suitable. Use a blank and a known standard, and dilute samples that exceed the assay's linear range."
+        ],
+        [
+          "Working out a concentration",
+          "## The idea\nA colour-based assay compares an unknown sample with a standard of known concentration. Within the assay's working range, a stronger colour usually gives a higher absorbance.\n## Formula\nTest concentration = (test reading ÷ standard reading) × standard concentration.\n## Example\n(0.011 ÷ 0.031) × 1 mg/mL = 0.355 mg/mL.",
+          null
+        ],
+        [
+          "pH and buffers",
+          "## What pH is\npH indicates how acidic or alkaline a solution is. A pH of 7 is neutral at about 25°C; lower values are acidic and higher values are alkaline.\n## What a buffer does\nA buffer resists changes in pH when small amounts of acid or alkali are added. This helps maintain conditions in which enzymes and other proteins function.",
+          null
+        ],
+        [
+          "Proteins and denaturation",
+          "## Denaturation\nHeat, strong acid, strong alkali and some chemicals can disrupt a protein's folded structure. The protein may lose its function, while its amino-acid chain usually remains joined unless the peptide bonds are also hydrolysed.",
+          null
         ]
       ],
       "g": "Biochemistry"
@@ -537,6 +720,50 @@
         [
           "ACh (acetylcholine), adrenaline, atropine, Ca (calcium) and K (potassium) on the heart",
           "acetylcholine (ACh) slows; adrenaline speeds and strengthens; atropine blocks ACh; excess Ca (calcium) arrests in systole; excess K (potassium) arrests in diastole."
+        ],
+        [
+          "How do isometric and isotonic contractions differ?",
+          "Isometric contraction develops tension without a change in muscle length. Isotonic contraction changes muscle length while the load is approximately constant."
+        ],
+        [
+          "What are absolute and relative refractory periods?",
+          "During the absolute refractory period, a second action potential cannot be generated. During the relative refractory period, a stronger-than-usual stimulus may trigger one."
+        ],
+        [
+          "How can adequate pithing be assessed in an approved frog practical?",
+          "The authorised protocol requires confirmation of loss of brain and spinal reflex responses by trained personnel. Animal procedures must follow institutional ethical approval and welfare rules."
+        ],
+        [
+          "Why should a frog nerve not be touched with metal instruments?",
+          "Metal contact can mechanically damage or electrically stimulate the nerve. Use the non-damaging instrument specified by the approved practical protocol."
+        ],
+        [
+          "Why has frog tissue been used in nerve and muscle experiments?",
+          "Frog nerve and muscle preparations are accessible for dissection and can remain responsive for a period in suitable physiological solution, making basic excitation–contraction experiments practical."
+        ],
+        [
+          "What are threshold and supramaximal stimuli?",
+          "Threshold is the weakest stimulus that produces a detectable response. A supramaximal stimulus is stronger than the stimulus needed to produce the maximal response."
+        ],
+        [
+          "Why can a stronger stimulus produce a larger whole-muscle contraction up to a limit?",
+          "Increasing stimulus strength recruits additional motor axons and motor units. Once all available units are recruited, further increases do not raise the response."
+        ],
+        [
+          "What is a motor unit?",
+          "One motor neuron and all the muscle fibres it innervates."
+        ],
+        [
+          "What can warming Ringer's solution do to a frog muscle twitch?",
+          "Within a suitable physiological range, warming can speed the twitch and shorten its phases; the effect on peak height depends on temperature and preparation."
+        ],
+        [
+          "Why is the warm condition often tested before the cold condition in a muscle practical?",
+          "Cooling can depress tissue responsiveness and recovery may be slow or incomplete, so the sequence helps preserve a responsive preparation for comparison."
+        ],
+        [
+          "What is heat rigor?",
+          "Persistent muscle stiffness caused by heat-induced protein damage and loss of normal contractile function, at sufficiently high temperatures."
         ]
       ]
     },
@@ -548,6 +775,11 @@
         [
           "Order of work for an unknown sugar",
           "Molisch (is it a carbohydrate?), iodine (polysaccharide?), Benedict (reducing?), Barfoed (monosaccharide?), then Seliwanoff (ketose?) and Bial (pentose?).\n\nIn plain language\nThe tests are arranged to narrow down the identity of an unknown carbohydrate. Molisch is a broad screen for carbohydrates; iodine helps identify starch-like polysaccharides; Benedict detects reducing sugars; Barfoed helps distinguish monosaccharides from disaccharides under controlled timing; Seliwanoff helps distinguish ketoses; and Bial is used for pentoses. No single colour test should be interpreted without its conditions and controls.\n\n## Connect it to theory\nEach carbohydrate test targets a different chemical property: broad carbohydrate detection, reducing ability, monosaccharide behaviour, ketose reactivity or pentose chemistry. The sequence narrows possibilities but does not provide absolute identification. Heating time, reagent freshness, concentration and the order of addition affect colour and precipitate formation. Include known positive and negative controls where the practical protocol allows, and interpret the complete pattern rather than one colour.\n\n## Think it through\nWhich chemical property is each sugar test detecting, and why is the complete sequence more informative than one positive colour reaction?"
+        ],
+        [
+          "Identifying an unknown sugar",
+          "## A useful sequence\n1. Molisch: screen for carbohydrate.\n2. Iodine: test for starch and some other polysaccharides.\n3. Benedict: detect reducing sugars.\n4. Barfoed: help distinguish monosaccharides from disaccharides by reaction rate under the test conditions.\n5. Seliwanoff: distinguish ketose-rich samples by a rapid coloured reaction.\n6. Bial: test for pentoses.\nInterpret the whole pattern rather than relying on one reaction; concentration, heating time and reagent condition affect results.",
+          null
         ]
       ],
       "q": [
@@ -614,6 +846,10 @@
         [
           "Rf (retention factor in chromatography) value in chromatography",
           "Distance moved by substance / distance moved by solvent."
+        ],
+        [
+          "What is the Rf value in chromatography?",
+          "Rf = distance travelled by the substance from the origin ÷ distance travelled by the solvent front from the origin. Measure both distances in the same direction."
         ]
       ]
     },
@@ -624,11 +860,11 @@
       "l": [
         [
           "One formula for most tests",
-          "Test concentration = [(ODtest − ODblank) ÷ (ODstandard − ODblank)] × standard concentration.\n\nWhat the abbreviations mean\n- OD means optical density (also called absorbance): how much light a solution absorbs.\n- ODtest is the optical density of the unknown test sample.\n- ODblank is the optical density of the blank. Subtracting it removes background colour from the reagents and cuvette.\n- ODstandard is the optical density of the standard solution, whose concentration is already known.\n\nIn plain language\nThe blank corrects for background colour from the reagents and cuvette. The standard is a sample with a known concentration. Comparing the test absorbance with the standard estimates the unknown concentration, provided the readings are in the method's linear range and the blank has been subtracted consistently.\n\n## Connect it to theory\nThe standard-comparison formula assumes the blank-corrected absorbance is proportional to concentration over the measured range. Subtracting the blank removes background absorbance; comparing with the standard converts the optical signal into concentration units. If the calibration curve is non-linear, or if the test lies outside the validated range, the simple ratio is unreliable. Check units, dilution factors and whether the method requires a multi-point standard curve.\n\n## Think it through\nWhy must the blank be subtracted from both test and standard readings, and what assumption allows the absorbance ratio to estimate concentration?"
+          "Test concentration = [(ODtest − ODblank) ÷ (ODstandard − ODblank)] × standard concentration.\n\nWhat the abbreviations mean\n- OD means optical density (also called absorbance): how much light a solution absorbs.\n- ODtest is the optical density of the unknown test sample.\n- ODblank is the optical density of the blank. Subtracting it removes background colour from the reagents and cuvette.\n- ODstandard is the optical density of the standard solution, whose concentration is already known.\n\nIn plain language\nThe blank corrects for background colour from the reagents and cuvette. The standard is a sample with a known concentration. Comparing the test absorbance with the standard estimates the unknown concentration, provided the readings are in the method's linear range and the blank has been subtracted consistently.\n\n## Connect it to theory\nThe standard-comparison formula assumes the blank-corrected absorbance is proportional to concentration over the measured range. Subtracting the blank removes background absorbance; comparing with the standard converts the optical signal into concentration units. If the calibration curve is non-linear, or if the test lies outside the validated range, the simple ratio is unreliable. Check units, dilution factors and whether the method requires a multi-point standard curve.\n\n## Think it through\nWhy must the blank be subtracted from both test and standard readings, and what assumption allows the absorbance ratio to estimate concentration?\n\n## Blank correction\nA reagent blank contains the assay chemicals but no sample. Subtract its reading from both the test and standard readings to correct for background absorbance.\nCorrected test concentration = [(test reading − blank) ÷ (standard reading − blank)] × standard concentration."
         ],
         [
           "Clearance",
-          "The plasma volume cleared per minute: urine concentration x urine flow / plasma concentration.\n\nIn plain language\nClearance is the notional volume of plasma from which a substance is completely removed each minute. It is calculated from how much appears in urine each minute divided by its concentration in plasma. It is a way to assess kidney handling of a substance, not the actual volume of urine produced.\n\n## Connect it to theory\nRenal clearance links urine excretion to the concentration of a substance in plasma. Clearance = (urine concentration × urine flow rate) ÷ plasma concentration. If a substance is freely filtered and neither reabsorbed nor secreted, its clearance approximates glomerular filtration rate. If it is reabsorbed, clearance is lower; if it is secreted, clearance can exceed filtration rate.\n\n## Think it through\nUrine flow must be expressed per unit time, commonly mL/min, and plasma and urine concentrations must use compatible units. An incomplete timed urine collection or an incorrectly timed blood sample can make the calculated clearance misleading."
+          "The plasma volume cleared per minute: urine concentration x urine flow / plasma concentration.\n\nIn plain language\nClearance is the notional volume of plasma from which a substance is completely removed each minute. It is calculated from how much appears in urine each minute divided by its concentration in plasma. It is a way to assess kidney handling of a substance, not the actual volume of urine produced.\n\n## Connect it to theory\nRenal clearance links urine excretion to the concentration of a substance in plasma. Clearance = (urine concentration × urine flow rate) ÷ plasma concentration. If a substance is freely filtered and neither reabsorbed nor secreted, its clearance approximates glomerular filtration rate. If it is reabsorbed, clearance is lower; if it is secreted, clearance can exceed filtration rate.\n\n## Think it through\nUrine flow must be expressed per unit time, commonly mL/min, and plasma and urine concentrations must use compatible units. An incomplete timed urine collection or an incorrectly timed blood sample can make the calculated clearance misleading.\n\n## What it means\nClearance is the volume of plasma that is completely cleared of a substance per unit time.\n## Formula\nClearance = (urine concentration × urine volume per minute) ÷ plasma concentration."
         ]
       ],
       "q": [
@@ -674,12 +910,12 @@
         ],
         [
           "How to do it",
-          "What you need\nWater bath, test tubes, pipettes, colorimeter, glucose standard (100 mg/dL (milligrams per decilitre)), O-toluidine reagent. Collect the blood in a fluoride tube.\n\nSteps\n1. Label three tubes: Blank, Standard and Test.\n2. Put 5 mL of O-toluidine reagent in each.\n3. Add 0.1 mL serum or plasma to Test, 0.1 mL glucose standard to Standard, and 0.1 mL distilled water to Blank.\n4. Mix and heat at 100°C for exactly 12 minutes.\n5. Cool in cold water for 5 minutes.\n6. Read at 630 nanometres.\n\n## Connect it to theory\nThe blank, standard and test are processed together so background colour and reaction conditions are comparable. Heating time and temperature control the reaction, while cooling before measurement helps make readings consistent. Fluoride-containing collection tubes inhibit glycolysis and help prevent cells from consuming glucose after collection. O-toluidine is hazardous: follow the laboratory risk assessment, use protective equipment and dispose of waste correctly.\n\n## Think it through\nWhy must the blank, standard and test be heated and cooled consistently, and what risk is associated with the O-toluidine reagent?",
+          "What you need\nWater bath, test tubes, pipettes, colorimeter, glucose standard (100 mg/dL (milligrams per decilitre)), O-toluidine reagent. Collect the blood in a fluoride tube.\n\nSteps\n1. Label three tubes: Blank, Standard and Test.\n2. Put 5 mL of O-toluidine reagent in each.\n3. Add 0.1 mL serum or plasma to Test, 0.1 mL glucose standard to Standard, and 0.1 mL distilled water to Blank.\n4. Mix and heat at 100°C for exactly 12 minutes.\n5. Cool in cold water for 5 minutes.\n6. Read at 630 nanometres.\n\n## Connect it to theory\nThe blank, standard and test are processed together so background colour and reaction conditions are comparable. Heating time and temperature control the reaction, while cooling before measurement helps make readings consistent. Fluoride-containing collection tubes inhibit glycolysis and help prevent cells from consuming glucose after collection. O-toluidine is hazardous: follow the laboratory risk assessment, use protective equipment and dispose of waste correctly.\n\n## Think it through\nWhy must the blank, standard and test be heated and cooled consistently, and what risk is associated with the O-toluidine reagent?\n\n## Apparatus and sample\nTypical materials include a water bath, test tubes, pipettes, a colorimeter, a glucose standard and the assay reagent. A fluoride-containing tube is commonly used when collecting blood for glucose measurement. O-toluidine is hazardous and carcinogenic; use only where an approved protocol specifically requires it, with appropriate controls. Prefer a validated safer method where available.",
           null
         ],
         [
           "Calculating the result",
-          "Formula\nGlucose (mg/dL (milligrams per decilitre)) = optical density of Test ÷ optical density of Standard × 100\n\nWatch out\nIf 0.5 mL of protein-free filtrate is prepared from 0.1 mL of blood plus 0.9 mL of acid, the calculation must account for that additional dilution. Use the validated protocol and its stated correction factor rather than applying the standard-sample formula unchanged.\n\nSafety\nO-toluidine can cause cancer. Wear gloves and never pipette it by mouth.\n\n## Connect it to theory\nA colorimetric glucose result is inferred from the absorbance of a coloured reaction product. When the test and standard are processed under the same conditions and the response is within the method's linear range, concentration can be estimated by the absorbance ratio multiplied by the standard concentration. Any additional dilution of the sample must be included in the calculation.\n\n## Think it through\nWrite down the units before calculating. Check whether the protocol's standard concentration already includes a dilution correction, and do not apply a second correction automatically. A plausible-looking number can still be wrong if the dilution factor or units are mishandled.",
+          "Formula\nGlucose (mg/dL (milligrams per decilitre)) = optical density of Test ÷ optical density of Standard × 100\n\nWatch out\nIf 0.5 mL of protein-free filtrate is prepared from 0.1 mL of blood plus 0.9 mL of acid, the calculation must account for that additional dilution. Use the validated protocol and its stated correction factor rather than applying the standard-sample formula unchanged.\n\nSafety\nO-toluidine can cause cancer. Wear gloves and never pipette it by mouth.\n\n## Connect it to theory\nA colorimetric glucose result is inferred from the absorbance of a coloured reaction product. When the test and standard are processed under the same conditions and the response is within the method's linear range, concentration can be estimated by the absorbance ratio multiplied by the standard concentration. Any additional dilution of the sample must be included in the calculation.\n\n## Think it through\nWrite down the units before calculating. Check whether the protocol's standard concentration already includes a dilution correction, and do not apply a second correction automatically. A plausible-looking number can still be wrong if the dilution factor or units are mishandled.\n\n## Check the sample preparation factor\nIf the test uses 0.5 mL of protein-free filtrate prepared from 0.1 mL blood plus 0.9 mL acid, the filtrate contains one-tenth blood by volume. A standard prepared with a different sample fraction will require a method-specific correction factor. Do not apply the simple test-to-standard ratio until the test and standard sample-equivalent volumes are confirmed.",
           null
         ]
       ],
@@ -715,6 +951,22 @@
         [
           "What is the normal fasting blood glucose?",
           "About 70 to 100 mg/dL (milligrams per decilitre)."
+        ],
+        [
+          "What is gluconeogenesis?",
+          "The production of glucose from non-carbohydrate precursors such as lactate, glycerol and glucogenic amino acids, mainly in the liver."
+        ],
+        [
+          "What is glycolysis?",
+          "The pathway that breaks one glucose molecule into two pyruvate molecules, producing a net gain of two ATP and two NADH per glucose."
+        ],
+        [
+          "Name three common signs of diabetes mellitus.",
+          "Polyuria (passing large volumes of urine), polydipsia (excessive thirst) and unexplained weight loss are common signs."
+        ],
+        [
+          "Name two actions of insulin.",
+          "Insulin promotes glucose uptake in muscle and adipose tissue and promotes glycogen synthesis, especially in liver and muscle."
         ]
       ]
     },
@@ -735,7 +987,7 @@
         ],
         [
           "Checking the law",
-          "Steps\n1. Put 0, 2, 4, 6, 8 and 10 mL of dye into six tubes.\n2. Add water to make each up to 10 mL.\n3. Read each at the dye's peak wavelength.\n4. Plot absorbance against amount of dye.\n\nReading the result\nA straight line through zero shows the law is obeyed. You can then read an unknown concentration off the line.\n\nWatch out\nBromothymol blue and bromophenol blue are different indicators. Use one specified dye and concentration throughout a calibration series; do not combine results obtained with different indicators.\n\nIn plain language\nBeer-Lambert law says absorbance is proportional to concentration when the wavelength, path length and chemical conditions are fixed. A straight-line calibration graph made from known concentrations lets you estimate the concentration of an unknown.\n\n## Connect it to theory\nBeer–Lambert law is A = εlc: absorbance (A) is proportional to molar absorptivity (ε), path length (l) and concentration (c). In a calibration series, ε and l are fixed, so absorbance should rise linearly with concentration within the method's working range. The unknown is estimated from the calibration relationship, not by guessing from colour intensity.\n\n## Think it through\nA curved graph can result from concentrations outside the linear range, stray light, chemical changes or inconsistent preparation. Use the same wavelength, cuvette path length and reagent conditions for standards and unknowns. A straight line is evidence that the method behaved linearly over the tested range, not proof that every concentration will do so.",
+          "Steps\n1. Put 0, 2, 4, 6, 8 and 10 mL of dye into six tubes.\n2. Add water to make each up to 10 mL.\n3. Read each at the dye's peak wavelength.\n4. Plot absorbance against amount of dye.\n\nReading the result\nA straight line through zero shows the law is obeyed. You can then read an unknown concentration off the line.\n\nWatch out\nBromothymol blue and bromophenol blue are different indicators. Use one specified dye and concentration throughout a calibration series; do not combine results obtained with different indicators.\n\nIn plain language\nBeer-Lambert law says absorbance is proportional to concentration when the wavelength, path length and chemical conditions are fixed. A straight-line calibration graph made from known concentrations lets you estimate the concentration of an unknown.\n\n## Connect it to theory\nBeer–Lambert law is A = εlc: absorbance (A) is proportional to molar absorptivity (ε), path length (l) and concentration (c). In a calibration series, ε and l are fixed, so absorbance should rise linearly with concentration within the method's working range. The unknown is estimated from the calibration relationship, not by guessing from colour intensity.\n\n## Think it through\nA curved graph can result from concentrations outside the linear range, stray light, chemical changes or inconsistent preparation. Use the same wavelength, cuvette path length and reagent conditions for standards and unknowns. A straight line is evidence that the method behaved linearly over the tested range, not proof that every concentration will do so.\n\n## Check the dye specification\nBromothymol blue and bromophenol blue are different indicators, with different colour transitions and assay behaviour. Confirm the exact dye and concentration required by the validated method before preparing standards.",
           null
         ]
       ],
@@ -812,7 +1064,7 @@
       "l": [
         [
           "Electrocardiogram (ECG)",
-          "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS complex (electrical activation of the ventricles): the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR interval (time from the start of the P wave to the start of the QRS complex): time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.\n\nIn plain language\nThe ECG (electrocardiogram) does not record the mechanical squeeze directly; it records electrical changes that trigger it. The P wave represents atrial depolarisation, the QRS complex ventricular depolarisation, and the T wave ventricular repolarisation. Atrial repolarisation is usually hidden by the much larger QRS complex.\n\n## Connect it to theory\nAn ECG lead is a particular electrical viewpoint created by comparing electrode potentials. The 12-lead ECG uses 10 physical electrodes to provide 12 views of the heart's electrical activity: six limb leads and six chest leads. Different leads show the same cardiac electrical events from different directions, which is why a waveform can look different across leads.\n\n## Think it through\nIncorrect limb or chest electrode placement can alter axis and waveform appearance and may mimic disease. Check placement, skin contact, calibration and paper speed before interpreting a tracing.",
+          "## What it is\nA recording of the electrical activity of the heart.\n## Waves\nP wave: the atria depolarise (become electrically active).\nQRS complex (electrical activation of the ventricles): the ventricles depolarise.\nT wave: the ventricles recover (repolarise).\n## Intervals\nPR interval (time from the start of the P wave to the start of the QRS complex): time for the signal to travel from atria to ventricles. Normal is 0.12 to 0.20 seconds.\nAn interval includes waves. A segment is the flat line between two waves.\n## Heart rate\nDivide 1,500 by the number of small squares between two R waves.\nOr divide 300 by the number of large squares.\nUse these when the rhythm is regular.\n## Before you start\nCalibrate: 10 mm equals 1 millivolt, paper speed 25 mm per second. Gel improves contact between skin and electrode. Ask the person to relax and lie still to avoid jagged lines.\n\nIn plain language\nThe ECG (electrocardiogram) does not record the mechanical squeeze directly; it records electrical changes that trigger it. The P wave represents atrial depolarisation, the QRS complex ventricular depolarisation, and the T wave ventricular repolarisation. Atrial repolarisation is usually hidden by the much larger QRS complex.\n\n## Connect it to theory\nAn ECG lead is a particular electrical viewpoint created by comparing electrode potentials. The 12-lead ECG uses 10 physical electrodes to provide 12 views of the heart's electrical activity: six limb leads and six chest leads. Different leads show the same cardiac electrical events from different directions, which is why a waveform can look different across leads.\n\n## Think it through\nIncorrect limb or chest electrode placement can alter axis and waveform appearance and may mimic disease. Check placement, skin contact, calibration and paper speed before interpreting a tracing.\n\n## Key ECG measurements\nThe QRS complex represents ventricular depolarisation. The PR interval runs from the start of the P wave to the start of the QRS complex and is normally about 0.12–0.20 seconds.",
           null
         ],
         [
@@ -867,6 +1119,102 @@
         [
           "Name two things that affect pulse rate.",
           "Any two of: exercise, age, emotion, fever, posture, drugs."
+        ],
+        [
+          "What does the PR interval represent, and what is its normal length?",
+          "It represents conduction from the start of atrial depolarisation to the start of ventricular depolarisation, mainly including atrioventricular nodal delay. Normal is about 0.12–0.20 seconds."
+        ],
+        [
+          "A blood pressure is 160/100 mmHg. What are the pulse pressure and estimated mean arterial pressure?",
+          "Pulse pressure = 160 − 100 = 60 mmHg. Estimated mean arterial pressure = 100 + one-third of 60 = 120 mmHg. A single reading should be repeated and interpreted in context."
+        ],
+        [
+          "What is sinus arrhythmia?",
+          "A usually normal variation in sinus heart rate with breathing: the rate typically rises during inspiration and falls during expiration."
+        ],
+        [
+          "What is pulse deficit, and what is a common cause?",
+          "The apical heart rate exceeds the peripheral pulse rate because some beats do not generate a palpable pulse. Atrial fibrillation is a common cause."
+        ],
+        [
+          "Why is blood pressure estimated by palpation before auscultation?",
+          "It gives an approximate systolic pressure and helps avoid underestimating systolic pressure if an auscultatory gap is present."
+        ],
+        [
+          "What is the auscultatory gap?",
+          "A temporary disappearance of Korotkoff sounds during cuff deflation, which can cause systolic pressure to be underestimated if not recognised."
+        ],
+        [
+          "What do the QRS complex and T wave represent?",
+          "The QRS complex represents ventricular depolarisation; the T wave represents ventricular repolarisation."
+        ],
+        [
+          "What is postural hypotension?",
+          "A fall in blood pressure after standing, which may cause light-headedness or faintness."
+        ],
+        [
+          "Why are three fingers commonly used to feel the radial pulse?",
+          "The finger pads help assess rate, rhythm and volume without using the thumb, whose own pulse can be mistaken for the patient's."
+        ],
+        [
+          "How is radiofemoral delay tested, and what can it suggest?",
+          "Palpate radial and femoral pulses simultaneously. A delayed or weaker femoral pulse can suggest coarctation of the aorta."
+        ],
+        [
+          "What is pulsus paradoxus?",
+          "An exaggerated fall in systolic blood pressure during inspiration, classically associated with cardiac tamponade and sometimes severe obstructive airway disease."
+        ],
+        [
+          "What is pulsus alternans a sign of?",
+          "It can indicate severe left-ventricular systolic dysfunction: strong and weak arterial pulse beats alternate despite a regular rhythm."
+        ],
+        [
+          "What is a collapsing pulse a sign of?",
+          "It is classically associated with aortic regurgitation, where the pulse rises rapidly and then collapses quickly."
+        ],
+        [
+          "What is Marey's law?",
+          "A historical description of an inverse tendency between arterial pressure and heart rate, mediated in part by the baroreceptor reflex; it is not a universal rule."
+        ],
+        [
+          "Why do trained athletes often have a slow resting pulse?",
+          "Increased stroke volume and greater resting vagal influence can allow adequate cardiac output at a lower heart rate."
+        ],
+        [
+          "What cuff bladder width is commonly used for an adult arm?",
+          "About 40% of the arm circumference (often around 12–13 cm in an average adult); cuff size should match arm circumference."
+        ],
+        [
+          "What happens to systolic and diastolic pressure during dynamic exercise?",
+          "Systolic pressure usually rises. Diastolic pressure often changes little or may fall slightly as active-muscle vessels dilate."
+        ],
+        [
+          "Where are the arterial baroreceptors, and which nerves carry their signals?",
+          "They are in the carotid sinuses and aortic arch. Signals travel mainly via the glossopharyngeal nerve (cranial nerve IX) and vagus nerve (cranial nerve X), respectively."
+        ],
+        [
+          "What is Cushing's reflex?",
+          "A response to markedly raised intracranial pressure involving increased arterial pressure and reflex bradycardia; abnormal breathing may also occur."
+        ],
+        [
+          "On ECG paper at standard speed and gain, what do 5 mm horizontally and 10 mm vertically represent?",
+          "At 25 mm/s, 5 mm horizontally represents 0.20 seconds. At 10 mm/mV, 10 mm vertically represents 1 millivolt."
+        ],
+        [
+          "Why is the right leg connected during a standard ECG?",
+          "The right-leg electrode provides the reference/ground connection used to help reduce common-mode electrical interference."
+        ],
+        [
+          "What is the normal duration of the QRS complex?",
+          "Usually less than 0.12 seconds; a typical normal duration is about 0.08–0.10 seconds."
+        ],
+        [
+          "What adult heart rates are commonly called tachycardia and bradycardia?",
+          "Tachycardia is a resting rate above 100 beats per minute; bradycardia is below 60 beats per minute. Symptoms and context matter."
+        ],
+        [
+          "What can a tall, peaked T wave suggest?",
+          "It can suggest hyperkalaemia (high blood potassium), although ECG findings must be interpreted with the clinical picture and blood tests."
         ]
       ]
     },
@@ -882,12 +1230,12 @@
         ],
         [
           "Forced breathing",
-          "## Terms\nFEV1 (forced expiratory volume in one second): the volume forced out in the first second.\nFVC (forced vital capacity): the total volume forced out after a full breath in.\n## Reading the ratio (FEV1 divided by FVC)\nObstructive disease (asthma, COPD (chronic obstructive pulmonary disease)): the ratio is low, below about 70 to 75%. Air has trouble getting out.\nRestrictive disease (lung fibrosis, kyphoscoliosis): FVC is small but the ratio is normal or high. The lungs cannot expand fully.\n\nIn plain language\nFEV1 is the amount expelled in the first second of a forced breath out; FVC is the total amount expelled during that forced manoeuvre. In obstructive disease, narrowed airways slow the first second disproportionately, lowering the ratio. In restriction, total volume is reduced, but the ratio is often preserved or raised. A low FVC alone does not prove restriction; confirmation may require measuring total lung capacity.\n\n## Connect it to theory\nDuring a forced expiratory manoeuvre, elastic recoil and respiratory muscle effort drive air out while airway calibre influences resistance. In obstructive disease, expiratory flow is limited and the first-second volume falls disproportionately. In restrictive patterns, the total volume is reduced, but the fraction expelled in the first second may remain normal or rise.\n\n## Think it through\nA valid result depends on a full inspiration, a rapid start, sustained effort and an adequate end to expiration. Repeatability and acceptability matter: do not interpret a poor-quality manoeuvre as a physiological abnormality.",
+          "## Terms\nFEV1 (forced expiratory volume in one second): the volume forced out in the first second.\nFVC (forced vital capacity): the total volume forced out after a full breath in.\n## Reading the ratio (FEV1 divided by FVC)\nObstructive disease (asthma, COPD (chronic obstructive pulmonary disease)): the ratio is low, below about 70 to 75%. Air has trouble getting out.\nRestrictive disease (lung fibrosis, kyphoscoliosis): FVC is small but the ratio is normal or high. The lungs cannot expand fully.\n\nIn plain language\nFEV1 is the amount expelled in the first second of a forced breath out; FVC is the total amount expelled during that forced manoeuvre. In obstructive disease, narrowed airways slow the first second disproportionately, lowering the ratio. In restriction, total volume is reduced, but the ratio is often preserved or raised. A low FVC alone does not prove restriction; confirmation may require measuring total lung capacity.\n\n## Connect it to theory\nDuring a forced expiratory manoeuvre, elastic recoil and respiratory muscle effort drive air out while airway calibre influences resistance. In obstructive disease, expiratory flow is limited and the first-second volume falls disproportionately. In restrictive patterns, the total volume is reduced, but the fraction expelled in the first second may remain normal or rise.\n\n## Think it through\nA valid result depends on a full inspiration, a rapid start, sustained effort and an adequate end to expiration. Repeatability and acceptability matter: do not interpret a poor-quality manoeuvre as a physiological abnormality.\n\n## Interpreting FEV1 and FVC\nFEV1 is the volume forcibly exhaled in the first second. FVC is the total volume forcibly exhaled after a full inspiration. A reduced FEV1/FVC ratio suggests airflow obstruction; interpret it against the appropriate lower limit of normal rather than a single fixed cut-off.",
           null
         ],
         [
           "Peak flow meter",
-          "## What it measures\nPeak expiratory flow rate: how fast you can blow out, in litres per minute.\n## Steps\n1. Loosen tight clothing and stand up.\n2. Set the pointer to zero and hold the meter level.\n3. Breathe in fully and seal your lips round the mouthpiece.\n4. Blow out as hard and fast as you can.\n5. Repeat for three readings and take the best.\n## What affects it\nAge, sex, height and effort.\n## Severity, as a percentage of predicted\nAbove 85%: normal. 65 to 85%: mild. 50 to 65%: moderate. Below 50%: severe.\n\nIn plain language\nPeak flow is the fastest flow reached during a forceful breath out. It is strongly effort- and technique-dependent, so the person should use the same meter and technique each time. It is useful for monitoring changes in airway narrowing, especially in asthma, but it does not replace spirometry.\n\n## Connect it to theory\nPeak expiratory flow is the highest airflow reached during a forceful expiration after a full inspiration. It is highly effort- and technique-dependent and is useful for tracking changes over time, especially in asthma action plans. It cannot replace spirometry because it does not provide FEV₁, FVC or their ratio. Use the same meter and technique for serial comparisons where possible.\n\n## Think it through\nWhy can peak flow be useful for monitoring change but not replace spirometry when assessing obstruction or restriction?",
+          "## What it measures\nPeak expiratory flow rate: how fast you can blow out, in litres per minute.\n## Steps\n1. Loosen tight clothing and stand up.\n2. Set the pointer to zero and hold the meter level.\n3. Breathe in fully and seal your lips round the mouthpiece.\n4. Blow out as hard and fast as you can.\n5. Repeat for three readings and take the best.\n## What affects it\nAge, sex, height and effort.\n## Severity, as a percentage of predicted\nAbove 85%: normal. 65 to 85%: mild. 50 to 65%: moderate. Below 50%: severe.\n\nIn plain language\nPeak flow is the fastest flow reached during a forceful breath out. It is strongly effort- and technique-dependent, so the person should use the same meter and technique each time. It is useful for monitoring changes in airway narrowing, especially in asthma, but it does not replace spirometry.\n\n## Connect it to theory\nPeak expiratory flow is the highest airflow reached during a forceful expiration after a full inspiration. It is highly effort- and technique-dependent and is useful for tracking changes over time, especially in asthma action plans. It cannot replace spirometry because it does not provide FEV₁, FVC or their ratio. Use the same meter and technique for serial comparisons where possible.\n\n## Think it through\nWhy can peak flow be useful for monitoring change but not replace spirometry when assessing obstruction or restriction?\n\n## Interpreting peak flow\nCompare the measured peak expiratory flow with an appropriate predicted value or the person's established personal best. Any green, amber or red action zones should follow the individual's agreed clinical plan; fixed thresholds are not universal.",
           null
         ]
       ],
@@ -919,6 +1267,34 @@
         [
           "Name two things that affect a peak flow result.",
           "Effort and height (age, sex and technique are also correct)."
+        ],
+        [
+          "An FEV1/FVC ratio is 55%. What does it suggest? Give two possible causes.",
+          "It suggests an obstructive ventilatory pattern. Asthma and chronic obstructive pulmonary disease (COPD) are examples; interpretation should use the appropriate lower limit of normal as well as clinical context."
+        ],
+        [
+          "Why is the FEV1/FVC ratio useful for detecting airflow obstruction?",
+          "It expresses the first-second forced expiratory volume relative to the total forced vital capacity, helping distinguish disproportionate expiratory flow limitation from a generally small lung volume."
+        ],
+        [
+          "Which lung volume and capacities cannot be measured by simple spirometry?",
+          "Residual volume, functional residual capacity and total lung capacity cannot be measured directly by simple spirometry because each includes residual volume. Vital capacity can be measured."
+        ],
+        [
+          "What proportion of forced vital capacity is commonly exhaled in the first second by a healthy adult?",
+          "Often about 75–85%, but the expected ratio varies with age and other factors; compare with the appropriate reference limit."
+        ],
+        [
+          "What is maximum voluntary ventilation?",
+          "The maximum volume of air a person can breathe in and out over a specified short period, extrapolated to one minute."
+        ],
+        [
+          "What is a typical resting minute ventilation in a healthy adult?",
+          "Approximately 5–8 litres per minute, depending on body size, activity and physiological state."
+        ],
+        [
+          "How many acceptable attempts are usually made during spirometry, and which result is reported?",
+          "At least three acceptable manoeuvres are generally sought, with the best values reported according to current quality and repeatability criteria."
         ]
       ]
     },
@@ -934,7 +1310,7 @@
         ],
         [
           "Urine volume",
-          "## How urine is formed: three processes\n1. **Filtration:** blood pressure pushes water and small dissolved substances from the glomerular capillaries into Bowman's capsule. Blood cells and most large proteins stay in the blood.\n2. **Selective reabsorption:** useful substances such as all the glucose (normally), amino acids, needed salts and much of the water move from the kidney tubules back into the blood.\n3. **Tubular secretion:** the tubules move additional substances, such as hydrogen ions, potassium and some drugs, from the blood into the tubular fluid. This helps regulate pH (measure of how acidic or alkaline a solution is) and remove substances.\nThe fluid left in the tubule becomes urine and passes through collecting ducts, renal pelvis, ureter and bladder. Normal GFR (glomerular filtration rate) in a healthy adult is roughly 125 mL/min; actual values vary with age and body size.\n\nIn plain language\nThe kidneys make urine by filtering plasma at the glomerulus, taking useful substances and much of the water back into the blood, and adding selected wastes or ions into the tubule. The amount of urine finally passed depends on how much water and solute the tubules reabsorb, which is influenced by hormones such as ADH (antidiuretic hormone).\n\n## Connect it to theory\nUrine volume reflects filtration, tubular reabsorption and secretion, as well as water intake and hormonal control. ADH increases water permeability in the collecting ducts, so more water is reabsorbed and urine volume falls; reduced ADH action tends to increase dilute urine output. A single volume measurement must be interpreted with the collection duration, fluid intake and clinical context.\n\n## Think it through\nHow would increased ADH affect urine volume and concentration, and what other factors could alter a measured 24-hour volume?",
+          "## How urine is formed: three processes\n1. **Filtration:** blood pressure pushes water and small dissolved substances from the glomerular capillaries into Bowman's capsule. Blood cells and most large proteins stay in the blood.\n2. **Selective reabsorption:** useful substances such as all the glucose (normally), amino acids, needed salts and much of the water move from the kidney tubules back into the blood.\n3. **Tubular secretion:** the tubules move additional substances, such as hydrogen ions, potassium and some drugs, from the blood into the tubular fluid. This helps regulate pH (measure of how acidic or alkaline a solution is) and remove substances.\nThe fluid left in the tubule becomes urine and passes through collecting ducts, renal pelvis, ureter and bladder. Normal GFR (glomerular filtration rate) in a healthy adult is roughly 125 mL/min; actual values vary with age and body size.\n\nIn plain language\nThe kidneys make urine by filtering plasma at the glomerulus, taking useful substances and much of the water back into the blood, and adding selected wastes or ions into the tubule. The amount of urine finally passed depends on how much water and solute the tubules reabsorb, which is influenced by hormones such as ADH (antidiuretic hormone).\n\n## Connect it to theory\nUrine volume reflects filtration, tubular reabsorption and secretion, as well as water intake and hormonal control. ADH increases water permeability in the collecting ducts, so more water is reabsorbed and urine volume falls; reduced ADH action tends to increase dilute urine output. A single volume measurement must be interpreted with the collection duration, fluid intake and clinical context.\n\n## Think it through\nHow would increased ADH affect urine volume and concentration, and what other factors could alter a measured 24-hour volume?\n\n## Words to know\nTypical adult urine output is roughly 1–2 litres per day, depending on fluid intake and other factors. Oliguria means low urine output; anuria means almost no urine; polyuria means excessive urine output.\nThe nephron forms urine through glomerular filtration, tubular reabsorption and tubular secretion. A typical adult glomerular filtration rate (GFR) is about 90–120 mL/min/1.73 m²; 125 mL/min is a commonly quoted approximate value for a young adult.",
           null
         ]
       ],
@@ -1034,7 +1410,7 @@
         ],
         [
           "Sensation",
-          "## Touch, position and vibration\nCarried in the dorsal column. Test with eyes closed so the person cannot guess by looking.\nVibration: use a 128 Hz (hertz (cycles per second)) tuning fork on a bony point.\n## Pain and temperature\nCarried in the lateral spinothalamic tract. Use a pin, not a needle, and tubes of warm and cold water. Compare both sides.\n## Romberg test\nThe person stands with feet together, eyes open then closed. Steady with eyes open but swaying with them closed is positive: position sense is faulty.\n\nIn plain language\nSensory examination asks whether a person can detect a stimulus and identify where it is. Test one modality at a time with the eyes closed, compare matching points on both sides, and avoid giving clues. Different modalities travel in different spinal pathways, so the pattern of loss can help locate a lesion.\n\n## Connect it to theory\nSensory testing maps the function of peripheral nerves, spinal pathways and cortical processing. Vibration and joint position travel mainly in the dorsal columns; pain and temperature travel in the anterolateral system. Romberg testing relies on vision compensating for impaired proprioceptive input: marked worsening when the eyes close suggests sensory ataxia, but the test is not specific to one lesion.\n\n## Think it through\nWhy does closing the eyes make proprioceptive loss more apparent in a Romberg test?",
+          "## Touch, position and vibration\nCarried in the dorsal column. Test with eyes closed so the person cannot guess by looking.\nVibration: use a 128 Hz (hertz (cycles per second)) tuning fork on a bony point.\n## Pain and temperature\nCarried in the lateral spinothalamic tract. Use a pin, not a needle, and tubes of warm and cold water. Compare both sides.\n## Romberg test\nThe person stands with feet together, eyes open then closed. Steady with eyes open but swaying with them closed is positive: position sense is faulty.\n\nIn plain language\nSensory examination asks whether a person can detect a stimulus and identify where it is. Test one modality at a time with the eyes closed, compare matching points on both sides, and avoid giving clues. Different modalities travel in different spinal pathways, so the pattern of loss can help locate a lesion.\n\n## Connect it to theory\nSensory testing maps the function of peripheral nerves, spinal pathways and cortical processing. Vibration and joint position travel mainly in the dorsal columns; pain and temperature travel in the anterolateral system. Romberg testing relies on vision compensating for impaired proprioceptive input: marked worsening when the eyes close suggests sensory ataxia, but the test is not specific to one lesion.\n\n## Think it through\nWhy does closing the eyes make proprioceptive loss more apparent in a Romberg test?\n\n## Vibration sense\nUse a 128 Hz tuning fork on a bony prominence and ask whether vibration is felt. Compare corresponding sites on both sides.",
           null
         ],
         [
@@ -1091,7 +1467,7 @@
         ],
         [
           "Taste",
-          "## Method\nDry the tongue, apply sweet (sucrose), sour (acetic acid), salty (sodium chloride) and bitter (quinine) solutions. Use bitter last because it lingers.\n## Facts\nThe five tastes include umami. Cranial nerves 7, 9 and 10 carry taste. The old \"tongue map\" is doubted by newer research, although this traditional map is an oversimplification and should not be treated as a precise distribution.\nAgeusia: no taste. Hypogeusia: less taste. Dysgeusia: distorted taste.\n\nIn plain language\nTaste testing should use separate labelled solutions, rinse between them, and avoid telling the person which taste is coming. Taste information travels mainly through cranial nerves VII, IX and X. The traditional tongue map is an oversimplification: all basic tastes can be detected across much of the tongue.\n\n## Connect it to theory\nTaste receptors detect dissolved chemicals and send signals through cranial nerves VII, IX and X. The perceived flavour of food also depends heavily on smell, texture and temperature, so taste and flavour are not identical. Use clean, separately labelled solutions and rinse between tests to reduce carry-over. Avoid prompting the subject, because expectation can influence reported perception.\n\n## Think it through\nWhy should taste solutions be applied separately with rinsing between them, and why is perceived flavour not the same as taste alone?",
+          "## Method\nDry the tongue, apply sweet (sucrose), sour (acetic acid), salty (sodium chloride) and bitter (quinine) solutions. Use bitter last because it lingers.\n## Facts\nThe five tastes include umami. Cranial nerves 7, 9 and 10 carry taste. The old \"tongue map\" is doubted by newer research, although this traditional map is an oversimplification and should not be treated as a precise distribution.\nAgeusia: no taste. Hypogeusia: less taste. Dysgeusia: distorted taste.\n\nIn plain language\nTaste testing should use separate labelled solutions, rinse between them, and avoid telling the person which taste is coming. Taste information travels mainly through cranial nerves VII, IX and X. The traditional tongue map is an oversimplification: all basic tastes can be detected across much of the tongue.\n\n## Connect it to theory\nTaste receptors detect dissolved chemicals and send signals through cranial nerves VII, IX and X. The perceived flavour of food also depends heavily on smell, texture and temperature, so taste and flavour are not identical. Use clean, separately labelled solutions and rinse between tests to reduce carry-over. Avoid prompting the subject, because expectation can influence reported perception.\n\n## Think it through\nWhy should taste solutions be applied separately with rinsing between them, and why is perceived flavour not the same as taste alone?\n\n## Taste\nThe five recognised basic taste qualities are sweet, sour, salty, bitter and umami. Taste sensation travels mainly through cranial nerves VII, IX and X. The traditional tongue map assigning each taste to a separate region is an oversimplification; taste qualities can be detected across much of the tongue.",
           null
         ]
       ],
@@ -1143,7 +1519,7 @@
         ],
         [
           "Other ways to measure glucose",
-          "## Enzyme methods\nGlucose oxidase-peroxidase (read at 505 nanometres), hexokinase and glucose dehydrogenase (read at 340 nanometres).\n## Benedict's test\nReducing sugars turn blue copper into a brick-red solid when heated.\n## Fasting values\nNormal: 70 to 100 mg/dL (milligrams per decilitre). Pre-diabetes: 100 to 125. Diabetes: 126 or more.\n\nIn plain language\nDifferent enzyme methods measure glucose through different chemical reactions and wavelengths. Glucose oxidase-peroxidase makes a coloured product; hexokinase measures a reaction linked to NAD(P)H (the reduced form of nicotinamide adenine dinucleotide or its phosphate-containing form) change; glucose dehydrogenase uses a different enzyme reaction. Benedict's is a broad reducing-sugar test, not a specific quantitative glucose test.\n\n## Connect it to theory\nDifferent glucose assays use different enzyme reactions and detection signals. Glucose oxidase-peroxidase produces a coloured dye, while hexokinase couples glucose phosphorylation to a change in NAD(P)H absorbance. Benedict's reagent detects reducing substances and is not specific to glucose, so it is a qualitative screening test rather than a reliable quantitative blood-glucose assay.\n\n## Think it through\nWhy is Benedict's test not specific enough to quantify blood glucose, despite detecting reducing sugars?",
+          "## Enzyme methods\nGlucose oxidase-peroxidase (read at 505 nanometres), hexokinase and glucose dehydrogenase (read at 340 nanometres).\n## Benedict's test\nReducing sugars turn blue copper into a brick-red solid when heated.\n## Fasting values\nNormal: 70 to 100 mg/dL (milligrams per decilitre). Pre-diabetes: 100 to 125. Diabetes: 126 or more.\n\nIn plain language\nDifferent enzyme methods measure glucose through different chemical reactions and wavelengths. Glucose oxidase-peroxidase makes a coloured product; hexokinase measures a reaction linked to NAD(P)H (the reduced form of nicotinamide adenine dinucleotide or its phosphate-containing form) change; glucose dehydrogenase uses a different enzyme reaction. Benedict's is a broad reducing-sugar test, not a specific quantitative glucose test.\n\n## Connect it to theory\nDifferent glucose assays use different enzyme reactions and detection signals. Glucose oxidase-peroxidase produces a coloured dye, while hexokinase couples glucose phosphorylation to a change in NAD(P)H absorbance. Benedict's reagent detects reducing substances and is not specific to glucose, so it is a qualitative screening test rather than a reliable quantitative blood-glucose assay.\n\n## Think it through\nWhy is Benedict's test not specific enough to quantify blood glucose, despite detecting reducing sugars?\n\n## Glucose reference categories\nFor fasting plasma glucose, commonly used categories are: normal below 100 mg/dL; impaired fasting glucose 100–125 mg/dL; diabetes range at or above 126 mg/dL, usually confirmed with repeat testing unless unequivocal hyperglycaemia is present. Diagnostic criteria differ for random glucose and oral glucose tolerance testing.",
           null
         ]
       ],
@@ -1223,6 +1599,22 @@
         [
           "Why does breathing stay fast after exercise?",
           "To repay the oxygen debt and deal with lactic acid."
+        ],
+        [
+          "What are the terms for normal, fast and stopped breathing?",
+          "Eupnoea is normal breathing, tachypnoea is abnormally rapid breathing, and apnoea is cessation of breathing."
+        ],
+        [
+          "What is Cheyne–Stokes breathing?",
+          "A cyclic pattern in which breathing gradually deepens and then becomes shallower, followed by a period of apnoea."
+        ],
+        [
+          "Why can a pause in breathing follow voluntary hyperventilation?",
+          "Hyperventilation lowers arterial carbon dioxide, temporarily reducing the chemical drive to breathe until carbon dioxide rises again. Never use this to test breath-holding or underwater endurance."
+        ],
+        [
+          "Why can prolonged hyperventilation cause tetany?",
+          "It can cause respiratory alkalosis, increasing calcium binding to albumin and lowering ionised calcium. This can increase nerve and muscle excitability."
         ]
       ]
     },
@@ -1266,6 +1658,22 @@
         [
           "When is a couple considered infertile?",
           "No pregnancy after 12 months of regular unprotected intercourse."
+        ],
+        [
+          "Give a cause of a false-negative pregnancy test.",
+          "Testing before urinary human chorionic gonadotropin has risen sufficiently, very dilute urine, or an atypical pregnancy with lower hormone levels can produce a false negative."
+        ],
+        [
+          "Name two hormones made by the placenta besides human chorionic gonadotropin (hCG).",
+          "Examples include oestrogen, progesterone, human placental lactogen and relaxin."
+        ],
+        [
+          "What happens to semen soon after ejaculation?",
+          "It commonly coagulates into a gel and then liquefies, usually within about 15–30 minutes, through the action of prostatic enzymes including prostate-specific antigen."
+        ],
+        [
+          "Which sugar in semen provides energy for sperm?",
+          "Fructose, supplied mainly by the seminal vesicles."
         ]
       ]
     },
@@ -1448,12 +1856,12 @@
         ],
         [
           "Making a buffer",
-          "## Method\nMix a weak acid with its salt in a chosen ratio, then check with a pH (measure of how acidic or alkaline a solution is) meter.\n## Formula\npH = pKa (negative logarithm of the acid dissociation constant) + log (salt ÷ acid). Equal amounts give a pH equal to the pKa.\n\nIn plain language\nA buffer resists sudden changes in pH because it contains a weak acid and its conjugate base. Added acid is partly absorbed by the base; added alkali is partly neutralised by the acid. The Henderson-Hasselbalch equation predicts the pH from their ratio.\n\n## Connect it to theory\nA buffer contains a weak acid and its conjugate base. The base consumes added hydrogen ions, while the weak acid can donate hydrogen ions when alkali is added, limiting pH change. The Henderson–Hasselbalch equation relates pH to pKa and the base-to-acid ratio. Buffer capacity is greatest near the pKa and depends on the total buffer concentration as well as the ratio.\n\n## Think it through\nHow does a buffer respond separately to added acid and added alkali, and why is its capacity greatest near its pKa?",
+          "## Method\nMix a weak acid with its salt in a chosen ratio, then check with a pH (measure of how acidic or alkaline a solution is) meter.\n## Formula\npH = pKa (negative logarithm of the acid dissociation constant) + log (salt ÷ acid). Equal amounts give a pH equal to the pKa.\n\nIn plain language\nA buffer resists sudden changes in pH because it contains a weak acid and its conjugate base. Added acid is partly absorbed by the base; added alkali is partly neutralised by the acid. The Henderson-Hasselbalch equation predicts the pH from their ratio.\n\n## Connect it to theory\nA buffer contains a weak acid and its conjugate base. The base consumes added hydrogen ions, while the weak acid can donate hydrogen ions when alkali is added, limiting pH change. The Henderson–Hasselbalch equation relates pH to pKa and the base-to-acid ratio. Buffer capacity is greatest near the pKa and depends on the total buffer concentration as well as the ratio.\n\n## Think it through\nHow does a buffer respond separately to added acid and added alkali, and why is its capacity greatest near its pKa?\n\n## Buffer preparation\nMix a weak acid with its conjugate-base salt in the required ratio, then check the pH with a calibrated pH meter.\nHenderson–Hasselbalch: pH = pKa + log₁₀([salt] ÷ [acid]). Equal concentrations give pH = pKa.",
           null
         ],
         [
           "Titratable acidity of urine",
-          "## What it is\nThe amount of alkali needed to bring urine back to pH (measure of how acidic or alkaline a solution is) 7.4.\n## Method\nTitrate urine with 0.1 normal sodium hydroxide, using phenolphthalein, until a faint lasting pink appears.\n\nIn plain language\nTitratable acidity estimates the amount of base needed to bring urine to a chosen endpoint. It reflects acids buffered in urine, especially phosphate, rather than measuring every acid in the urine. It is one part of how the kidneys help regulate blood pH.\n\n## Connect it to theory\nThe kidneys help maintain acid–base balance by reabsorbing filtered bicarbonate and excreting hydrogen ions, including as titratable acid and ammonium. A urine titration to a defined endpoint estimates one component of acid excretion, mainly hydrogen ions buffered by phosphate. It does not measure all urinary acid, so it should not be equated with total net acid excretion.\n\n## Think it through\nWhy does titratable acidity measure only part of renal acid excretion rather than all acid eliminated in urine?",
+          "## What it is\nThe amount of alkali needed to bring urine back to pH (measure of how acidic or alkaline a solution is) 7.4.\n## Method\nTitrate urine with 0.1 normal sodium hydroxide, using phenolphthalein, until a faint lasting pink appears.\n\nIn plain language\nTitratable acidity estimates the amount of base needed to bring urine to a chosen endpoint. It reflects acids buffered in urine, especially phosphate, rather than measuring every acid in the urine. It is one part of how the kidneys help regulate blood pH.\n\n## Connect it to theory\nThe kidneys help maintain acid–base balance by reabsorbing filtered bicarbonate and excreting hydrogen ions, including as titratable acid and ammonium. A urine titration to a defined endpoint estimates one component of acid excretion, mainly hydrogen ions buffered by phosphate. It does not measure all urinary acid, so it should not be equated with total net acid excretion.\n\n## Think it through\nWhy does titratable acidity measure only part of renal acid excretion rather than all acid eliminated in urine?\n\n## Definition\nTitratable acidity is the amount of alkali needed to bring a measured urine sample to the specified endpoint, commonly pH 7.4. It mainly reflects hydrogen ions buffered by urinary substances such as phosphate.",
           null
         ],
         [
