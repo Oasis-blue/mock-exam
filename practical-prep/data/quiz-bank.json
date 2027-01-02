@@ -4821,6 +4821,1206 @@
         "Seliwanoff test"
       ],
       "explanation": "Ninhydrin reacts with free amino groups in many amino acids to produce a purple-blue product."
+    },
+    {
+      "id": "PPQ401",
+      "topicIndex": 0,
+      "question": "Which red-cell index represents the average volume of an erythrocyte?",
+      "answer": "Mean corpuscular volume",
+      "options": [
+        "Mean corpuscular haemoglobin",
+        "Mean corpuscular haemoglobin concentration",
+        "Reticulocyte percentage"
+      ],
+      "explanation": "Mean corpuscular volume is the average volume of one red blood cell."
+    },
+    {
+      "id": "PPQ402",
+      "topicIndex": 0,
+      "question": "Which blood film feature is commonly associated with increased reticulocytes?",
+      "answer": "Polychromasia",
+      "options": [
+        "Rouleaux formation",
+        "Hypersegmentation",
+        "Howell–Jolly bodies"
+      ],
+      "explanation": "Reticulocytes retain ribosomal RNA and may appear bluish on a stained film, producing polychromasia."
+    },
+    {
+      "id": "PPQ403",
+      "topicIndex": 0,
+      "question": "Which white-cell type is associated with allergic responses and defence against helminths?",
+      "answer": "Eosinophil",
+      "options": [
+        "Neutrophil",
+        "Monocyte",
+        "Lymphocyte"
+      ],
+      "explanation": "Eosinophils participate in allergic inflammation and defence against parasitic worms."
+    },
+    {
+      "id": "PPQ404",
+      "topicIndex": 0,
+      "question": "Why is a blood film allowed to air-dry before staining?",
+      "answer": "To prepare the spread cells for staining",
+      "options": [
+        "To remove all haemoglobin",
+        "To make platelets aggregate",
+        "To lyse every leukocyte"
+      ],
+      "explanation": "Air-drying prepares the film for Romanowsky staining and helps preserve cellular morphology."
+    },
+    {
+      "id": "PPQ405",
+      "topicIndex": 1,
+      "question": "Which cardiac chamber receives systemic venous blood from the venae cavae?",
+      "answer": "Right atrium",
+      "options": [
+        "Left atrium",
+        "Right ventricle",
+        "Left ventricle"
+      ],
+      "explanation": "The venae cavae return systemic venous blood to the right atrium."
+    },
+    {
+      "id": "PPQ406",
+      "topicIndex": 1,
+      "question": "Which event causes the mitral and tricuspid valves to close?",
+      "answer": "Ventricular pressure rises above atrial pressure",
+      "options": [
+        "Atrial pressure rises above aortic pressure",
+        "The semilunar valves open",
+        "The ventricles finish relaxing"
+      ],
+      "explanation": "Rising ventricular pressure at the start of systole closes the atrioventricular valves."
+    },
+    {
+      "id": "PPQ407",
+      "topicIndex": 1,
+      "question": "Which ECG feature is useful for estimating ventricular rate in a regular rhythm?",
+      "answer": "R–R interval",
+      "options": [
+        "P-wave amplitude alone",
+        "ST-segment shape alone",
+        "T-wave polarity alone"
+      ],
+      "explanation": "The interval between successive R waves represents the time between ventricular depolarisations."
+    },
+    {
+      "id": "PPQ408",
+      "topicIndex": 1,
+      "question": "What is the main effect of vagal stimulation on the sinoatrial node?",
+      "answer": "It slows pacemaker firing",
+      "options": [
+        "It markedly increases ventricular contractility",
+        "It opens the aortic valve",
+        "It directly increases venous return"
+      ],
+      "explanation": "Vagal acetylcholine slows sinoatrial node depolarisation and reduces heart rate."
+    },
+    {
+      "id": "PPQ409",
+      "topicIndex": 2,
+      "question": "Which structure stores calcium inside skeletal-muscle fibres?",
+      "answer": "Sarcoplasmic reticulum",
+      "options": [
+        "Mitochondrial matrix",
+        "Nucleus",
+        "Golgi apparatus"
+      ],
+      "explanation": "The sarcoplasmic reticulum stores and releases calcium for muscle contraction."
+    },
+    {
+      "id": "PPQ410",
+      "topicIndex": 2,
+      "question": "What is the function of transverse tubules in skeletal muscle?",
+      "answer": "Carry action potentials into the fibre interior",
+      "options": [
+        "Store glycogen outside the cell",
+        "Synthesise acetylcholine",
+        "Anchor tendon to bone"
+      ],
+      "explanation": "T tubules conduct surface depolarisation deep into the fibre to coordinate calcium release."
+    },
+    {
+      "id": "PPQ411",
+      "topicIndex": 2,
+      "question": "Which contraction develops tension without changing overall muscle length?",
+      "answer": "Isometric contraction",
+      "options": [
+        "Isotonic contraction",
+        "Passive stretch",
+        "Refractory contraction"
+      ],
+      "explanation": "In an isometric contraction, tension develops while muscle length remains essentially constant."
+    },
+    {
+      "id": "PPQ412",
+      "topicIndex": 2,
+      "question": "What is the main role of acetylcholinesterase at the neuromuscular junction?",
+      "answer": "Break down acetylcholine in the synaptic cleft",
+      "options": [
+        "Synthesise acetylcholine in muscle",
+        "Release calcium from the sarcoplasmic reticulum",
+        "Generate ATP for myosin"
+      ],
+      "explanation": "Acetylcholinesterase hydrolyses acetylcholine and terminates its action at the motor end plate."
+    },
+    {
+      "id": "PPQ413",
+      "topicIndex": 3,
+      "question": "Which part of a neuron usually receives incoming signals?",
+      "answer": "Dendrites",
+      "options": [
+        "Axon terminal",
+        "Myelin sheath",
+        "Node of Ranvier"
+      ],
+      "explanation": "Dendrites receive synaptic input and conduct graded signals towards the cell body."
+    },
+    {
+      "id": "PPQ414",
+      "topicIndex": 3,
+      "question": "Which ion movement produces the rapid depolarising upstroke of a typical neuronal action potential?",
+      "answer": "Sodium influx",
+      "options": [
+        "Potassium influx",
+        "Chloride efflux",
+        "Calcium efflux"
+      ],
+      "explanation": "Opening of voltage-gated sodium channels allows sodium to enter and makes the membrane potential more positive."
+    },
+    {
+      "id": "PPQ415",
+      "topicIndex": 3,
+      "question": "Which receptor detects arterial pressure by sensing stretch in vessel walls?",
+      "answer": "Baroreceptor",
+      "options": [
+        "Chemoreceptor",
+        "Photoreceptor",
+        "Thermoreceptor"
+      ],
+      "explanation": "Baroreceptors in the carotid sinus and aortic arch respond to stretch caused by changes in arterial pressure."
+    },
+    {
+      "id": "PPQ416",
+      "topicIndex": 3,
+      "question": "Which brainstem structure contains important respiratory and cardiovascular centres?",
+      "answer": "Medulla oblongata",
+      "options": [
+        "Cerebellar cortex",
+        "Occipital lobe",
+        "Basal ganglia"
+      ],
+      "explanation": "The medulla contains vital autonomic centres involved in breathing and cardiovascular regulation."
+    },
+    {
+      "id": "PPQ417",
+      "topicIndex": 4,
+      "question": "What happens to enzyme activity when temperature rises far above its optimum?",
+      "answer": "Activity falls as the enzyme denatures",
+      "options": [
+        "Activity rises without limit",
+        "Substrate becomes an enzyme",
+        "The active site becomes permanently larger"
+      ],
+      "explanation": "Excessive heat disrupts enzyme structure and alters the active site."
+    },
+    {
+      "id": "PPQ418",
+      "topicIndex": 4,
+      "question": "Which bond joins two monosaccharides in a disaccharide?",
+      "answer": "Glycosidic bond",
+      "options": [
+        "Peptide bond",
+        "Phosphodiester bond",
+        "Disulphide bond"
+      ],
+      "explanation": "A glycosidic bond links monosaccharide units through an oxygen atom."
+    },
+    {
+      "id": "PPQ419",
+      "topicIndex": 4,
+      "question": "Which organ is the principal site of urea synthesis in humans?",
+      "answer": "Liver",
+      "options": [
+        "Kidney",
+        "Spleen",
+        "Pancreas"
+      ],
+      "explanation": "The liver converts ammonia from amino-acid metabolism into urea through the urea cycle."
+    },
+    {
+      "id": "PPQ420",
+      "topicIndex": 4,
+      "question": "Which vitamin-derived coenzyme is required for many transamination reactions?",
+      "answer": "Pyridoxal phosphate",
+      "options": [
+        "Nicotinamide adenine dinucleotide",
+        "Coenzyme A",
+        "Biotin"
+      ],
+      "explanation": "Pyridoxal phosphate, derived from vitamin B6, carries amino groups during transamination."
+    },
+    {
+      "id": "PPQ421",
+      "topicIndex": 5,
+      "question": "Which examination method involves looking at the patient before touching them?",
+      "answer": "Inspection",
+      "options": [
+        "Palpation",
+        "Percussion",
+        "Auscultation"
+      ],
+      "explanation": "Inspection is the visual assessment of appearance, posture, movement and visible abnormalities."
+    },
+    {
+      "id": "PPQ422",
+      "topicIndex": 5,
+      "question": "Why is privacy maintained during a physical examination?",
+      "answer": "To preserve dignity and confidentiality",
+      "options": [
+        "To shorten every examination",
+        "To avoid obtaining consent",
+        "To prevent questions"
+      ],
+      "explanation": "Privacy protects dignity and confidentiality and helps the patient feel safe."
+    },
+    {
+      "id": "PPQ423",
+      "topicIndex": 5,
+      "question": "Which observation is assessed when counting respiratory rate?",
+      "answer": "Breaths per minute",
+      "options": [
+        "Volume of urine passed",
+        "Strength of radial pulse",
+        "Pupil diameter"
+      ],
+      "explanation": "Respiratory rate is the number of complete breathing cycles in one minute."
+    },
+    {
+      "id": "PPQ424",
+      "topicIndex": 5,
+      "question": "What should be documented when a clinical measurement is taken?",
+      "answer": "The result, units, time and relevant conditions",
+      "options": [
+        "Only whether it seems normal",
+        "The examiner's preferred diagnosis",
+        "An estimate without units"
+      ],
+      "explanation": "Clear documentation records the measured value, units, time and relevant circumstances."
+    },
+    {
+      "id": "PPQ425",
+      "topicIndex": 6,
+      "question": "What does rheobase represent in an excitability experiment?",
+      "answer": "The minimum long-duration current that can excite tissue",
+      "options": [
+        "The shortest stimulus duration",
+        "The maximum muscle force",
+        "The interval between drum marks"
+      ],
+      "explanation": "Rheobase is the minimum stimulus intensity capable of exciting tissue when applied for a sufficiently long duration."
+    },
+    {
+      "id": "PPQ426",
+      "topicIndex": 6,
+      "question": "How is chronaxie defined in relation to rheobase?",
+      "answer": "The minimum duration needed at twice rheobase current",
+      "options": [
+        "The maximum duration of a twitch",
+        "The distance travelled by a drum",
+        "The interval between heart sounds"
+      ],
+      "explanation": "Chronaxie is the stimulus duration required when current strength is twice rheobase."
+    },
+    {
+      "id": "PPQ427",
+      "topicIndex": 6,
+      "question": "What does a threshold stimulus mean?",
+      "answer": "The weakest stimulus that produces a detectable response",
+      "options": [
+        "A stimulus that always causes maximal contraction",
+        "A stimulus below the response range",
+        "A stimulus delivered only after fatigue"
+      ],
+      "explanation": "Threshold is the minimum stimulus intensity that elicits a measurable response."
+    },
+    {
+      "id": "PPQ428",
+      "topicIndex": 6,
+      "question": "What is a supramaximal stimulus?",
+      "answer": "A stimulus above the intensity needed to recruit all excitable fibres",
+      "options": [
+        "A stimulus below threshold",
+        "A stimulus that produces no response",
+        "A stimulus delivered only during relaxation"
+      ],
+      "explanation": "A supramaximal stimulus exceeds the intensity required for maximal recruitment."
+    },
+    {
+      "id": "PPQ429",
+      "topicIndex": 7,
+      "question": "Which reagent is used in the Molisch test for carbohydrates?",
+      "answer": "Alpha-naphthol",
+      "options": [
+        "Copper sulphate only",
+        "Sudan black",
+        "Lead acetate"
+      ],
+      "explanation": "Molisch reagent contains alpha-naphthol; a violet ring after acid addition indicates carbohydrate."
+    },
+    {
+      "id": "PPQ430",
+      "topicIndex": 7,
+      "question": "Which colour is classically associated with a positive Biuret test?",
+      "answer": "Violet",
+      "options": [
+        "Blue-black",
+        "Brick-red",
+        "Orange-red"
+      ],
+      "explanation": "Peptide bonds form a violet complex with copper ions in alkaline Biuret reagent."
+    },
+    {
+      "id": "PPQ431",
+      "topicIndex": 7,
+      "question": "Which reagent is commonly used to test for reducing sugars?",
+      "answer": "Benedict's reagent",
+      "options": [
+        "Iodine solution",
+        "Millon's reagent",
+        "Sudan III"
+      ],
+      "explanation": "Benedict's reagent contains copper ions reduced by reducing sugars on heating."
+    },
+    {
+      "id": "PPQ432",
+      "topicIndex": 7,
+      "question": "What result is expected when a sample contains starch but no reducing sugar?",
+      "answer": "Positive iodine test and negative Benedict test",
+      "options": [
+        "Negative iodine and positive Benedict",
+        "Positive Biuret and Sudan tests",
+        "Positive Millon's test only"
+      ],
+      "explanation": "Starch gives a blue-black iodine reaction, while Benedict's test detects reducing sugars."
+    },
+    {
+      "id": "PPQ433",
+      "topicIndex": 8,
+      "question": "Which hormone increases water reabsorption in collecting ducts?",
+      "answer": "Antidiuretic hormone",
+      "options": [
+        "Atrial natriuretic peptide",
+        "Parathyroid hormone",
+        "Insulin"
+      ],
+      "explanation": "Antidiuretic hormone increases collecting-duct water permeability through aquaporin-2 channels."
+    },
+    {
+      "id": "PPQ434",
+      "topicIndex": 8,
+      "question": "Which blood test is commonly measured alongside creatinine in renal assessment?",
+      "answer": "Urea",
+      "options": [
+        "Troponin",
+        "Amylase",
+        "Bilirubin"
+      ],
+      "explanation": "Blood urea is often measured with creatinine to assess renal function in clinical context."
+    },
+    {
+      "id": "PPQ435",
+      "topicIndex": 8,
+      "question": "What is the effect of increased plasma osmolality on ADH secretion?",
+      "answer": "It stimulates ADH release",
+      "options": [
+        "It suppresses ADH release",
+        "It stops glomerular filtration",
+        "It increases insulin secretion"
+      ],
+      "explanation": "Hypothalamic osmoreceptors detect increased osmolality and stimulate ADH release to conserve water."
+    },
+    {
+      "id": "PPQ436",
+      "topicIndex": 8,
+      "question": "Which urine cast is strongly associated with glomerular bleeding?",
+      "answer": "Red-cell cast",
+      "options": [
+        "Hyaline cast",
+        "Fatty cast",
+        "Waxy cast"
+      ],
+      "explanation": "Red-cell casts form in renal tubules and strongly suggest bleeding originating in the nephron."
+    },
+    {
+      "id": "PPQ437",
+      "topicIndex": 9,
+      "question": "What is the main purpose of a glucose calibration standard?",
+      "answer": "To relate assay signal to a known glucose concentration",
+      "options": [
+        "To remove glucose from the sample",
+        "To determine blood group",
+        "To prevent enzyme activity"
+      ],
+      "explanation": "A standard of known concentration establishes the relationship between absorbance and glucose concentration."
+    },
+    {
+      "id": "PPQ438",
+      "topicIndex": 9,
+      "question": "A sample is diluted one part sample plus nine parts diluent. What is the dilution factor?",
+      "answer": "10",
+      "options": [
+        "9",
+        "5",
+        "0.1"
+      ],
+      "explanation": "The final mixture has ten total parts for each one part of original sample."
+    },
+    {
+      "id": "PPQ439",
+      "topicIndex": 9,
+      "question": "Which pre-analytical factor can cause a falsely low glucose result?",
+      "answer": "Delayed separation of plasma from blood cells",
+      "options": [
+        "Using a correctly prepared standard",
+        "Gently mixing the sample",
+        "Using a clean cuvette"
+      ],
+      "explanation": "Blood cells continue consuming glucose after collection, so delayed separation can lower the result."
+    },
+    {
+      "id": "PPQ440",
+      "topicIndex": 9,
+      "question": "Why should standards and test samples have the same reaction time in an endpoint assay?",
+      "answer": "To ensure comparable colour development",
+      "options": [
+        "To increase standard concentration",
+        "To make the blank unnecessary",
+        "To prevent glucose being present"
+      ],
+      "explanation": "Colour development can be time-dependent, so incubation must be consistent for valid comparison."
+    },
+    {
+      "id": "PPQ441",
+      "topicIndex": 10,
+      "question": "What does epsilon (ε) represent in A = εlc?",
+      "answer": "Molar absorptivity",
+      "options": [
+        "Cuvette path length",
+        "Sample volume",
+        "Transmittance"
+      ],
+      "explanation": "Molar absorptivity describes how strongly a substance absorbs light at a specified wavelength."
+    },
+    {
+      "id": "PPQ442",
+      "topicIndex": 10,
+      "question": "Which unit is commonly used for wavelength in visible-light spectrophotometry?",
+      "answer": "Nanometre",
+      "options": [
+        "Millilitre",
+        "Gram per litre",
+        "Second"
+      ],
+      "explanation": "Visible wavelengths are commonly expressed in nanometres (nm)."
+    },
+    {
+      "id": "PPQ443",
+      "topicIndex": 10,
+      "question": "Why should a cuvette be filled enough to cover the light path?",
+      "answer": "To ensure the beam passes through sample rather than air",
+      "options": [
+        "To increase molar absorptivity",
+        "To remove the need for a blank",
+        "To change the wavelength"
+      ],
+      "explanation": "The liquid must cover the optical path so the instrument measures light passing through the sample."
+    },
+    {
+      "id": "PPQ444",
+      "topicIndex": 10,
+      "question": "What is stray light in a spectrophotometer?",
+      "answer": "Unwanted light reaching the detector outside the intended beam",
+      "options": [
+        "Light absorbed by analyte only",
+        "The selected wavelength",
+        "Light reflected by the display"
+      ],
+      "explanation": "Stray light can reach the detector outside the intended optical path and cause inaccurate readings."
+    },
+    {
+      "id": "PPQ445",
+      "topicIndex": 11,
+      "question": "Which amino acid contains a phenolic hydroxyl group?",
+      "answer": "Tyrosine",
+      "options": [
+        "Methionine",
+        "Alanine",
+        "Lysine"
+      ],
+      "explanation": "Tyrosine has a phenolic hydroxyl group in its aromatic side chain."
+    },
+    {
+      "id": "PPQ446",
+      "topicIndex": 11,
+      "question": "Which amino acid is acidic at physiological pH?",
+      "answer": "Aspartate",
+      "options": [
+        "Arginine",
+        "Histidine",
+        "Lysine"
+      ],
+      "explanation": "Aspartate has a side-chain carboxyl group that is negatively charged at physiological pH."
+    },
+    {
+      "id": "PPQ447",
+      "topicIndex": 11,
+      "question": "What type of bond stabilises cysteine residues that form a disulphide bridge?",
+      "answer": "Covalent disulphide bond",
+      "options": [
+        "Hydrogen bond",
+        "Peptide bond",
+        "Glycosidic bond"
+      ],
+      "explanation": "Oxidation of two cysteine sulphydryl groups forms a covalent disulphide bond."
+    },
+    {
+      "id": "PPQ448",
+      "topicIndex": 11,
+      "question": "Which amino acid is the simplest and has no chiral alpha carbon?",
+      "answer": "Glycine",
+      "options": [
+        "Valine",
+        "Tryptophan",
+        "Threonine"
+      ],
+      "explanation": "Glycine's side chain is hydrogen, giving its alpha carbon two identical substituents."
+    },
+    {
+      "id": "PPQ449",
+      "topicIndex": 12,
+      "question": "Which artery is commonly palpated in the neck to assess the carotid pulse?",
+      "answer": "Common carotid artery",
+      "options": [
+        "Radial artery",
+        "Brachial artery",
+        "Posterior tibial artery"
+      ],
+      "explanation": "The common carotid artery can be palpated in the neck, one side at a time."
+    },
+    {
+      "id": "PPQ450",
+      "topicIndex": 12,
+      "question": "What is the commonly taught resting adult heart-rate range?",
+      "answer": "60–100 beats per minute",
+      "options": [
+        "10–20 beats per minute",
+        "120–160 beats per minute",
+        "180–220 beats per minute"
+      ],
+      "explanation": "A commonly used reference range for resting adult heart rate is 60–100 beats per minute."
+    },
+    {
+      "id": "PPQ451",
+      "topicIndex": 12,
+      "question": "Which factor tends to increase systolic pressure by increasing stroke volume?",
+      "answer": "Increased ventricular contractility",
+      "options": [
+        "Reduced venous return",
+        "Severe volume loss",
+        "Marked reduction in cardiac output"
+      ],
+      "explanation": "Greater ventricular contractility can increase stroke volume and raise systolic arterial pressure."
+    },
+    {
+      "id": "PPQ452",
+      "topicIndex": 12,
+      "question": "Which heart sound is heard when the atrioventricular valves close?",
+      "answer": "S1",
+      "options": [
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "explanation": "The first heart sound, S1, is produced mainly by closure of the mitral and tricuspid valves."
+    },
+    {
+      "id": "PPQ453",
+      "topicIndex": 13,
+      "question": "Which measurement assesses the maximum speed of expiration?",
+      "answer": "Peak expiratory flow",
+      "options": [
+        "Residual volume",
+        "Inspiratory capacity",
+        "Total lung capacity"
+      ],
+      "explanation": "Peak expiratory flow is the highest flow achieved during forceful expiration after full inspiration."
+    },
+    {
+      "id": "PPQ454",
+      "topicIndex": 13,
+      "question": "Which muscle is the principal driver of quiet inspiration?",
+      "answer": "Diaphragm",
+      "options": [
+        "Internal intercostals",
+        "Abdominal obliques",
+        "Transversus abdominis"
+      ],
+      "explanation": "The diaphragm contracts and descends during quiet inspiration, increasing thoracic volume."
+    },
+    {
+      "id": "PPQ455",
+      "topicIndex": 13,
+      "question": "What is the usual effect of airway narrowing on expiratory flow?",
+      "answer": "It reduces expiratory flow",
+      "options": [
+        "It increases peak flow in all cases",
+        "It has no effect on flow",
+        "It converts residual volume into tidal volume"
+      ],
+      "explanation": "Narrowed airways increase resistance and limit the rate at which air can be expelled."
+    },
+    {
+      "id": "PPQ456",
+      "topicIndex": 13,
+      "question": "Which lung capacity equals tidal volume plus inspiratory and expiratory reserve volumes?",
+      "answer": "Vital capacity",
+      "options": [
+        "Functional residual capacity",
+        "Inspiratory capacity",
+        "Residual capacity"
+      ],
+      "explanation": "Vital capacity equals tidal volume plus inspiratory reserve and expiratory reserve volumes."
+    },
+    {
+      "id": "PPQ457",
+      "topicIndex": 14,
+      "question": "Which renal structure contains the glomerular capillary tuft?",
+      "answer": "Renal corpuscle",
+      "options": [
+        "Loop of Henle",
+        "Collecting duct",
+        "Renal pelvis"
+      ],
+      "explanation": "The renal corpuscle consists of the glomerulus enclosed by Bowman's capsule."
+    },
+    {
+      "id": "PPQ458",
+      "topicIndex": 14,
+      "question": "Which substance is normally restricted by the glomerular filtration barrier?",
+      "answer": "Albumin",
+      "options": [
+        "Urea",
+        "Creatinine",
+        "Sodium"
+      ],
+      "explanation": "The filtration barrier normally restricts albumin passage, so significant albuminuria suggests abnormal permeability or handling."
+    },
+    {
+      "id": "PPQ459",
+      "topicIndex": 14,
+      "question": "What is the main effect of aldosterone on principal cells?",
+      "answer": "Increased sodium reabsorption and potassium secretion",
+      "options": [
+        "Increased glucose filtration",
+        "Reduced sodium transport into blood",
+        "Increased albumin filtration"
+      ],
+      "explanation": "Aldosterone promotes sodium retention and potassium secretion in the distal nephron."
+    },
+    {
+      "id": "PPQ460",
+      "topicIndex": 14,
+      "question": "What is the main role of the loop of Henle in concentrating urine?",
+      "answer": "Establishing a medullary osmotic gradient",
+      "options": [
+        "Producing erythropoietin",
+        "Filtering plasma proteins",
+        "Secreting insulin"
+      ],
+      "explanation": "Countercurrent multiplication in the loop helps create the medullary gradient used to concentrate urine."
+    },
+    {
+      "id": "PPQ461",
+      "topicIndex": 15,
+      "question": "Which protein binds calcium during skeletal-muscle activation?",
+      "answer": "Troponin C",
+      "options": [
+        "Myosin light chain only",
+        "Titin",
+        "Dystrophin"
+      ],
+      "explanation": "Calcium binds troponin C and shifts tropomyosin away from actin's binding sites."
+    },
+    {
+      "id": "PPQ462",
+      "topicIndex": 15,
+      "question": "Which structure anchors thin filaments at the ends of a sarcomere?",
+      "answer": "Z disc",
+      "options": [
+        "M line",
+        "H zone",
+        "A band"
+      ],
+      "explanation": "Actin thin filaments are anchored to the Z discs at each end of the sarcomere."
+    },
+    {
+      "id": "PPQ463",
+      "topicIndex": 15,
+      "question": "What happens to a sarcomere during contraction?",
+      "answer": "The Z discs move closer together",
+      "options": [
+        "The Z discs move farther apart",
+        "Thick filaments shorten substantially",
+        "Actin filaments dissolve"
+      ],
+      "explanation": "Sliding of thin filaments towards the centre brings the Z discs closer and shortens the sarcomere."
+    },
+    {
+      "id": "PPQ464",
+      "topicIndex": 15,
+      "question": "Which molecule provides immediate energy for the myosin cross-bridge cycle?",
+      "answer": "ATP",
+      "options": [
+        "DNA",
+        "Glycogen directly",
+        "Urea"
+      ],
+      "explanation": "ATP hydrolysis energises myosin, and ATP binding later permits detachment from actin."
+    },
+    {
+      "id": "PPQ465",
+      "topicIndex": 16,
+      "question": "Which cranial nerve carries taste from the posterior one-third of the tongue?",
+      "answer": "Glossopharyngeal nerve (CN IX)",
+      "options": [
+        "Facial nerve (CN VII)",
+        "Trigeminal nerve (CN V)",
+        "Hypoglossal nerve (CN XII)"
+      ],
+      "explanation": "The glossopharyngeal nerve carries taste and general sensation from the posterior third of the tongue."
+    },
+    {
+      "id": "PPQ466",
+      "topicIndex": 16,
+      "question": "Which finding is characteristic of a lower motor neurone lesion?",
+      "answer": "Reduced tone and reduced tendon reflexes",
+      "options": [
+        "Spasticity and brisk reflexes",
+        "An extensor plantar response only",
+        "Increased muscle bulk from denervation"
+      ],
+      "explanation": "Lower motor neurone damage commonly causes flaccid weakness, reduced reflexes and atrophy."
+    },
+    {
+      "id": "PPQ467",
+      "topicIndex": 16,
+      "question": "Which reflex tests the S1 spinal segment most directly?",
+      "answer": "Ankle jerk",
+      "options": [
+        "Biceps jerk",
+        "Triceps jerk",
+        "Jaw jerk"
+      ],
+      "explanation": "The ankle jerk is mediated mainly through the S1 spinal segment, with contribution from S2."
+    },
+    {
+      "id": "PPQ468",
+      "topicIndex": 16,
+      "question": "What does dysdiadochokinesia describe?",
+      "answer": "Impaired rapid alternating movements",
+      "options": [
+        "Loss of smell",
+        "Inability to recognise colours",
+        "Reduced high-frequency hearing"
+      ],
+      "explanation": "Dysdiadochokinesia is difficulty performing rapid alternating movements and may indicate cerebellar dysfunction."
+    },
+    {
+      "id": "PPQ469",
+      "topicIndex": 17,
+      "question": "Which part of the eye contains the photoreceptors?",
+      "answer": "Retina",
+      "options": [
+        "Cornea",
+        "Iris",
+        "Sclera"
+      ],
+      "explanation": "Rods and cones are photoreceptors located in the retina."
+    },
+    {
+      "id": "PPQ470",
+      "topicIndex": 17,
+      "question": "Which test compares air conduction with bone conduction?",
+      "answer": "Rinne test",
+      "options": [
+        "Weber test",
+        "Snellen test",
+        "Ishihara test"
+      ],
+      "explanation": "Rinne's test compares hearing by air conduction with hearing by bone conduction."
+    },
+    {
+      "id": "PPQ471",
+      "topicIndex": 17,
+      "question": "Which hearing pattern is suggested by a negative Rinne test in one ear?",
+      "answer": "Conductive hearing loss in that ear",
+      "options": [
+        "Normal hearing in that ear",
+        "Cortical blindness",
+        "Central visual loss"
+      ],
+      "explanation": "When bone conduction exceeds air conduction, a conductive component is likely in the tested ear."
+    },
+    {
+      "id": "PPQ472",
+      "topicIndex": 17,
+      "question": "Which photoreceptors are most important for vision in dim light?",
+      "answer": "Rods",
+      "options": [
+        "Cones",
+        "Ganglion cells",
+        "Horizontal cells"
+      ],
+      "explanation": "Rods are highly sensitive to low light and support scotopic vision but do not mediate colour vision."
+    },
+    {
+      "id": "PPQ473",
+      "topicIndex": 18,
+      "question": "Which chart is commonly used to monitor assay control results over time?",
+      "answer": "Levey–Jennings chart",
+      "options": [
+        "Snellen chart",
+        "BMI nomogram",
+        "Rinne chart"
+      ],
+      "explanation": "A Levey–Jennings chart plots control results against time with mean and standard-deviation limits."
+    },
+    {
+      "id": "PPQ474",
+      "topicIndex": 18,
+      "question": "What does a calibration curve allow a laboratory to determine?",
+      "answer": "Analyte concentration from measured response",
+      "options": [
+        "Patient age from specimen colour",
+        "Exact collection time",
+        "Blood group from absorbance alone"
+      ],
+      "explanation": "A calibration curve relates instrument response to known concentrations and estimates unknown concentrations."
+    },
+    {
+      "id": "PPQ475",
+      "topicIndex": 18,
+      "question": "Why should haemolysed specimens be assessed before reporting potassium?",
+      "answer": "Red-cell contents can falsely increase measured potassium",
+      "options": [
+        "Haemolysis always lowers potassium to zero",
+        "It converts potassium into sodium",
+        "Red cells contain no potassium"
+      ],
+      "explanation": "Red cells contain intracellular potassium, which can be released during haemolysis and falsely elevate results."
+    },
+    {
+      "id": "PPQ476",
+      "topicIndex": 18,
+      "question": "What is the purpose of a laboratory reference interval?",
+      "answer": "To describe values in a defined healthy reference population",
+      "options": [
+        "To prove every outlying value is disease",
+        "To replace clinical interpretation",
+        "To define maximum instrument absorbance"
+      ],
+      "explanation": "Reference intervals describe results in a specified reference population and require clinical interpretation."
+    },
+    {
+      "id": "PPQ477",
+      "topicIndex": 19,
+      "question": "What is anatomical dead space?",
+      "answer": "Air in conducting airways that does not directly participate in gas exchange",
+      "options": [
+        "Air remaining after maximal expiration",
+        "Volume exchanged during maximal inspiration",
+        "Total lung volume"
+      ],
+      "explanation": "Anatomical dead space is air in conducting passages where gas exchange does not occur."
+    },
+    {
+      "id": "PPQ478",
+      "topicIndex": 19,
+      "question": "Which gas is transported mainly as bicarbonate ions in blood?",
+      "answer": "Carbon dioxide",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ],
+      "explanation": "Most carbon dioxide is transported as bicarbonate after conversion in red blood cells."
+    },
+    {
+      "id": "PPQ479",
+      "topicIndex": 19,
+      "question": "What happens to breathing rate and depth during moderate dynamic exercise?",
+      "answer": "Both generally increase",
+      "options": [
+        "Both generally decrease",
+        "Rate decreases and depth becomes zero",
+        "Neither changes"
+      ],
+      "explanation": "Ventilation rises during exercise through increases in both breathing frequency and tidal volume."
+    },
+    {
+      "id": "PPQ480",
+      "topicIndex": 19,
+      "question": "Which structure helps prevent food entering the larynx during swallowing?",
+      "answer": "Epiglottis",
+      "options": [
+        "Uvula",
+        "Thyroid cartilage",
+        "Vocal ligament"
+      ],
+      "explanation": "The epiglottis helps direct swallowed material away from the laryngeal inlet."
+    },
+    {
+      "id": "PPQ481",
+      "topicIndex": 20,
+      "question": "Which structure produces progesterone after ovulation and is maintained by hCG in early pregnancy?",
+      "answer": "Corpus luteum",
+      "options": [
+        "Graafian follicle only",
+        "Amniotic sac",
+        "Placental cotyledon at fertilisation"
+      ],
+      "explanation": "hCG maintains the corpus luteum in early pregnancy, allowing continued progesterone secretion."
+    },
+    {
+      "id": "PPQ482",
+      "topicIndex": 20,
+      "question": "What is the purpose of assessing sperm concentration in semen analysis?",
+      "answer": "To determine sperm number per unit volume",
+      "options": [
+        "To measure seminal-fluid pH",
+        "To determine liquefaction time",
+        "To assess colour only"
+      ],
+      "explanation": "Sperm concentration is reported per millilitre and contributes to calculating total sperm number."
+    },
+    {
+      "id": "PPQ483",
+      "topicIndex": 20,
+      "question": "Which collection issue can make a semen analysis unreliable?",
+      "answer": "Loss of part of the ejaculate",
+      "options": [
+        "Recording abstinence duration",
+        "Using an approved container",
+        "Prompt sample delivery"
+      ],
+      "explanation": "Loss of part of the ejaculate can alter measured volume and total sperm number and must be reported."
+    },
+    {
+      "id": "PPQ484",
+      "topicIndex": 20,
+      "question": "What does a positive test line with a visible control line on a qualitative hCG strip indicate?",
+      "answer": "hCG has been detected above the test threshold",
+      "options": [
+        "The test is invalid",
+        "The urine contains no hCG",
+        "The sample must be diluted"
+      ],
+      "explanation": "A test line together with the control line indicates hCG detection at or above the device's threshold."
+    },
+    {
+      "id": "PPQ485",
+      "topicIndex": 21,
+      "question": "Which white blood cell contains coarse dark granules that may obscure its nucleus?",
+      "answer": "Basophil",
+      "options": [
+        "Eosinophil",
+        "Neutrophil",
+        "Small lymphocyte"
+      ],
+      "explanation": "Basophils contain prominent coarse basophilic granules that can obscure the nucleus."
+    },
+    {
+      "id": "PPQ486",
+      "topicIndex": 21,
+      "question": "Which red-cell inclusion is composed of residual nuclear material?",
+      "answer": "Howell–Jolly body",
+      "options": [
+        "Pappenheimer body",
+        "Basophilic stippling",
+        "Heinz body"
+      ],
+      "explanation": "Howell–Jolly bodies are remnants of nuclear DNA and may occur after splenic dysfunction or removal."
+    },
+    {
+      "id": "PPQ487",
+      "topicIndex": 21,
+      "question": "Which term describes variation in red-cell shape?",
+      "answer": "Poikilocytosis",
+      "options": [
+        "Anisocytosis",
+        "Polychromasia",
+        "Agglutination"
+      ],
+      "explanation": "Poikilocytosis means variation in red-cell shape, whereas anisocytosis refers to variation in size."
+    },
+    {
+      "id": "PPQ488",
+      "topicIndex": 21,
+      "question": "Which cell is typically the largest normal leukocyte in peripheral blood?",
+      "answer": "Monocyte",
+      "options": [
+        "Small lymphocyte",
+        "Neutrophil",
+        "Basophil"
+      ],
+      "explanation": "Monocytes are generally the largest circulating white cells and have abundant grey-blue cytoplasm."
+    },
+    {
+      "id": "PPQ489",
+      "topicIndex": 22,
+      "question": "Which clotting factor is converted into fibrin by thrombin?",
+      "answer": "Fibrinogen",
+      "options": [
+        "Prothrombin",
+        "Factor VIII",
+        "Factor XIII"
+      ],
+      "explanation": "Thrombin cleaves fibrinogen (factor I) to form fibrin strands that stabilise the clot."
+    },
+    {
+      "id": "PPQ490",
+      "topicIndex": 22,
+      "question": "Which test assesses platelet number rather than platelet function?",
+      "answer": "Full blood count platelet count",
+      "options": [
+        "Bleeding time",
+        "Platelet aggregation study",
+        "PFA closure time"
+      ],
+      "explanation": "A full blood count provides a platelet count; functional tests assess platelet responses."
+    },
+    {
+      "id": "PPQ491",
+      "topicIndex": 22,
+      "question": "What is the effect of vitamin K deficiency on coagulation?",
+      "answer": "Reduced activity of vitamin K-dependent clotting factors",
+      "options": [
+        "Increased synthesis of all clotting factors",
+        "Increased platelet number",
+        "Conversion of fibrin into albumin"
+      ],
+      "explanation": "Vitamin K is required for functional activation of factors II, VII, IX and X and proteins C and S."
+    },
+    {
+      "id": "PPQ492",
+      "topicIndex": 22,
+      "question": "Which white blood cell is often increased in acute bacterial infection?",
+      "answer": "Neutrophil",
+      "options": [
+        "Eosinophil",
+        "Basophil",
+        "Small lymphocyte"
+      ],
+      "explanation": "Neutrophilia is common in acute bacterial infection, although it is not specific."
+    },
+    {
+      "id": "PPQ493",
+      "topicIndex": 23,
+      "question": "What is the purpose of a calibration mark on a measuring instrument?",
+      "answer": "To provide a reference for accurate measurement",
+      "options": [
+        "To indicate blood group",
+        "To sterilise the instrument",
+        "To increase centrifuge speed"
+      ],
+      "explanation": "Calibration marks provide a scale or reference used to obtain reproducible measurements."
+    },
+    {
+      "id": "PPQ494",
+      "topicIndex": 23,
+      "question": "Why should a centrifuge lid remain closed while the rotor is moving?",
+      "answer": "To protect users from moving parts and specimen release",
+      "options": [
+        "To cool the rotor faster",
+        "To increase sample pH",
+        "To prevent tube balancing"
+      ],
+      "explanation": "The lid is a safety barrier against contact with the rotor and exposure if a tube breaks or leaks."
+    },
+    {
+      "id": "PPQ495",
+      "topicIndex": 23,
+      "question": "What should be checked before connecting an electrical stimulator to a practical preparation?",
+      "answer": "The settings, leads and electrode connections",
+      "options": [
+        "Only the casing colour",
+        "Whether kymograph paper is wet",
+        "Urine specific gravity"
+      ],
+      "explanation": "Checking equipment and connections helps prevent incorrect stimulation and avoidable hazards."
+    },
+    {
+      "id": "PPQ496",
+      "topicIndex": 23,
+      "question": "What is the main purpose of a stopwatch in a practical experiment?",
+      "answer": "To measure elapsed time",
+      "options": [
+        "To measure absorbance",
+        "To determine density",
+        "To count red cells"
+      ],
+      "explanation": "A stopwatch provides a measurement of elapsed time for experimental events."
+    },
+    {
+      "id": "PPQ497",
+      "topicIndex": 24,
+      "question": "Which reagent is used in the Seliwanoff test for ketose sugars?",
+      "answer": "Resorcinol in hydrochloric acid",
+      "options": [
+        "Copper sulphate in alkali",
+        "Iodine in potassium iodide",
+        "Alpha-naphthol only"
+      ],
+      "explanation": "Seliwanoff reagent contains resorcinol and strong acid; ketoses react rapidly to form a cherry-red product."
+    },
+    {
+      "id": "PPQ498",
+      "topicIndex": 24,
+      "question": "Which test is classically used to detect tyrosine through its phenolic group?",
+      "answer": "Millon's test",
+      "options": [
+        "Bial's test",
+        "Benedict's test",
+        "Iodine test"
+      ],
+      "explanation": "Millon's reagent reacts with the phenolic group of tyrosine to produce a red colour or precipitate."
+    },
+    {
+      "id": "PPQ499",
+      "topicIndex": 24,
+      "question": "What is the purpose of preparing a serial dilution?",
+      "answer": "To produce progressively lower known concentrations",
+      "options": [
+        "To increase the original sample concentration",
+        "To remove all analyte",
+        "To change the sample's identity"
+      ],
+      "explanation": "Serial dilution produces a range of concentrations through repeated measured dilution steps."
+    },
+    {
+      "id": "PPQ500",
+      "topicIndex": 24,
+      "question": "Why should reagent bottles be labelled with identity and preparation date?",
+      "answer": "To support correct use, traceability and quality control",
+      "options": [
+        "To make bottles look uniform",
+        "To eliminate expiry checks",
+        "To indicate patient diagnosis"
+      ],
+      "explanation": "Clear labels support safe identification, traceability and monitoring of preparation and expiry."
     }
   ]
 }
