@@ -53,7 +53,8 @@ function studyImages(t,lesson){
  const title=String(lesson[0]||"").toLowerCase();
  const all=visualData.galleries.flatMap(g=>g.items);
  let names=[];
- if(/blood pressure/.test(title))names=["Digital blood pressure monitor","Mercury sphygmomanometer","Stethoscope"];
+ if(/red blood cell count|total white blood cell count|differential white blood cell count/.test(title))names=["Red cell pipette","White cell pipette","Pipette fillers","Counting chamber (Neubauer)"];
+ else if(/blood pressure/.test(title))names=["Digital blood pressure monitor","Mercury sphygmomanometer","Stethoscope"];
  else if(/reading an ecg|electrocardiogram|ecg leads/.test(title))names=["Normal sinus rhythm tracing","ECG waves and intervals","Einthoven's triangle"];
  else if(/lung volumes|forced breathing/.test(title))names=["Lung volumes diagram","Water-seal spirometer"];
  else if(/peak flow/.test(title))names=["Peak flow meter"];
@@ -98,7 +99,7 @@ if(visualMode.indexOf("gallery-")===0){let g=visualData.galleries[Number(visualM
 }
 let s='<div class="learn-tabs" role="tablist" aria-label="Learn sections"><button class="chip" data-learn-tab="visuals" aria-pressed="'+(learnTab==="visuals")+'">Visual Learning</button><button class="chip" data-learn-tab="gallery" aria-pressed="'+(learnTab==="gallery")+'">Image Gallery</button><button class="chip" data-learn-tab="tools" aria-pressed="'+(learnTab==="tools")+'">Interactive Tools</button></div>';
 if(learnTab==="visuals"){
-s+='<div class="grid"><button class="topic" data-visual="histology"><span class="tag">24 specimens</span><strong>Histology atlas</strong><small>Two views per specimen and identifying features.</small></button><button class="topic" data-visual="anatomy"><span class="tag">21 stations</span><strong>Anatomy station practice</strong><small>Images, two prompts and answer reveals.</small></button><button class="topic" data-visual="apparatus"><span class="tag">15 images</span><strong>Apparatus and cells</strong><small>Identification images and practical uses.</small></button><button class="topic" data-visual="past-paper"><span class="tag">Past paper</span><strong>Blood film identification</strong><small>University of Jos 2025 visual question.</small></button></div>';
+s+='<div class="grid"><button class="topic" data-visual="histology"><span class="tag">24 specimens</span><strong>Histology atlas</strong><small>Two views per specimen and identifying features.</small></button><button class="topic" data-visual="anatomy"><span class="tag">21 stations</span><strong>Anatomy station practice</strong><small>Images, two prompts and answer reveals.</small></button><button class="topic" data-visual="apparatus"><span class="tag">16 images</span><strong>Apparatus and cells</strong><small>Identification images and practical uses.</small></button><button class="topic" data-visual="past-paper"><span class="tag">Past paper</span><strong>Blood film identification</strong><small>University of Jos 2025 visual question.</small></button></div>';
 }else if(learnTab==="gallery"){
 s+=head("Visual galleries","Browse the practical images and diagrams by category.");
 visualData.galleries.forEach((g,i)=>s+='<button class="action" data-visual="gallery-'+i+'"><span><strong>'+esc(g.name)+'</strong><small>'+g.items.length+' entries</small></span>↗</button>');
